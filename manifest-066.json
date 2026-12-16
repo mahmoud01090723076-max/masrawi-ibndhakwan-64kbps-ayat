@@ -1,0 +1,323 @@
+{
+ "pages": [
+  560,
+  561
+ ],
+ "surahs": [
+  66
+ ],
+ "files": [
+  {
+   "key": "066000",
+   "kind": "basmala",
+   "start": null,
+   "end": null,
+   "dur": 8.17,
+   "lufs": -19.0,
+   "tp": -10.2,
+   "lra": 0.0,
+   "mp3_dur": 8.17,
+   "size": 66036,
+   "cov": [
+    4,
+    4
+   ],
+   "segs": [
+    [
+     560,
+     0.0,
+     8.17
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066001",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 16.42,
+   "lufs": -19.0,
+   "tp": -8.4,
+   "lra": 0.0,
+   "mp3_dur": 16.42,
+   "size": 132074,
+   "cov": [
+    12,
+    14
+   ],
+   "segs": [
+    [
+     560,
+     8.17,
+     24.59
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066002",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 13.93,
+   "lufs": -19.0,
+   "tp": -9.4,
+   "lra": 0.0,
+   "mp3_dur": 13.93,
+   "size": 112221,
+   "cov": [
+    11,
+    11
+   ],
+   "segs": [
+    [
+     560,
+     24.59,
+     38.52
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066003",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 36.12,
+   "lufs": -19.0,
+   "tp": -8.3,
+   "lra": 0.0,
+   "mp3_dur": 36.12,
+   "size": 289644,
+   "cov": [
+    23,
+    29
+   ],
+   "segs": [
+    [
+     560,
+     38.52,
+     74.64
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066004",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 29.85,
+   "lufs": -19.0,
+   "tp": -9.3,
+   "lra": 0.0,
+   "mp3_dur": 29.85,
+   "size": 239489,
+   "cov": [
+    18,
+    21
+   ],
+   "segs": [
+    [
+     560,
+     74.64,
+     104.49
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066005",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 37.3,
+   "lufs": -19.0,
+   "tp": -9.5,
+   "lra": 0.0,
+   "mp3_dur": 37.3,
+   "size": 299048,
+   "cov": [
+    14,
+    17
+   ],
+   "segs": [
+    [
+     560,
+     104.49,
+     141.79
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066006",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 33.98,
+   "lufs": -19.0,
+   "tp": -10.1,
+   "lra": 0.0,
+   "mp3_dur": 33.98,
+   "size": 272508,
+   "cov": [
+    21,
+    22
+   ],
+   "segs": [
+    [
+     560,
+     141.79,
+     175.77
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066007",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 13.304,
+   "lufs": -19.1,
+   "tp": -10.3,
+   "lra": 0.0,
+   "mp3_dur": 13.304,
+   "size": 107205,
+   "cov": [
+    7,
+    11
+   ],
+   "segs": [
+    [
+     560,
+     175.77,
+     189.074
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066008",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 68.94,
+   "lufs": -19.0,
+   "tp": -9.0,
+   "lra": 0.0,
+   "mp3_dur": 68.94,
+   "size": 552332,
+   "cov": [
+    38,
+    45
+   ],
+   "segs": [
+    [
+     561,
+     3.09,
+     72.03
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066009",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 16.28,
+   "lufs": -19.0,
+   "tp": -9.5,
+   "lra": 0.0,
+   "mp3_dur": 16.28,
+   "size": 131029,
+   "cov": [
+    10,
+    11
+   ],
+   "segs": [
+    [
+     561,
+     72.03,
+     88.31
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066010",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 32.23,
+   "lufs": -19.0,
+   "tp": -9.3,
+   "lra": 0.0,
+   "mp3_dur": 32.23,
+   "size": 258506,
+   "cov": [
+    27,
+    27
+   ],
+   "segs": [
+    [
+     561,
+     88.31,
+     120.54
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066011",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 27.68,
+   "lufs": -19.0,
+   "tp": -8.3,
+   "lra": 0.0,
+   "mp3_dur": 27.68,
+   "size": 222144,
+   "cov": [
+    19,
+    24
+   ],
+   "segs": [
+    [
+     561,
+     120.54,
+     148.22
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "066012",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 18.79,
+   "lufs": -19.0,
+   "tp": -9.4,
+   "lra": 0.0,
+   "mp3_dur": 18.79,
+   "size": 151091,
+   "cov": [
+    14,
+    17
+   ],
+   "segs": [
+    [
+     561,
+     148.22,
+     167.01
+    ]
+   ],
+   "expected": null
+  }
+ ]
+}
