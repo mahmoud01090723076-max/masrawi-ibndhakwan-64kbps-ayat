@@ -1,0 +1,154 @@
+{
+ "pages": [
+  598
+ ],
+ "surahs": [
+  97
+ ],
+ "files": [
+  {
+   "key": "097000",
+   "kind": "basmala",
+   "start": null,
+   "end": null,
+   "dur": 4.39,
+   "lufs": -19.0,
+   "tp": -9.3,
+   "lra": 0.0,
+   "mp3_dur": 4.3907,
+   "size": 35943,
+   "cov": [
+    4,
+    4
+   ],
+   "segs": [
+    [
+     598,
+     0.0,
+     4.39
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "097001",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 7.39,
+   "lufs": -19.0,
+   "tp": -9.0,
+   "lra": 0.0,
+   "mp3_dur": 7.39,
+   "size": 59767,
+   "cov": [
+    5,
+    5
+   ],
+   "segs": [
+    [
+     598,
+     4.39,
+     11.78
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "097002",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 2.93,
+   "lufs": -19.0,
+   "tp": -9.4,
+   "lra": 0.0,
+   "mp3_dur": 2.93,
+   "size": 24240,
+   "cov": [
+    3,
+    5
+   ],
+   "segs": [
+    [
+     598,
+     11.78,
+     14.71
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "097003",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 9.02,
+   "lufs": -19.0,
+   "tp": -8.5,
+   "lra": 0.0,
+   "mp3_dur": 9.02,
+   "size": 72932,
+   "cov": [
+    6,
+    6
+   ],
+   "segs": [
+    [
+     598,
+     14.71,
+     23.73
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "097004",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 10.72,
+   "lufs": -19.0,
+   "tp": -9.4,
+   "lra": 0.0,
+   "mp3_dur": 10.72,
+   "size": 86516,
+   "cov": [
+    9,
+    9
+   ],
+   "segs": [
+    [
+     598,
+     23.73,
+     34.45
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "097005",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 5.06,
+   "lufs": -19.0,
+   "tp": -8.1,
+   "lra": 0.0,
+   "mp3_dur": 5.06,
+   "size": 41168,
+   "cov": [
+    5,
+    5
+   ],
+   "segs": [
+    [
+     598,
+     34.45,
+     39.51
+    ]
+   ],
+   "expected": null
+  }
+ ]
+}
