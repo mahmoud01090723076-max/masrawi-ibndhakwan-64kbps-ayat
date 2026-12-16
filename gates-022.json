@@ -6,13 +6,13 @@
     "max_gap_or_overlap_s": 0.0,
     "span": [
      0.0,
-     1951.8423
+     1905.0041
     ]
    },
    "gate2_duration": {
     "ok": true,
-    "files_total_s": 1951.842,
-    "span_s": 1951.842,
+    "files_total_s": 1905.004,
+    "span_s": 1905.004,
     "diff_s": 0.0
    },
    "gate3_istiaadha": {
@@ -22,19 +22,13 @@
     "ok": null
    },
    "gate5_text": {
-    "ok": false,
+    "ok": true,
     "files": 79,
     "expected_files": 79,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "022021",
-     "022049",
-     "022061"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
-     "022001",
-     "022002",
      "022005",
      "022007",
      "022008",
@@ -42,9 +36,7 @@
      "022011",
      "022013",
      "022015",
-     "022017",
-     "022021",
-     "022023",
+     "022018",
      "022026",
      "022027",
      "022028",
@@ -59,17 +51,11 @@
      "022041",
      "022043",
      "022048",
-     "022049",
-     "022052",
      "022053",
-     "022054",
      "022056",
      "022058",
-     "022059",
-     "022060",
-     "022061",
-     "022062",
      "022063",
+     "022064",
      "022065",
      "022066",
      "022067",
@@ -81,7 +67,7 @@
      "022078"
     ],
     "iso_confirmed": [],
-    "min_recall": 0.133
+    "min_recall": 0.667
    },
    "gate6_size": {
     "ok": true,
@@ -89,7 +75,7 @@
    },
    "spec_level": {
     "ok": true,
-    "worst_lufs": -19.1,
+    "worst_lufs": -19.0,
     "max_lufs": -18.9,
     "max_tp": -8.0,
     "clipped_total": 0
@@ -103,14 +89,14 @@
     "missing": [],
     "defects": [
      {
-      "key": "022061",
-      "self": 0.067,
-      "small": 0.133,
+      "key": "022073",
+      "self": 0.893,
+      "small": null,
       "head_ok": false,
-      "head_ok_small": false
+      "head_ok_small": null
      }
     ],
-    "min_self": 0.067
+    "min_self": 0.5
    },
    "continuous_cuts": [],
    "all_pass": false
