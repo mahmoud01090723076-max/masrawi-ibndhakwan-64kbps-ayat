@@ -1,0 +1,245 @@
+[
+ {
+  "key": "088000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "088001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "هل أتاك حديث الغاشية"
+ },
+ {
+  "key": "088002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وجن يومئذ خاشعة"
+ },
+ {
+  "key": "088003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "عاملة ناصبة"
+ },
+ {
+  "key": "088004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "تصلى نارا الحامية"
+ },
+ {
+  "key": "088005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "تسقى من عين الآنية"
+ },
+ {
+  "key": "088006",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 6,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ليس طعام إلا ضريع"
+ },
+ {
+  "key": "088007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "لا يسمى ولا يغني من جوع"
+ },
+ {
+  "key": "088008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وجوه يومئذ ناعمة"
+ },
+ {
+  "key": "088009",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "لسعيها راضية"
+ },
+ {
+  "key": "088010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "في جنة عالية"
+ },
+ {
+  "key": "088011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "لا تسمع فيها غية"
+ },
+ {
+  "key": "088012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فيها عين الجارية"
+ },
+ {
+  "key": "088013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فيها سر مرفوع"
+ },
+ {
+  "key": "088014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "وأكواب موضوع"
+ },
+ {
+  "key": "088015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "ونمارك مصخوفة"
+ },
+ {
+  "key": "088016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "وزراب يمبثوته"
+ },
+ {
+  "key": "088017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "أفلاً يظرون إلى الإبن كيف خلقت"
+ },
+ {
+  "key": "088018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وإلى السماء كيف رفعت"
+ },
+ {
+  "key": "088019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وإلى الجبال كيف نصبت"
+ },
+ {
+  "key": "088020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وإلى الأرض كيف سطحت"
+ },
+ {
+  "key": "088021",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فذكر إنما أنت مذكب"
+ },
+ {
+  "key": "088022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "لست عليهم بمصيق"
+ },
+ {
+  "key": "088023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "إلا من تولى وكفر"
+ },
+ {
+  "key": "088024",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فيعدبه الله العذاب الأكبر"
+ },
+ {
+  "key": "088025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "إن إلينا إيابهم"
+ },
+ {
+  "key": "088026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ثم إن علينا حسابهم"
+ }
+]

@@ -1,0 +1,263 @@
+[
+ {
+  "key": "071000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "071001",
+  "kind": "transcription",
+  "recall": 0.786,
+  "exp_words": 14,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "إننا أرسلنا نوحن إلى قومه أن قبل أن يأثيهم عذاب أليم"
+ },
+ {
+  "key": "071002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "قال قوم إني لكم نذير مبين"
+ },
+ {
+  "key": "071003",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "أنوا الله وتقوه وأطيعون"
+ },
+ {
+  "key": "071004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 18,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "يوفب لكم منذن بكم ويؤشركم إلى أجل مسماء إن أجل الله إذا جي ألا يؤخر لوكل تم تعلمون"
+ },
+ {
+  "key": "071005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "قال رب إني دعو تقوم لي ونهارا"
+ },
+ {
+  "key": "071006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "فلم يزدون دعائي إلا فرارا"
+ },
+ {
+  "key": "071007",
+  "kind": "transcription",
+  "recall": 0.929,
+  "exp_words": 14,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "وإني ما دعو لتغفر جعلوا أصابعهم في أذانهم وستعشوا بهم وأصروا وستكبرستك بارا"
+ },
+ {
+  "key": "071008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ثم إني دعوتون جهارا"
+ },
+ {
+  "key": "071009",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ثم إني أعلاً تلهم وأصرارت لهم إصرارا"
+ },
+ {
+  "key": "071010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "فكل تستوفر ربكم إنه كان غفراء"
+ },
+ {
+  "key": "071011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "يرسل السماع عليكم مدرارا"
+ },
+ {
+  "key": "071012",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ويمددكم بأموال وبنين ويجعلكم جنات ويجعلكم أنها"
+ },
+ {
+  "key": "071013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ما لكم لا توجون لله وقارا"
+ },
+ {
+  "key": "071014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وقد خلقكم أطوارا"
+ },
+ {
+  "key": "071015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ألم تروا كيف خلق الله سبع سموات طبقا"
+ },
+ {
+  "key": "071016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وجعل القمر فيه النور وجعل الشمس سراجة"
+ },
+ {
+  "key": "071017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "والله أنبتكم من الارضنا باته"
+ },
+ {
+  "key": "071018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ثم يريدكم فيها ويخرجكم إخراجا"
+ },
+ {
+  "key": "071019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "والله جعل لكم الأرض بساطة"
+ },
+ {
+  "key": "071020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "لتسلقوا منها سولان جاجة"
+ },
+ {
+  "key": "071021",
+  "kind": "transcription",
+  "recall": 0.769,
+  "exp_words": 13,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "قال ربي إنهم عصوني وتبعوما لم يزدهماله ولده إلا خسارة"
+ },
+ {
+  "key": "071022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "كروا مكر كبارة"
+ },
+ {
+  "key": "071023",
+  "kind": "transcription",
+  "recall": 0.846,
+  "exp_words": 13,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وقالوا لا تذرن ولا تذرن ولا سواعة ولا يجوث ويعوق ونسرن"
+ },
+ {
+  "key": "071024",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "وقد أظلوا كثيرا ولا تزد الظالمين إلا ضلالا"
+ },
+ {
+  "key": "071025",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "منما خطيئاتهم أفركوا را. فلم يجدون لهم من دون الله صارا."
+ },
+ {
+  "key": "071026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وقال نوح رب لا تذر على الأرض من الكافرين ديارا"
+ },
+ {
+  "key": "071027",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "إنك إنت ذرهم يضلوا عبادك ولا يليدوا إلا فاجر كفارا"
+ },
+ {
+  "key": "071028",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 15,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "ربع اللي والوالد يوالمن دخل بين ولممين ولممنات ولا تزد"
+ }
+]

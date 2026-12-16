@@ -1,0 +1,407 @@
+[
+ {
+  "key": "070000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "070001",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "سالسائلٌ بعذاب وكع"
+ },
+ {
+  "key": "070002",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "للكافرين ليس لهودافع"
+ },
+ {
+  "key": "070003",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "من الله معارج"
+ },
+ {
+  "key": "070004",
+  "kind": "transcription",
+  "recall": 0.818,
+  "exp_words": 11,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "تعرج الملاقي إليه في يوم قدارو خمسين ألف سنة"
+ },
+ {
+  "key": "070005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فصدر صبر جميلة"
+ },
+ {
+  "key": "070006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "إنهم يرونه بعيدة"
+ },
+ {
+  "key": "070007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "ونرعه قريبا"
+ },
+ {
+  "key": "070008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "يوم تكون السماق المهل"
+ },
+ {
+  "key": "070009",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "وتكون الجبالك"
+ },
+ {
+  "key": "070010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ولا يسأل حميم حميمة"
+ },
+ {
+  "key": "070011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "يبصرونهم يود المجرم لو يفتدي من عذاب يومئذ ببني"
+ },
+ {
+  "key": "070012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "وصاحبته وأخي"
+ },
+ {
+  "key": "070013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وفصيلته التي تؤوي"
+ },
+ {
+  "key": "070014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ومن في الأرض جميعا ثم ينجيه"
+ },
+ {
+  "key": "070015",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "كلا إنها"
+ },
+ {
+  "key": "070016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "نزاعة للشوى"
+ },
+ {
+  "key": "070017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "تدعو من أدبر وتولى"
+ },
+ {
+  "key": "070018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "وجمع فأوعا"
+ },
+ {
+  "key": "070019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "الإن إنسان خلقها لوعة"
+ },
+ {
+  "key": "070020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "إذا مسه الشر جزوع"
+ },
+ {
+  "key": "070021",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وإذا مسه الخير منوعة"
+ },
+ {
+  "key": "070022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "إلا المصليل"
+ },
+ {
+  "key": "070023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "الذين هم على صلاةهم دائمون"
+ },
+ {
+  "key": "070024",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "في أموالهم حق معلوم"
+ },
+ {
+  "key": "070025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "للسائل والمحروم"
+ },
+ {
+  "key": "070026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "والذين يصدقون بيوم الدين"
+ },
+ {
+  "key": "070027",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "والذين من عذاب ربهم مشفقون"
+ },
+ {
+  "key": "070028",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "إن عذاب ربهم غير مأمون"
+ },
+ {
+  "key": "070029",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "والذين هم لفروجهم حافظون"
+ },
+ {
+  "key": "070030",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "إلا على أزواجهم أو ما ملكت أيمانهم فإنهم غير لومين"
+ },
+ {
+  "key": "070031",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فمن ابتغى وراء ذلك فأولئك هم العادون"
+ },
+ {
+  "key": "070032",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "والذين هم لأماناتهم وعهدهم راعون"
+ },
+ {
+  "key": "070033",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "والذين هم بشهدتهم إمقائمون"
+ },
+ {
+  "key": "070034",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "والذين هم على صلاتهم يحافظون"
+ },
+ {
+  "key": "070035",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "أولئك في جنات مكرمون"
+ },
+ {
+  "key": "070036",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "فمال الذين كفروا قبلك مخعيد"
+ },
+ {
+  "key": "070037",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "اليمين وعن الشمال عزين"
+ },
+ {
+  "key": "070038",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "أيطمع كل مرء منهم أن يدخل جنة نعيم"
+ },
+ {
+  "key": "070039",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "كلا إنا خلقناهم مما يعلمون"
+ },
+ {
+  "key": "070040",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فلا قسم برب المشارق والمغارب إننا لقدرون"
+ },
+ {
+  "key": "070041",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "على أن نبذ لخير منهم وما نحن بمسدوطين"
+ },
+ {
+  "key": "070042",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "فذرهم يخوضوا عبوا حتى يلاقوا يومهم الذي يواعدون"
+ },
+ {
+  "key": "070043",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "يوم يخرجون من الأجدات سراء كأنهم إلى وفضون"
+ },
+ {
+  "key": "070044",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "خواشعة أبصار ذله ذلك اليوم الذي كان يوعدون"
+ }
+]

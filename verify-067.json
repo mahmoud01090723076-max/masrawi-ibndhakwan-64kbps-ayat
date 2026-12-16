@@ -1,0 +1,281 @@
+[
+ {
+  "key": "067000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "067001",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "تبارك الذي بيديه المنكوه على كل شيء قدير"
+ },
+ {
+  "key": "067002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "الذي خلق الموت والحياة ليبلوكم أيكم أحسن عمله وهو العزيز الرفور"
+ },
+ {
+  "key": "067003",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 18,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "الذين خلقى عسماوات وطباكم ما ترى في خلق رحمان من تفاوت فرجع البصرها الترى من فتور"
+ },
+ {
+  "key": "067004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "ثم رجر البصر وتين ينقلب إليك البصر خاصئا وهو حسين"
+ },
+ {
+  "key": "067005",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "ولقد زي النسما يا وجعلنا أرجوم للشياء وآتدنا لهم عذاب السعير."
+ },
+ {
+  "key": "067006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وللذين كفروا بربهم عذاب جهنما وبقسا المصير."
+ },
+ {
+  "key": "067007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ذا ألقوا فيها سمعوا لها شهق وهي تفور"
+ },
+ {
+  "key": "067008",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "فكادت من الغيب كلما ألقيا فيها فوجل سعلهم خزنةها ألم يحتك النذير"
+ },
+ {
+  "key": "067009",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 18,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "قالوا ذير فكذا وكلنا مان الله من شيئ إن أنتم إلا في ظلال كبير"
+ },
+ {
+  "key": "067010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وقالوا لو كنا نسمعوا اون عقل ما كنا في أصحاب السعيد"
+ },
+ {
+  "key": "067011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "فعطرف بذنبين فسحق لأصحاب السعيد"
+ },
+ {
+  "key": "067012",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "إن الذين يخشون ربهم بالغيب مغفرة واجر كبير"
+ },
+ {
+  "key": "067013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وأسفظوا قولكم أو جهروا به إنه عليم بذات الصدور"
+ },
+ {
+  "key": "067014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "لا يعلم من خلق هو لطيف الخبيب"
+ },
+ {
+  "key": "067015",
+  "kind": "transcription",
+  "recall": 0.786,
+  "exp_words": 14,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "والذي جعل لكم الأرض ذلون فمشوف وقولوا من لزبه وإليه نشوه"
+ },
+ {
+  "key": "067016",
+  "kind": "transcription",
+  "recall": 0.727,
+  "exp_words": 11,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "أمن في السماع يخصف بكم الأرض فإذا يتمور"
+ },
+ {
+  "key": "067017",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 12,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "أم أنتم في السماعي يوصل عليكم حاصبا فستعلمون كيف نذير"
+ },
+ {
+  "key": "067018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ولقد كذب الذين من قبلهم فكيف كان نكير"
+ },
+ {
+  "key": "067019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "لم يروا إلى الطير فوق صافات ويقب ما يمسكه إلا رحمن إنه بكل شيء بصير"
+ },
+ {
+  "key": "067020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "أما هذا الذي هو جند لكم يصركم من دون الرحمن إن الكافرون إلا في غرور"
+ },
+ {
+  "key": "067021",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "أما هذا الذي يبذككم إن أم قه بلجو في عطو فور"
+ },
+ {
+  "key": "067022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "أفمين يمشي مكببا على وجهي أهداءاً من يمشي سوي على صراط مستقيم"
+ },
+ {
+  "key": "067023",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 12,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "الذي أنشأكم وجعلكم السما والأبصار والأفيدة قليلما تشكرون"
+ },
+ {
+  "key": "067024",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 8,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "الذي ذراكم في الأرض وإليه تحشرون"
+ },
+ {
+  "key": "067025",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "20. ويقولون متاذ الواد إن كنتم صادفين"
+ },
+ {
+  "key": "067026",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "1- قل إنما العلم عند الله وإنما أنا نذير مو"
+ },
+ {
+  "key": "067027",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "فلما عرأواه زلفة سوية وجوه الذين كفروا وقيل هذا الذي كنتم به تدعون"
+ },
+ {
+  "key": "067028",
+  "kind": "transcription",
+  "recall": 0.933,
+  "exp_words": 15,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "كل أرأيتم إن أهلكني الله ومن معي أورحمنا فمن يجير الكافرين من عذاب أليم"
+ },
+ {
+  "key": "067029",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "كل هو الرحمن آمننا به وعليه توكلنا فستعلمون من هو في ظلال مبير"
+ },
+ {
+  "key": "067030",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "كل أرأيتم إن أصبح أكم غورا فمن يأتيكم بماء معين"
+ }
+]

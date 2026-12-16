@@ -1,0 +1,93 @@
+{
+ "surahs": {
+  "10": {
+   "gate1_contiguity": {
+    "ok": true,
+    "max_gap_or_overlap_s": 0.0,
+    "span": [
+     0.0,
+     2738.0521
+    ]
+   },
+   "gate2_duration": {
+    "ok": true,
+    "files_total_s": 2738.052,
+    "span_s": 2738.052,
+    "diff_s": 0.0
+   },
+   "gate3_istiaadha": {
+    "ok": null
+   },
+   "gate4_sadaq": {
+    "ok": null
+   },
+   "gate5_text": {
+    "ok": true,
+    "files": 110,
+    "expected_files": 110,
+    "missing": [],
+    "extra": [],
+    "cut_defects": [],
+    "asr_artifacts": [
+     "010005",
+     "010007",
+     "010012",
+     "010015",
+     "010016",
+     "010022",
+     "010023",
+     "010024",
+     "010027",
+     "010030",
+     "010031",
+     "010034",
+     "010035",
+     "010043",
+     "010045",
+     "010047",
+     "010049",
+     "010053",
+     "010061",
+     "010062",
+     "010066",
+     "010068",
+     "010072",
+     "010079",
+     "010080",
+     "010088",
+     "010089",
+     "010090",
+     "010101",
+     "010102",
+     "010107",
+     "010109"
+    ],
+    "iso_confirmed": [],
+    "min_recall": 0.471
+   },
+   "gate6_size": {
+    "ok": true,
+    "zero_byte": []
+   },
+   "spec_level": {
+    "ok": true,
+    "worst_lufs": -19.0,
+    "max_lufs": -18.9,
+    "max_tp": -6.9,
+    "clipped_total": 0
+   },
+   "gate7_gaps": {
+    "ok": true,
+    "gaps": []
+   },
+   "gate8_selfver": {
+    "ok": true,
+    "missing": [],
+    "defects": [],
+    "min_self": 0.667
+   },
+   "continuous_cuts": [],
+   "all_pass": true
+  }
+ }
+}

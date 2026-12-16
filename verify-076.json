@@ -1,0 +1,290 @@
+[
+ {
+  "key": "076000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "076001",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "هل أتاع للإنسان حيل من الدهر لم يكن شيء مبكورة?"
+ },
+ {
+  "key": "076002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "إن خلقنا الإنسان من نطفة أمشاج النبتليه فجعلناه سميعا بصيرا"
+ },
+ {
+  "key": "076003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "إنه دينه السبيل إما شاكر وإما كفورا"
+ },
+ {
+  "key": "076004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "إن أعتدنا للكافرين سلسل وأغلال وسعيرا"
+ },
+ {
+  "key": "076005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "إن الأبرار يشربون من كأسي كان مزاجها كفورا"
+ },
+ {
+  "key": "076006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "عيني يشرب بها رباذ الله يفجرونات فجيرة"
+ },
+ {
+  "key": "076007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "يفون بالنذر ويخافون يوما كان شره مستطيرة"
+ },
+ {
+  "key": "076008",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "الطعم على حبهم سكين ويتم واسيرا"
+ },
+ {
+  "key": "076009",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "إنما نطعهكم لواجه الله لا نريد منكم جزاء ولا شكورا"
+ },
+ {
+  "key": "076010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "إننا نخاف من ربنا يوم العبوسا قمثريرا"
+ },
+ {
+  "key": "076011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "فوقاهم الله شرغ ذلك اليوم والقاهم نظرة وسرورا"
+ },
+ {
+  "key": "076012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وجزعهم بما صبر جنة وحريرا"
+ },
+ {
+  "key": "076013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "متكين فيها على الأراء كلا يرون فيها شمسا ولا ريرا"
+ },
+ {
+  "key": "076014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ودانية عليهم ظلالها وذل لتتطوفها تذليل"
+ },
+ {
+  "key": "076015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ويقاف عليهم بآلية من فضط وأكواب كنت قواري"
+ },
+ {
+  "key": "076016",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "قوارير منف الدروع تقدير"
+ },
+ {
+  "key": "076017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ويسقون فيها كسن كان مزاجهز جبلا"
+ },
+ {
+  "key": "076018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "عين فيها تسمى سلسبيلا"
+ },
+ {
+  "key": "076019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ويطوف عليهم الدانم خلدون إذا رأيتهم حسبتهم لبلؤمن ثورة"
+ },
+ {
+  "key": "076020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وإذا رأيت ثم رأيت نعيم وملك كبيرا"
+ },
+ {
+  "key": "076021",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "عاليهم ياب سندس خضر وإستبرط ينغحلوا أساور مفلضة وسقاهم ربهم شرابا طهورا"
+ },
+ {
+  "key": "076022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "إن هذا كان لكم جزاء وكان سعيكم مشكورة"
+ },
+ {
+  "key": "076023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "إن نحن نزلنا عليك القرآنة نزيلة"
+ },
+ {
+  "key": "076024",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "فصبت لحكم ربك ولا تتعمنهم آثمن أو كفورة"
+ },
+ {
+  "key": "076025",
+  "kind": "transcription",
+  "recall": 0.6,
+  "exp_words": 5,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ربك بكرة وعجيلا"
+ },
+ {
+  "key": "076026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ومن اللعيل فسجد له وسمح ليلو طويلة"
+ },
+ {
+  "key": "076027",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "إنها أولاء يحبون العاجلة ويظرون وراءهم يوم"
+ },
+ {
+  "key": "076028",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "نحن خلقناهم وشددنا أسرهم وإذا شئنا بدلنا أمثالهم تبديله"
+ },
+ {
+  "key": "076029",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "إن هذه تبكرت فمن شيئتخذ إلى رب سبيلا"
+ },
+ {
+  "key": "076030",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وما يشاءون إلا أن يشاء الله إن الله كان عليما حكيما"
+ },
+ {
+  "key": "076031",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "يدخل من شاء في رحمته وظالمين أعد لهم عذاباً أليما"
+ }
+]

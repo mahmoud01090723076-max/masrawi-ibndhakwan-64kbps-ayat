@@ -1,0 +1,56 @@
+[
+ {
+  "key": "097000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "097001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "إن أنزل في ليلة القدر"
+ },
+ {
+  "key": "097002",
+  "kind": "transcription",
+  "recall": 0.6,
+  "exp_words": 5,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وما أدريك ما"
+ },
+ {
+  "key": "097003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ليلة القدر خير من ألف شهر"
+ },
+ {
+  "key": "097004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "تنزل الملائكة والروح فيها بإذن ربهم من كل أمر"
+ },
+ {
+  "key": "097005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "سلام هي حتى مطلع الفجر"
+ }
+]

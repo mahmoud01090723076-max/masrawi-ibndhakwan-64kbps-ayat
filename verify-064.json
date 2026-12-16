@@ -1,0 +1,173 @@
+[
+ {
+  "key": "064000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "064001",
+  "kind": "transcription",
+  "recall": 0.941,
+  "exp_words": 17,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "يسبح للهما في السماوات وما في الأرض له الملق ولا الحمد وهو على كل شيء قدير"
+ },
+ {
+  "key": "064002",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "والذي خلقكم فمنكم كافروا ومنكم مؤمن والله بما تعملون بصير"
+ },
+ {
+  "key": "064003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "خلق السماوات والأرض بالحك وصوركم فأحسن صوركم وإليه المصير"
+ },
+ {
+  "key": "064004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "يعلم ما في السماوات والأرض ويعلم ما تسرون وما تعلنون والله عليما بذات الصدور"
+ },
+ {
+  "key": "064005",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "ألم يأتيكم نبعوا الذين كفروا من قبل فذاقوا وبالأمرهم علىهم عذاب الأليم"
+ },
+ {
+  "key": "064006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "ذلك بأنه كانت تتهم رسولهم بالبينات فقالوا أبشر يهدوننا فكفر وتوالو وستونا الله والله غني ينحميد"
+ },
+ {
+  "key": "064007",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 18,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "زعم الذين كفروا الاي يبعثوا كل وربيلة بعثن ثم لتنبقون بما وذلك على الله يسير."
+ },
+ {
+  "key": "064008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "فأمنوا بالله ورسوله وننور الذي أنزلنا. والله بما تعملون خبير."
+ },
+ {
+  "key": "064009",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 27,
+  "matched": 24,
+  "muqatta": false,
+  "asr": "يوم يجمعكم ليوم الجمع ذلك يوم تغابل ومن يؤمن بالله ويعمل صالح النكف بالعن سيئاته وندخلوا جناة تجريم تحتها الأنها فيها أبدا ذلك الفوز"
+ },
+ {
+  "key": "064010",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "والذين كفروا كذبوا بأياتنا قولاك أصحابنا رخالدين فيها وبتسل مصير"
+ },
+ {
+  "key": "064011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "ما أصاب من مصيبة إلا بإذن الله ومن يؤمن بالله يهدق البه والله بكل شيء نعليم"
+ },
+ {
+  "key": "064012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وأطيع الله وأطيع الرسول فإن توليتم فإنما على رسولنا البلاو المبين"
+ },
+ {
+  "key": "064013",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "الله لا إله إلا وعلى الله المؤمنون"
+ },
+ {
+  "key": "064014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 18,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "أيها الذين آمنوا إن من أزواجكم وأولادكم عدو والكم فحذرون وإن تافو وتصفح وتغفر فإن الله غفر برحيم"
+ },
+ {
+  "key": "064015",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 8,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "إنما أموالكم وأولادكم فيتناه والله عنده"
+ },
+ {
+  "key": "064016",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 16,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "الله مستطاعكم وسمعوا وأقروا وأفكوا خيرا لأفسكم ومن يوقى نفسه فأولاكهم المفلحون"
+ },
+ {
+  "key": "064017",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 12,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "الله قرد حسن يضعفه لكم ويوفر لكم والله شفور حليم"
+ },
+ {
+  "key": "064018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "عالم الآيبي والشهدة العزيز الحكيم"
+ }
+]

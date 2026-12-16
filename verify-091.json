@@ -1,0 +1,146 @@
+[
+ {
+  "key": "091000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "091001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "والشمس وضحاها"
+ },
+ {
+  "key": "091002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والقمر إذا تلاها"
+ },
+ {
+  "key": "091003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والنهار إذا جلاها"
+ },
+ {
+  "key": "091004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والليل إذا يغشاها"
+ },
+ {
+  "key": "091005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والسماء وما بناها"
+ },
+ {
+  "key": "091006",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "وما طحاها"
+ },
+ {
+  "key": "091007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ونفس وما سواها"
+ },
+ {
+  "key": "091008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فألهمها فجورها وتقواها"
+ },
+ {
+  "key": "091009",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "قد أفلح من زكاها"
+ },
+ {
+  "key": "091010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وقد خاب من دسها"
+ },
+ {
+  "key": "091011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "كذبث مود بطغوها"
+ },
+ {
+  "key": "091012",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "إذن أشقها"
+ },
+ {
+  "key": "091013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فقال لهم رسول الله ناقت الله وسقها"
+ },
+ {
+  "key": "091014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فكذبوا فعقروها فدمدم عليهم ربهم بذنب فسواها"
+ },
+ {
+  "key": "091015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فلا يخاف قباها"
+ }
+]

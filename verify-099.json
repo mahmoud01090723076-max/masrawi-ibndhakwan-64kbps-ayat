@@ -1,0 +1,83 @@
+[
+ {
+  "key": "099000",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "الله الرحمن الرحيم"
+ },
+ {
+  "key": "099001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "إذا ذنزلت الأرض زنزالها"
+ },
+ {
+  "key": "099002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وأخرجت الأرض أفقالها"
+ },
+ {
+  "key": "099003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وقال الإنسان ما لها"
+ },
+ {
+  "key": "099004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "يومئذ تحدث أخبارها"
+ },
+ {
+  "key": "099005",
+  "kind": "transcription",
+  "recall": 0.25,
+  "exp_words": 4,
+  "matched": 1,
+  "muqatta": false,
+  "asr": "بأن"
+ },
+ {
+  "key": "099006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "يومئذ يصدر الناس أشتاتا ليروا أعمالهم"
+ },
+ {
+  "key": "099007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "فمن يعمل مثقى لذرة خيرا يرى"
+ },
+ {
+  "key": "099008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ومن يعمل مذقال ذرط شرض يرى"
+ }
+]

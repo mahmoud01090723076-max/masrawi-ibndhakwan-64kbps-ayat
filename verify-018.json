@@ -1,0 +1,1001 @@
+[
+ {
+  "key": "018000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": ""
+ },
+ {
+  "key": "018001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "الحمد لله الذي أنزل على عبده الكتاب ولم يجعل له عيوجا"
+ },
+ {
+  "key": "018002",
+  "kind": "transcription",
+  "recall": 0.933,
+  "exp_words": 15,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "قيم ربأسا شديدا من لده يبشر المؤمنين لذين يعملون الصالحات أن لهم أجرا حسنا"
+ },
+ {
+  "key": "018003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "كفين فيه أبدا"
+ },
+ {
+  "key": "018004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وينذر الذين قالوا اتخذ الله ولدا"
+ },
+ {
+  "key": "018005",
+  "kind": "transcription",
+  "recall": 0.938,
+  "exp_words": 16,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "ما لهم بهم من علم ولا لأباءهم كبرة كلمة تخرج من أفواههم يقولون إلا كذبا"
+ },
+ {
+  "key": "018006",
+  "kind": "transcription",
+  "recall": 0.727,
+  "exp_words": 11,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "فلعلك نفسك على آثارهم ميؤمنوا بهذا الحديث أسفا"
+ },
+ {
+  "key": "018007",
+  "kind": "transcription",
+  "recall": 0.818,
+  "exp_words": 11,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "إن نجعلنا الأرض زينة لا لنبلوهم أيهم أحسن عمله"
+ },
+ {
+  "key": "018008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وإننا لجاعلون ما عليها صعيذا جروزا"
+ },
+ {
+  "key": "018009",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "أمحس بتأن أصحاب الكه والرقيم كانوا من آياتنا عجبا"
+ },
+ {
+  "key": "018010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "إذا أول فيتية إلى الكهف فقال ربنا أتنا من لدون كرحمة وها يبلنا من أمرنا رشدا"
+ },
+ {
+  "key": "018011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فضربنا على أذانهم في الكهب سنين عددا"
+ },
+ {
+  "key": "018012",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ثم بعثنا علم أيو الحزبين أحصال ما أمدا"
+ },
+ {
+  "key": "018013",
+  "kind": "transcription",
+  "recall": 0.727,
+  "exp_words": 11,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "نحن عليك نبأهم بالحفق أم في بربهم وزدناهم"
+ },
+ {
+  "key": "018014",
+  "kind": "transcription",
+  "recall": 0.947,
+  "exp_words": 19,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "وربطنا على كلوبهم إذ قاموا فقالوا ربنا رب السماوات والأرض لندعوا من دونه إلى لقد قلنا إذا شقطة"
+ },
+ {
+  "key": "018015",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 18,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "هؤلاء قومونت من دونهئلها تلولا يأتون عليهم بسنخان بين فمن أضل ممنفتر على الله كذبا"
+ },
+ {
+  "key": "018016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 19,
+  "matched": 19,
+  "muqatta": false,
+  "asr": "وإذ عتزلتموهم وما يعبدون إلا الله فأو إلى الكهف ينشر لكم ربكم من رحمته ويهيئ لكم من أمركم مرفقة"
+ },
+ {
+  "key": "018017",
+  "kind": "transcription",
+  "recall": 0.941,
+  "exp_words": 34,
+  "matched": 32,
+  "muqatta": false,
+  "asr": "وترشمس إذا طلعت تزور عن كهف ذاتا اليمين وإذا غربت تقرضوا الشمال وهم في فجوة من ذلك من آيات الله من يهد الله فهو المهتد ومن يضل الفنن تجد له ولي مرشد"
+ },
+ {
+  "key": "018018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 22,
+  "matched": 22,
+  "muqatta": false,
+  "asr": "وتحسبهم ايقاضا وهم رقود ونقلب ذات اليمين وذات الشمال وكلبهم باسق ذراعيه بالوصيد لو اطلعت عليهم الليت منهم فرارا ملقت منهم رعبا"
+ },
+ {
+  "key": "018019",
+  "kind": "transcription",
+  "recall": 0.947,
+  "exp_words": 38,
+  "matched": 36,
+  "muqatta": false,
+  "asr": "بعثناهم ليتساءلوا بينهم قال قائل منهم كم لبتهم قالوا لبسنا يوما أو بعض يوم قالوا ربكم أعلم بما لبتكم فبعثوا أحدكم بورقكم هذه إلى المدينة فلينظر أيها أزكى طعاما فليأتكم برزء من اليتل ولا يشعر أحدى"
+ },
+ {
+  "key": "018020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "إنهم إي يظهروا عليكم يرجموكم أو يعيدوكم في ملتهم ولن تفلحوا إذا أبدأ"
+ },
+ {
+  "key": "018021",
+  "kind": "transcription",
+  "recall": 0.969,
+  "exp_words": 32,
+  "matched": 31,
+  "muqatta": false,
+  "asr": "وكذلك أعثرنا عليهم ليعلموا أن وعد الله وأن الساعة لا ريب فيها إذ يتنازعون بينهم أمرهم فقالوا بأنوا عليهم بنيان ربهم أعلم بهم قال الذين غلبوا على أمرهم اتخذن عليهم مسجدة"
+ },
+ {
+  "key": "018022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 33,
+  "matched": 33,
+  "muqatta": false,
+  "asr": "سيقولون ثلاثة رابعهم كلبهم ويقولون خمسة سادسهم كلبهم رجما بالغيب ويقولون سبعة وثامنهم كلبهم قل ربي أعلم بعدتهم ما يعلمهم إلا قليل فلا تمال فيهم إلا مراع ضاهرا ولا تستفت فيهم منهم أحدى"
+ },
+ {
+  "key": "018023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ولا تقولا لشي إني فاعل ذلك غدا"
+ },
+ {
+  "key": "018024",
+  "kind": "transcription",
+  "recall": 0.941,
+  "exp_words": 17,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "إلا أن يشاء الله وذكر ربك إذا نسيت وكل عساء يهديا ربي لأقرب من هذا رشد"
+ },
+ {
+  "key": "018025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ولبثوا في كهفهم ثراث مئة سنين وزدادوا تسعة"
+ },
+ {
+  "key": "018026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 23,
+  "matched": 23,
+  "muqatta": false,
+  "asr": "كل الله أعلم بما لبثوا له غيب السماوات والأرض أبصد به وأسمع ما لهم من دونه من ولي ولا تشرك في حكمه أحدى"
+ },
+ {
+  "key": "018027",
+  "kind": "transcription",
+  "recall": 0.933,
+  "exp_words": 15,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "واتلما أحيا إليك من كتاب ربك لا مبدل لكلماته ولا تجد من دوله ملتحدة"
+ },
+ {
+  "key": "018028",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 30,
+  "matched": 27,
+  "muqatta": false,
+  "asr": "وصبب نفسك مع الذين يدعون ربهم بالغدوة والعشي يريدون وجهه ولا تعد عينك عنهم تريد زينة الحياة الدنيا ولا تطعم قلبه عن ذكرنا واتبعه كان أمر فرطة"
+ },
+ {
+  "key": "018029",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 28,
+  "matched": 28,
+  "muqatta": false,
+  "asr": "وقل الحف من ربكم فمن شئ يؤمن ومن شئ يكفر إننا أعتدنا للظالمين نارا أحاط بهم سرادقها وإن يستغيثوا يغاثوا بما كالمه ليشو الوجوى ببس الشراب وساءة مرتفقه"
+ },
+ {
+  "key": "018030",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "إن الذين آمنوا وعملوا الصالحات إننا لا نضيع أجر من أحسن عمله"
+ },
+ {
+  "key": "018031",
+  "kind": "transcription",
+  "recall": 0.964,
+  "exp_words": 28,
+  "matched": 27,
+  "muqatta": false,
+  "asr": "لهم جنات عذن تجري من تحتهم الأنهار يحلون فيها من أساور من ذاب ويلبسون ثياب خضرم من سندس وإستبرق متكين فيها على الأرائي نعم الثواب وحسنت مرتفقى"
+ },
+ {
+  "key": "018032",
+  "kind": "transcription",
+  "recall": 0.286,
+  "exp_words": 14,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وضرب لهم مثل الرجلين"
+ },
+ {
+  "key": "018033",
+  "kind": "transcription",
+  "recall": 0.818,
+  "exp_words": 11,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "كلت الجنتين آتت أكلها ولم تضلم وفجرنا خلاله نهرى"
+ },
+ {
+  "key": "018034",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "وكان لأثمر فقال لصاحبه وهو يحاوره أنا أكثر من كمالا وأعزر فراء"
+ },
+ {
+  "key": "018035",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "ودخل جنة وهو ظالم لنفسي قال ما أظن أن تبيد هذه أبدا"
+ },
+ {
+  "key": "018036",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وما أظن الساعة قائمة ولا إلى ربي لأجذن خيرا منهما قلبا"
+ },
+ {
+  "key": "018037",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "قال له صاحب وهو يحاوره أكفرت بالذي خلقك من تراب ثم من نطفة ثم سواك رجلا"
+ },
+ {
+  "key": "018038",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "لكن والله ربي ولا أشرك بربئة حدا"
+ },
+ {
+  "key": "018039",
+  "kind": "transcription",
+  "recall": 0.895,
+  "exp_words": 19,
+  "matched": 17,
+  "muqatta": false,
+  "asr": "إن دخلت جنتك قلت ما شيء الله لا قوة إلا بالله إنترني أنا أقل من كمالا وولدا"
+ },
+ {
+  "key": "018040",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "فعسى ربي أن يُؤتِيَن خيرًا من جنَّتِك ويرُسِلَ عليها حُسبانًا من السماء فتُسبِح صعيدًا سلقًا"
+ },
+ {
+  "key": "018041",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 8,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "أو يُصبح غورا فلا تستطيع طلبا"
+ },
+ {
+  "key": "018042",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 19,
+  "matched": 19,
+  "muqatta": false,
+  "asr": "وأحيط بتمريه فأصبح يقدب كفيه على ما أفق فيها وهي خاوية على عروشها ويقول ليتني لم أشرك بربي أحدى"
+ },
+ {
+  "key": "018043",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "ولم تكون له فئة ينصرونه من دون الله وما كان تصرى"
+ },
+ {
+  "key": "018044",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "الولاية لله الحط هو خير سواب وخير رقبة"
+ },
+ {
+  "key": "018045",
+  "kind": "transcription",
+  "recall": 0.957,
+  "exp_words": 23,
+  "matched": 22,
+  "muqatta": false,
+  "asr": "وضرب لهم مثل الحياة الدنيا كما من السماء فاختلت به نبات الأرض فأصبحها شيئاً تدروا رياح وكان الله على كل شيء مقدر"
+ },
+ {
+  "key": "018046",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "المال والبنون زينة الحياة الدنيا والباقيات الصالحات خير عند ربك ثواب وخير أملا"
+ },
+ {
+  "key": "018047",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "ويوم تسير الجيب وترى الأرض بارزة وحشرناهم فلم نغادر منهم أحدى"
+ },
+ {
+  "key": "018048",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "وعرضوا على ربك صفا لقد جئتمون كما خلقناكم أول مرر بل زعمتم أن نجعل لكم موعدا"
+ },
+ {
+  "key": "018049",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 27,
+  "matched": 27,
+  "muqatta": false,
+  "asr": "ووضع الكتاب فتر المجرمين مشتقين مما فيه ويقولون ويلتنا ما لهذا الكتاب لا يغادر صديرة ولا كبيرة إلا أحصها ووجدوا ما عملوا حاضرى ولا يظلم ربك أحدى"
+ },
+ {
+  "key": "018050",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 26,
+  "matched": 24,
+  "muqatta": false,
+  "asr": "كلنا للملائك تسجدوا لآدم فسجدوا إلا إبريس كان من الجن ففسط عن أمر ربه تخذونه أولياء من دوني وهم لكم عدو بئسل الظالمين بدلا"
+ },
+ {
+  "key": "018051",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "ما أشهدتهم خلق السماوات والأرض خلق أنفسهم وما كنت متخذ المضلين عضدا"
+ },
+ {
+  "key": "018052",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "ويوم يقول نادو شركائي الذين زعمتم فدعوهم فلم يستجيبوا لهم وجعلنا بينهم موبقا"
+ },
+ {
+  "key": "018053",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "ورأى المجرمون النار فضنوا أنهم مواقعواها ولم يجدوا عنها مصرفا"
+ },
+ {
+  "key": "018054",
+  "kind": "transcription",
+  "recall": 0.786,
+  "exp_words": 14,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "ولقد صرفنا في هذا القرآن لنا وكان الإنسان أكثر شيئ جدلا"
+ },
+ {
+  "key": "018055",
+  "kind": "transcription",
+  "recall": 0.789,
+  "exp_words": 19,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "سأيؤمنوا إل أهم لهدا ويستوفروا ربهم إلا أم تأتي سنة الأولين أو يأتيهم العذاب قبلة"
+ },
+ {
+  "key": "018056",
+  "kind": "transcription",
+  "recall": 0.944,
+  "exp_words": 18,
+  "matched": 17,
+  "muqatta": false,
+  "asr": "ومنُر سلُ المرسلين إلا مبشرين ويجادل الذين كفروا بالباطل ليدحظوا به الحق واتخذوا آيات وما أُنذروا هزُعا"
+ },
+ {
+  "key": "018057",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 30,
+  "matched": 30,
+  "muqatta": false,
+  "asr": "ومن أضلم من ذكر بآيات ربه فأعرض عنها ونسي ما قدمت يده إن نجعلنا على كلوبهم أكينة أن أيفقه وفي أذاليم وقرى وإن تدعهم إلى لهدا فن يهدده إذا أبدا"
+ },
+ {
+  "key": "018058",
+  "kind": "transcription",
+  "recall": 0.895,
+  "exp_words": 19,
+  "matched": 17,
+  "muqatta": false,
+  "asr": "وربك الغفور ذر رحمة لو يؤخذهم بما كسبول عجل لهم العذاب. بدلهم موعيدا لا يجدوا من دونهماه"
+ },
+ {
+  "key": "018059",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وتلك القراء أهلكناهم لماذا وجعلنا لمهلكهمما وعدا"
+ },
+ {
+  "key": "018060",
+  "kind": "transcription",
+  "recall": 0.846,
+  "exp_words": 13,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وإذ قال موسال أبراح حتى أبلغ مجمع البحرين أو أمضيحه با"
+ },
+ {
+  "key": "018061",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "فلما بلغوا مجمع بيليهما نسيحه تهم فتخد سبيله في البحر سربا"
+ },
+ {
+  "key": "018062",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "فلما جاوزا قال لفتاو آتنا أنا لقد لقينا من سفرنا هذا نصبا"
+ },
+ {
+  "key": "018063",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 20,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "قال أرأيت إذ أوين إلى الصخرة فإنني سِيتُ الْحُوتَ وَمَا أنْسَانِي إِلَّا الشَّيْطَانُ أَنْ أَذْكُرَةَ وَتَّخَذَ سَبِيلَا فِي الْبَحْرِ عَجَبَى"
+ },
+ {
+  "key": "018064",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "قال ذلك ما كُنَّا نَبْرِ فَرْتَدَّا عَلَى آثاله قصصه"
+ },
+ {
+  "key": "018065",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "فوجد عبد من عبادنا آتيناه رحمة من عندنا وعلمناه مذلدنا علما"
+ },
+ {
+  "key": "018066",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "قال له موسى هل أتبعك على أن تعدمني مما عدلم ترشده"
+ },
+ {
+  "key": "018067",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "قال إنك لن تستطيع معي صبرا"
+ },
+ {
+  "key": "018068",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "وكيف تصبر على ما لم تحطيق به خبرى"
+ },
+ {
+  "key": "018069",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "قال ستجدني إن شئ الله صابرا ولا أعشيلك أمرى"
+ },
+ {
+  "key": "018070",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "قال فإن اتبعتني فلا تسألني عن شيء حتى أحدث لك منه ذكره"
+ },
+ {
+  "key": "018071",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "فانطلق حتى إذا ركبى في السفينة خرقها قال أخرقتها لتغرق أهلها لقد جيب شيئا امرى"
+ },
+ {
+  "key": "018072",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "قال ألم أكل إنك لن تستطيع معي صبرى"
+ },
+ {
+  "key": "018073",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "قال لا تؤخذني بما نسيت ولا ترحقني من أمري عسرا"
+ },
+ {
+  "key": "018074",
+  "kind": "transcription",
+  "recall": 0.938,
+  "exp_words": 16,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "حتى إذا لقيا غلا فقت قال أقتلت نفسا زكية بغير نفس لقد جئت شيئا نقرا"
+ },
+ {
+  "key": "018075",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": ""
+ },
+ {
+  "key": "018076",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "قال إن سألتك عن شيء بعدها فلا تصاحبني قد بلغت من لدني"
+ },
+ {
+  "key": "018077",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 24,
+  "matched": 24,
+  "muqatta": false,
+  "asr": "فالطلقى حتى إذا أتا أهل قريت استطع أهلها فأبوا أن يضيفوا فوجدى فيها جذار يريد أن ينقض فأقامه قال لو شئت لتخدت عليه أجرى"
+ },
+ {
+  "key": "018078",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "قال هذا فراق بينه وبينك سأنبئك بتأويل ما لم تستطع عليه صبرا"
+ },
+ {
+  "key": "018079",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 17,
+  "matched": 17,
+  "muqatta": false,
+  "asr": "أما السفينة فكانت لمساكين يعملون في البحر فأردت أن أعيبها وكان وراءهم ملكه يأخو كل سفينة غصبة"
+ },
+ {
+  "key": "018080",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وأما الغلام فكان أبوان مؤمنين فخشينا أن يرحقهم قبيانا وكفرا"
+ },
+ {
+  "key": "018081",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "فأردنا أن يبدلهم ربهما خيرا منه وأقرب رحما"
+ },
+ {
+  "key": "018082",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 35,
+  "matched": 35,
+  "muqatta": false,
+  "asr": "وأما الجدار فكان مين مين في المدينة وكان تحت كن زلهم وكان أبوه صالحا فأراد ربك أن يبلغ أشدهم ويستخرجا كنزهم رحم من ربك وما فعلته عن أمري ذلك تأويل ما لم تستح علي صبرا"
+ },
+ {
+  "key": "018083",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 9,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ويسألونك عن ذل قرنين كل سأتلوا"
+ },
+ {
+  "key": "018084",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "أمكاً له في الأرض وأتينه من كل شيء سببا"
+ },
+ {
+  "key": "018085",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "فأتبع سبب"
+ },
+ {
+  "key": "018086",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 24,
+  "matched": 22,
+  "muqatta": false,
+  "asr": "حتى إذا بلغ مغرب الشمس وجدها تغرب في عين حامية ووجد عندها قومة كلنا القرن إما أنت وإما أنت تخذ فيهم حسنا"
+ },
+ {
+  "key": "018087",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "قال أمما لم فسوفا وذبه ثم يرده إلى ربي يُعذبه عذاب النكورة"
+ },
+ {
+  "key": "018088",
+  "kind": "transcription",
+  "recall": 0.846,
+  "exp_words": 13,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وأنما من أمن وعمل صالح فلوج حسنى وسنقول للمدن أمرنا يسرى"
+ },
+ {
+  "key": "018089",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ثم أتبع سباً"
+ },
+ {
+  "key": "018090",
+  "kind": "transcription",
+  "recall": 0.867,
+  "exp_words": 15,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "حتى إذا بلغ مطول وجدها تطولوا على قوم لم نجعلهم من دونها سثرة"
+ },
+ {
+  "key": "018091",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وكذلك وقد أحطنا بما لديني خوبرة"
+ },
+ {
+  "key": "018092",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ثم أتبع سبب"
+ },
+ {
+  "key": "018093",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "حتى إذا بلغبين السدين وجد من دوني قوم لا يكادون يفقون قولا"
+ },
+ {
+  "key": "018094",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 19,
+  "matched": 19,
+  "muqatta": false,
+  "asr": "قالوا ذا القرنين إن يجوج جوج مفسذون في الأرض فهل نجعل لك خرج على أن تجعل بيننا وبينهم سدى"
+ },
+ {
+  "key": "018095",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "قال ما مكنني في رب خير فأعينني بكوة أجع البينكم وبينهم ردما"
+ },
+ {
+  "key": "018096",
+  "kind": "transcription",
+  "recall": 0.947,
+  "exp_words": 19,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "أتوني زبار الحديد حتى إذا سوا بين الصدفين قال فخور حتى كذا جعلون قال آتوني أفرر علي قطرى"
+ },
+ {
+  "key": "018097",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فما سطعوا أي يظهروا مسطعوا له نقبى"
+ },
+ {
+  "key": "018098",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "قال هذا رحمة من ربي فإذا جئ وعد ربي جعله دكا وكان رعد ربي حقا"
+ },
+ {
+  "key": "018099",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وتركنا بعضهم يوم يموز في بعض ونفخ في الصور فجمعناهم جمعة"
+ },
+ {
+  "key": "018100",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وعرضنا جهنم يومئذ للكافرين عرضا"
+ },
+ {
+  "key": "018101",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "الذين كانت أعينهم في غطا عن ذكر وكانوا لا يستطيعون سمعا"
+ },
+ {
+  "key": "018102",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "أفحسب الذين كفروا أن يتخذوا عبادي من دوني أوليا إن أعتدنا جهن الكافرين نزلا"
+ },
+ {
+  "key": "018103",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "كل هل ننبعكم بالأخسرين أعمالا"
+ },
+ {
+  "key": "018104",
+  "kind": "transcription",
+  "recall": 0.818,
+  "exp_words": 11,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "الذين عيوم في الحياة وهم يحسبون أنهم يحسنون صنعا"
+ },
+ {
+  "key": "018105",
+  "kind": "transcription",
+  "recall": 0.929,
+  "exp_words": 14,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "الذين كفروا بآيات ربهم ولقائه فحبطت أعمالهم فلا نقيم لهم يوم القيامة وزنا"
+ },
+ {
+  "key": "018106",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ذلك جزاءهم جهنم بما كفروا اتخذوا آياتي ورسلي"
+ },
+ {
+  "key": "018107",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "إن الذين آمنوا وعملوا الصالحات كانت لهم جنات الفرد وسنزلا"
+ },
+ {
+  "key": "018108",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "خالدين فيها لا يبغون عنها حولا"
+ },
+ {
+  "key": "018109",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 18,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "كلو كان البحر مدادا لكلمات رأى لنفد البحر قبل أن تنفدك لما تربي ولوجئنا بمثله مددا"
+ },
+ {
+  "key": "018110",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 24,
+  "matched": 24,
+  "muqatta": false,
+  "asr": "كل إنما أنا بشر مثلكم يوحى إلي أنما إلهكم إلىه واحد فمن كان يرجو لقاء ربه فالعم العمل صالحا ولا يشرك بعباء رب أحد"
+ }
+]

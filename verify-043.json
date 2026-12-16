@@ -1,0 +1,812 @@
+[
+ {
+  "key": "043000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "043001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 1,
+  "matched": 1,
+  "muqatta": true,
+  "asr": "حاميم"
+ },
+ {
+  "key": "043002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "والكتاب المبين"
+ },
+ {
+  "key": "043003",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 6,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "إنه جعله العربية تاقلون"
+ },
+ {
+  "key": "043004",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وإن ونفئ الكتاب لدينة العلي الحكيم"
+ },
+ {
+  "key": "043005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "أفنظر عنكم الذكرا صفحاً أن كنتم قوم مسرفين"
+ },
+ {
+  "key": "043006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وكم أرسلنا من نبي في الأولين"
+ },
+ {
+  "key": "043007",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وما يأتي من نبي إلا كانوا بيستهزيون"
+ },
+ {
+  "key": "043008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فأهلكنا أشد منهم بطشون ومضى ماثل الأولين"
+ },
+ {
+  "key": "043009",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وللسألتهم من خلق السماوات والأرض يقولون نخلقهم العزيز العليم"
+ },
+ {
+  "key": "043010",
+  "kind": "transcription",
+  "recall": 0.818,
+  "exp_words": 11,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "الذي جعل لك الأرض مهادا وجعل لكم فيها سبولا"
+ },
+ {
+  "key": "043011",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 12,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "والذين السماء ما بقدر شرنا به بلدتم ميت كذلك تخرجون"
+ },
+ {
+  "key": "043012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "والذي خلق الأزواج كلها واجع لكم من الفلك والألعام ما تركبون"
+ },
+ {
+  "key": "043013",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 20,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "لتستوى على ظهوري تذكرون عمت ربكم إذا استويتم عليه وتقولوا سبحانا الذين سخفرنا هذا وما كنا ده مقرنين"
+ },
+ {
+  "key": "043014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وإننا إلى ربنا قلبون"
+ },
+ {
+  "key": "043015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وجعلوا لهم من عباده جزاء إن الإنسان فور مبين"
+ },
+ {
+  "key": "043016",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "أمتخذ ما يخلق بنات واصفاكم بالبنين"
+ },
+ {
+  "key": "043017",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وإذا بشرا أحدهم بما ظرب لرحمن مثل ظل وجه مسودا وكظيم"
+ },
+ {
+  "key": "043018",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "أومايا في الحلية وهو في الخصام غير مبين"
+ },
+ {
+  "key": "043019",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 12,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وجعل الملاقات الذين رحمان إناتا أشيدوا خلقهم ستكتب شهادةهم ويسألون"
+ },
+ {
+  "key": "043020",
+  "kind": "transcription",
+  "recall": 0.733,
+  "exp_words": 15,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وقالوا لوشئ رحمان ما عبداناهم بذلك من علم إنهم إلا يخرصون"
+ },
+ {
+  "key": "043021",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "أم آتينهم كتابا من قبله فهم به مستمسكون"
+ },
+ {
+  "key": "043022",
+  "kind": "transcription",
+  "recall": 0.727,
+  "exp_words": 11,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ملقالوا إننا وجدنا أباءنا وإننا على أثارهم مهتدون"
+ },
+ {
+  "key": "043023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 21,
+  "matched": 21,
+  "muqatta": false,
+  "asr": "وكذلك ما أرسلنا من قبرك في قرية من نذير إلا قال مترفوها إنه وجدنا أباءنا على أمت وإنه على أثر مقددور"
+ },
+ {
+  "key": "043024",
+  "kind": "transcription",
+  "recall": 0.929,
+  "exp_words": 14,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "قال أولا وجدتكم بأهداما مما وجدتكم علي أباءكم. قالوا إنه بما أرسلتم بكفرون"
+ },
+ {
+  "key": "043025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فانتقمنا منهم فاضر كيف كان عقبة المكذبين"
+ },
+ {
+  "key": "043026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وإذ قال إبرايم لأبي وقومه إنني براء ما تعبدون"
+ },
+ {
+  "key": "043027",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "إلا اللذي فطرني فإنه سيهدين"
+ },
+ {
+  "key": "043028",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وجعلها كلمة باكيت في عقبي لعلىهم يرجعون"
+ },
+ {
+  "key": "043029",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "بلما أولا وأباءهم حتى جئة حق ورسول مبين"
+ },
+ {
+  "key": "043030",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ولم الحق قالوا هذا سحروا وإن بكفرون"
+ },
+ {
+  "key": "043031",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وقالوا لولا نزل هذا القرآن على رجل من القرية عظيم"
+ },
+ {
+  "key": "043032",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 25,
+  "matched": 25,
+  "muqatta": false,
+  "asr": "اهم يقسمون رحمة ربك نحن قسمنا بينهم معيشتهم في الحياة الدنيا ورفان بعضهم فوق بعض درجات اليتخذ بعضهم بعض سخرية ورحمة ربك خير ما يجمعون"
+ },
+ {
+  "key": "043033",
+  "kind": "transcription",
+  "recall": 0.765,
+  "exp_words": 17,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "ولولا يكون الناس أم حدت لجعلنا لم يكفر برحمن بيوتهم سكفا من فضرة"
+ },
+ {
+  "key": "043034",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ولبيوتهم أبواب وصروا على يتكعون"
+ },
+ {
+  "key": "043035",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وزخروا وإن كل ذلك رمام الحياة الدنيا والآخرة عند ربك للمتقين"
+ },
+ {
+  "key": "043036",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "ومن يعاش عن ذكر رحمن نقيد له شيخانا فهو له قريب"
+ },
+ {
+  "key": "043037",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وإنهم دونهم عن السبيد ويحسبون أنهم مهتدون"
+ },
+ {
+  "key": "043038",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "حتى إذا جئنا قال ليتبعيني وبينك بود المشريقين فبقس القرين"
+ },
+ {
+  "key": "043039",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ولا يفعكم اليوم لمتم أنكم في العذاب مشتركون"
+ },
+ {
+  "key": "043040",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "أفاق تسمع الصم تهد العمي ومن كان في ظلال مبين"
+ },
+ {
+  "key": "043041",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "فإمان نبيك فإننا منهم وتتمون"
+ },
+ {
+  "key": "043042",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "أو نرياً كلاذي وعدناهم فإننا عليم مقددرون"
+ },
+ {
+  "key": "043043",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "فاستمسك بالذي أوحي إليك إنك على صراط مستقيم"
+ },
+ {
+  "key": "043044",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وإنهول ذكر لك ولقومك وسوف تسألون"
+ },
+ {
+  "key": "043045",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "وسأل من أرسلنا من قبل رسولنا أجعلنا من دون الرحمن آلية يعبدون"
+ },
+ {
+  "key": "043046",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "ولقد أرسلنا موسى بأياتنا إلى العون ومالئه فقال إني رسول رب العالمين"
+ },
+ {
+  "key": "043047",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "فلما جيأهم بأياتنا إذاهم منها يضحكون"
+ },
+ {
+  "key": "043048",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "ومن ريم من آيات إلا هي أكبر من أختيها وأخذناهم بالعذاب يرجعون"
+ },
+ {
+  "key": "043049",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وقالوا أيو الساحر دولنا ربك بما عهد عندك إننا لمهتدون"
+ },
+ {
+  "key": "043050",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "فلما كشفنا عليهم العذاب إذاهم ينكلون"
+ },
+ {
+  "key": "043051",
+  "kind": "transcription",
+  "recall": 0.882,
+  "exp_words": 17,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "وناذا في قومي قال قومي أليس لي ملكم هذه الأنار تجري من تحت أفلات بصرون"
+ },
+ {
+  "key": "043052",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "أم أنا خير من هذا الذي هو مهين ولا يكاد يبيين"
+ },
+ {
+  "key": "043053",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "فلأولاء القيا عليه أساورة من ذاب أو جي أماه الملاع"
+ },
+ {
+  "key": "043054",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "فاستخفقوا فأقاره إنهم كانوا قوم فاسيين"
+ },
+ {
+  "key": "043055",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "فلما أسفون تقمنى منهم فأغرقناهم عجمعين"
+ },
+ {
+  "key": "043056",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فجعلناهم سلفو ومثل للآخرين"
+ },
+ {
+  "key": "043057",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 9,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ولما ضرب يمثل إذا قوم يصددون"
+ },
+ {
+  "key": "043058",
+  "kind": "transcription",
+  "recall": 0.786,
+  "exp_words": 14,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وقالوا نخير أمه ما ضربوا لك إلا جدرى بالهم قوم خصمون"
+ },
+ {
+  "key": "043059",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 10,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "إنوا إلا عبد عمنا عليه وجعلناه بني إسراءيل"
+ },
+ {
+  "key": "043060",
+  "kind": "transcription",
+  "recall": 0.375,
+  "exp_words": 8,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ولون جعلنا منكم"
+ },
+ {
+  "key": "043061",
+  "kind": "transcription",
+  "recall": 0.7,
+  "exp_words": 10,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "الساعة فلا تمتر والتبعون هذا صراق مستفيم"
+ },
+ {
+  "key": "043062",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ولا يصدنكم الشيطان إنه لكم عدوم مبين"
+ },
+ {
+  "key": "043063",
+  "kind": "transcription",
+  "recall": 0.824,
+  "exp_words": 17,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ولم أعيساب البينات قارق جتك بالحكمة وليوبين لكم بعض الذي تختلفون فيه. الله وأقيعون"
+ },
+ {
+  "key": "043064",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "إن الله هو ربك فابده هذا صراق مستقيم"
+ },
+ {
+  "key": "043065",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "فخضل فالأحزاب من بيليم فويل للذين ظلموا من عذاب يوم أليم."
+ },
+ {
+  "key": "043066",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 10,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "هل يغرون إلا الساعة أنتأتيهم وهم لا يشعرون"
+ },
+ {
+  "key": "043067",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "الأخلاق يوم بعضوا لبعض عدود إلا المتقين"
+ },
+ {
+  "key": "043068",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 8,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "خوفنا عليكم اليوم ولا أنتم تحزنون."
+ },
+ {
+  "key": "043069",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "الذين آمنوا بآياتنا وكانوا مسلمين."
+ },
+ {
+  "key": "043070",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "هدخل الجنة وأزواجكك تحبرون"
+ },
+ {
+  "key": "043071",
+  "kind": "transcription",
+  "recall": 0.867,
+  "exp_words": 15,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "يطاف عليهم بصحاف أكواب وفيها ما تشته الأنفس وتلذل أعيون وأنتم فيها خالدون"
+ },
+ {
+  "key": "043072",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وتلك الجنة التي أورفتم عبما كنت تعملون"
+ },
+ {
+  "key": "043073",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "لكم"
+ },
+ {
+  "key": "043074",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "إن المجرمين في علاب جهن مخالدون"
+ },
+ {
+  "key": "043075",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "لا يفتر عليهم وهم فيهم بلسول"
+ },
+ {
+  "key": "043076",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وما ظلمناهم ولكن كانوا مظالمين"
+ },
+ {
+  "key": "043077",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "وناذو يمالك يقد علينا ربك قال إن كثون"
+ },
+ {
+  "key": "043078",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "لقد بالحق ولكن أكثركم للحق كاريون"
+ },
+ {
+  "key": "043079",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "أم أبرموا أمران فإننا مبريمون"
+ },
+ {
+  "key": "043080",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "أم يحسمون أننا لنسمى أسرهم ونجواهم بلو رسولنا لديهم يكبون"
+ },
+ {
+  "key": "043081",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "والإن كان لرحمن ولدو فأنا أول العابدين"
+ },
+ {
+  "key": "043082",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "سبحان رب السماوات والأرض رب العرش عما يصفون"
+ },
+ {
+  "key": "043083",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "فذروا يخوبوا ويلعبوا حتى يلاقوا يوموا الذي يواعدون"
+ },
+ {
+  "key": "043084",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وهو الذي في السماع الى وفي الأرض الى وهو الحكيم العليم"
+ },
+ {
+  "key": "043085",
+  "kind": "transcription",
+  "recall": 0.769,
+  "exp_words": 13,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وتبارك الذين القسماوات والأرض وما بينهما على المستاعت وإليه ترجعون"
+ },
+ {
+  "key": "043086",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "ولا يملك الذين يدعون من دونه الشفاعت إلا من شهد بالحق وم يعلمون"
+ },
+ {
+  "key": "043087",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ولأن سألتهم من خلقهم يقول الله فأننا يفكون"
+ },
+ {
+  "key": "043088",
+  "kind": "transcription",
+  "recall": 0.714,
+  "exp_words": 7,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وقيله إنها أولاقة ملدا يؤمنون"
+ },
+ {
+  "key": "043089",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "فصفح عنهم وكل سلام فسوف تعلمن"
+ }
+]
