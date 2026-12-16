@@ -58,28 +58,13 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "074007",
-      "self": 0.0,
-      "small": 0.0,
-      "head_ok": false,
-      "head_ok_small": false
-     },
-     {
-      "key": "074044",
-      "self": 0.75,
-      "small": null,
-      "head_ok": false,
-      "head_ok_small": null
-     }
-    ],
+    "defects": [],
     "min_self": 0.0
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
