@@ -445,9 +445,17 @@
   "kind": "transcription",
   "recall": 0.714,
   "exp_words": 7,
-  "matched": 5,
+  "matched": [
+   0,
+   null,
+   null,
+   2,
+   3,
+   4,
+   5
+  ],
   "muqatta": false,
-  "asr": "وإن الحق يأتوا إليهم الزعنين"
+  "asr": "وإن يكلوا الحق يأتوا إليهم الزعينين"
  },
  {
   "key": "024050",
