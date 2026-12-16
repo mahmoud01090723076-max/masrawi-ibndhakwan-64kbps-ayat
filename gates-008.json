@@ -22,14 +22,12 @@
     "ok": null
    },
    "gate5_text": {
-    "ok": false,
+    "ok": true,
     "files": 76,
     "expected_files": 76,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "008050"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "008001",
      "008007",
@@ -40,7 +38,6 @@
      "008034",
      "008036",
      "008048",
-     "008050",
      "008052",
      "008060",
      "008064",
@@ -50,7 +47,7 @@
      "008072"
     ],
     "iso_confirmed": [],
-    "min_recall": 0.077
+    "min_recall": 0.522
    },
    "gate6_size": {
     "ok": true,
@@ -59,7 +56,7 @@
    "spec_level": {
     "ok": true,
     "worst_lufs": -19.0,
-    "max_lufs": -19.0,
+    "max_lufs": -18.9,
     "max_tp": -7.3,
     "clipped_total": 0
    },
@@ -68,21 +65,13 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "008050",
-      "self": 0.0,
-      "small": 0.0,
-      "head_ok": false,
-      "head_ok_small": false
-     }
-    ],
-    "min_self": 0.0
+    "defects": [],
+    "min_self": 0.545
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
