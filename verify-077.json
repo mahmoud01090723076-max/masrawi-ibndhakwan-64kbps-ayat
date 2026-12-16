@@ -168,7 +168,16 @@
   "exp_words": 3,
   "matched": 3,
   "muqatta": false,
-  "asr": "كذلك رفع المجرمين"
+  "asr": "كذلك رفعل بالمجرمين"
+ },
+ {
+  "key": "077019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ويلو يومئذ للمكذبين"
  },
  {
   "key": "077020",

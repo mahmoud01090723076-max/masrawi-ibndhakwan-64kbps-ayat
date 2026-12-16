@@ -444,12 +444,12 @@
    "kind": "ayah",
    "start": null,
    "end": null,
-   "dur": 12.38,
+   "dur": 5.13,
    "lufs": -19.0,
-   "tp": -8.9,
+   "tp": -10.3,
    "lra": 0.0,
-   "mp3_dur": 12.38,
-   "size": 99682,
+   "mp3_dur": 5.13,
+   "size": 41794,
    "cov": [
     3,
     3
@@ -458,7 +458,31 @@
     [
      580,
      162.17,
-     174.55
+     167.3
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "077019",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 7.1,
+   "lufs": -19.0,
+   "tp": -9.5,
+   "lra": 0.0,
+   "mp3_dur": 7.1,
+   "size": 57468,
+   "cov": [
+    3,
+    3
+   ],
+   "segs": [
+    [
+     580,
+     167.3,
+     174.4
     ]
    ],
    "expected": null
