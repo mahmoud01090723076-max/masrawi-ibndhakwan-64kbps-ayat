@@ -22,6 +22,8 @@ def main():
             for w in v.get("words", []):
                 if w.get("char_type_name") == "end":
                     continue
+                if not norm(w["text_uthmani"]):
+                    continue  # waqf mark / pure diacritics: not a word
                 words.append((int(w["page_number"]), int(sk), int(ak), w["text_uthmani"],
                               int(w.get("line_number") or 0)))
     pages = {}

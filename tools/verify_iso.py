@@ -12,6 +12,7 @@ from qtext_build import norm
 
 W = "/downloads/work"
 THRESH = 0.65
+ISO_MODEL = "small"
 
 def expected_by_key():
     d = {}
@@ -43,13 +44,16 @@ def main(S):
     todo = [f for f in rep["files"] if f.get("size") and (f["recall"] < THRESH)]
     out = []
     if todo:
-        m = WhisperModel("base", device="cpu", compute_type="int8", cpu_threads=1, num_workers=1)
+        m = WhisperModel(ISO_MODEL, device="cpu", compute_type="int8", cpu_threads=1, num_workers=1)
         for f in todo:
             mp3 = f"{W}/out/{f['key']}.mp3"
             segs, info = m.transcribe(mp3, language="ar", beam_size=5, word_timestamps=True,
                                       vad_filter=False, condition_on_previous_text=False)
-            words = [norm(w.word) for s in segs for w in (s.words or [])]
-            text = " ".join(s.text.strip() for s in segs)
+            words, texts = [], []
+            for s in segs:
+                texts.append(s.text.strip())
+                words += [norm(w.word) for w in (s.words or [])]
+            text = " ".join(texts)
             r = recall(exp.get(f["key"], []), [w for w in words if w])
             out.append({"key": f["key"], "recall_page": f["recall"], "recall_iso": round(r, 3),
                         "verdict": "short_but_complete" if r >= THRESH else "block",
