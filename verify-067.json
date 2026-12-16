@@ -227,11 +227,11 @@
  {
   "key": "067025",
   "kind": "transcription",
-  "recall": 0.714,
+  "recall": 0.857,
   "exp_words": 7,
   "matched": 5,
   "muqatta": false,
-  "asr": "ويقون الواد إن كنت صادقين"
+  "asr": "20. ويقولون متاذ الواد إن كنتم صادفين"
  },
  {
   "key": "067026",
