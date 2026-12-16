@@ -42,9 +42,9 @@
     "zero_byte": []
    },
    "spec_level": {
-    "ok": false,
+    "ok": true,
     "worst_lufs": -19.1,
-    "max_lufs": -18.8,
+    "max_lufs": -18.9,
     "max_tp": -8.3,
     "clipped_total": 0
    },
@@ -59,7 +59,7 @@
     "min_self": 0.667
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
