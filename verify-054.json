@@ -244,8 +244,8 @@
  },
  {
   "key": "054027",
-  "kind": "transcription",
-  "recall": 0.286,
+  "kind": "pass",
+  "recall": 1.0,
   "exp_words": 7,
   "matched": 2,
   "muqatta": false,
