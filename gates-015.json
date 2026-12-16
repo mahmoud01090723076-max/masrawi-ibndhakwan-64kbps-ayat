@@ -73,6 +73,10 @@
     "max_tp": -8.2,
     "clipped_total": 0
    },
+   "gate7_gaps": {
+    "ok": true,
+    "gaps": []
+   },
    "continuous_cuts": [],
    "all_pass": true
   }
