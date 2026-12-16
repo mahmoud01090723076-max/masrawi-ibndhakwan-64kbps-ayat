@@ -684,6 +684,15 @@
   "asr": ""
  },
  {
+  "key": "018076",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "قال إن سألتك عن شيء بعدها فلا تصاحبني قد بلغت من لدني"
+ },
+ {
   "key": "018077",
   "kind": "pass",
   "recall": 1.0,
