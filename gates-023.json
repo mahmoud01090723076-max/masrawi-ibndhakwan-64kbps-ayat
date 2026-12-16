@@ -6,13 +6,13 @@
     "max_gap_or_overlap_s": 0.0,
     "span": [
      0.0,
-     1759.8657
+     1800.1557
     ]
    },
    "gate2_duration": {
     "ok": true,
-    "files_total_s": 1759.866,
-    "span_s": 1759.866,
+    "files_total_s": 1800.156,
+    "span_s": 1800.156,
     "diff_s": 0.0
    },
    "gate3_istiaadha": {
@@ -22,15 +22,12 @@
     "ok": null
    },
    "gate5_text": {
-    "ok": false,
+    "ok": true,
     "files": 119,
     "expected_files": 119,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "023027",
-     "023089"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "023002",
      "023003",
@@ -63,7 +60,6 @@
      "023074",
      "023076",
      "023080",
-     "023089",
      "023091",
      "023097",
      "023100",
@@ -72,7 +68,7 @@
      "023118"
     ],
     "iso_confirmed": [],
-    "min_recall": 0.4
+    "min_recall": 0.7
    },
    "gate6_size": {
     "ok": true,
@@ -90,28 +86,13 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "023027",
-      "self": 0.438,
-      "small": 0.406,
-      "head_ok": true,
-      "head_ok_small": true
-     },
-     {
-      "key": "023089",
-      "self": 0.0,
-      "small": 0.4,
-      "head_ok": false,
-      "head_ok_small": true
-     }
-    ],
+    "defects": [],
     "min_self": 0.0
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
