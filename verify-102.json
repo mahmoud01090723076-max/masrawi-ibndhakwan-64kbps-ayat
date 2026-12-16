@@ -1,0 +1,83 @@
+[
+ {
+  "key": "102000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "102001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "كم التكافر"
+ },
+ {
+  "key": "102002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "حتى زرتم المقابر"
+ },
+ {
+  "key": "102003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "كلا سوف تعلمون"
+ },
+ {
+  "key": "102004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ثم كلا سوف تعلمون"
+ },
+ {
+  "key": "102005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "كلا لو تعلمون علم اليكيل"
+ },
+ {
+  "key": "102006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "لترون الجحيم"
+ },
+ {
+  "key": "102007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ثم لترونها عين اليكين"
+ },
+ {
+  "key": "102008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ثم لتسألن يومئذ عن النعيم"
+ }
+]
