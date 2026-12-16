@@ -135,6 +135,11 @@ def main():
             print("no build for", S); continue
         r = json.load(open(bf))
         files = [f for f in r["files"] if "key" in f and "dur" in f]
+        import release_gate
+        rg = release_gate.check(S)
+        json.dump(rg, open(f"{W}/reports/release_gate_{S:03d}.json", "w"), ensure_ascii=False, indent=1)
+        if not rg["pass"]:
+            print(json.dumps({"surah": S, "skip": "release_gate", "defects": rg["defects"]}, ensure_ascii=False)); continue
         exp_n = counts[S] + (0 if S in (1, 9) else 1)
         if r.get("pending") or len([f for f in r["files"] if f.get("size")]) != exp_n:
             print(json.dumps({"surah": S, "skip": "incomplete",
