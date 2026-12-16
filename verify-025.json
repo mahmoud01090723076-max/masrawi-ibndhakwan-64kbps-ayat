@@ -1,0 +1,704 @@
+[
+ {
+  "key": "025000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بس إلا رحمن رحيم"
+ },
+ {
+  "key": "025001",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "تبارك اللذين الزل الفرقان على عبدين العالمين نذير"
+ },
+ {
+  "key": "025002",
+  "kind": "transcription",
+  "recall": 0.789,
+  "exp_words": 19,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "الذين القسماعات والأرض ولم يدخذ ولا ولم يكن له شريك في الملك وخالق كل شيء"
+ },
+ {
+  "key": "025003",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 22,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "من دونه آلئة لا يخلقون شيئا وهم يخلقون ولا يملكون لأفسهم ضرط ولا نفعا ولا يملكون موتا ولا ونا وننشورا"
+ },
+ {
+  "key": "025004",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 16,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "وقال الذين كفروا إن هذا إلا إفه نفترى وأعلى آخرون فقد موزورة."
+ },
+ {
+  "key": "025005",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 9,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وقالوا أساطيه الاولينك عليه بكرة واصيلة."
+ },
+ {
+  "key": "025006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "كل أنزله الذي يعلم السر وفي السماوات والأرض. إنه كان غفور رحيما."
+ },
+ {
+  "key": "025007",
+  "kind": "transcription",
+  "recall": 0.938,
+  "exp_words": 16,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "وقالوا ما لهذا الرسول يقول الطعاما وينشيف الاسواق لولا أولزل إلي لك يكون معه نذيرا"
+ },
+ {
+  "key": "025008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 17,
+  "matched": 17,
+  "muqatta": false,
+  "asr": "أول القائل إلي كنز أو تكون له جنة كل منها وقالَ الظالمون إنت تبعون إلا رجل مستحورة"
+ },
+ {
+  "key": "025009",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "كيف ضربوا لك الأمثال فضلوا فلا يستطيعون سبيلا"
+ },
+ {
+  "key": "025010",
+  "kind": "transcription",
+  "recall": 0.824,
+  "exp_words": 17,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "تبارك الذي جعلك خيرا من ذلك جناة تجري من تحتها الانهار ويجعل لك صورة"
+ },
+ {
+  "key": "025011",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "بل بساعة وأعتدنا لمن كنذب بساعة سعير"
+ },
+ {
+  "key": "025012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "إذا رأتهم من مكان بعيد سمع لها تغيض وزفيرا"
+ },
+ {
+  "key": "025013",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "وإذا ألقوا مننا مكان أرضيقا مقر تعوذنا فبورة"
+ },
+ {
+  "key": "025014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "لا تدعوا اليوم ثبورا واحدا ودعوا ثبورا كفيرا"
+ },
+ {
+  "key": "025015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "كل أذلك خير أن جنة الخلد التي وعيد المتقون كانت لهم جزاء ومصيرا"
+ },
+ {
+  "key": "025016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "لهم في أما يشاءون خالدين كان على ربك وعدا مسؤولا"
+ },
+ {
+  "key": "025017",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 16,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ويوم لاحشرهم وما يعبدون من دون الله فنقولوا أنتم أبلتم عبادها لا ضل السبين"
+ },
+ {
+  "key": "025018",
+  "kind": "transcription",
+  "recall": 0.952,
+  "exp_words": 21,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "قالوا سبحارك ما كان ينبغي لنا أن ندخذ من دولك من أوليا مدتعتهم وأباءهم حتى نسل ذكر وكانوا قوماً بورا"
+ },
+ {
+  "key": "025019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "فقد كدبكم بما تقولون فما يستطيعون صرفا ولا نصرى وما يظلم منكم نذق عذاب كبيرا"
+ },
+ {
+  "key": "025020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 20,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "وما أرسلنا قبل كمين المرسلين إلا إنهم يقولون الطعامة ويمشون في الأسواء وجعلنا بعضكم لبعض تنة أتصبيرون وكان ربك بصيرا"
+ },
+ {
+  "key": "025021",
+  "kind": "transcription",
+  "recall": 0.947,
+  "exp_words": 19,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "وقال الذين لا يرجون لقاءنا لولا أنزل علينا الملائكة أو نرى ربنا لقد استكبر في أفشهم وعتوغتوا ونكبيرا"
+ },
+ {
+  "key": "025022",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "يوم يرون الملاقي الشراء يوم للمجرمين ويقولون حجر محجورا"
+ },
+ {
+  "key": "025023",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "وقدمنا إلى ما عملوا من عمل فجعلناها الثورة."
+ },
+ {
+  "key": "025024",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "أصحاب الجنة يوم خيرا مستقروا وأحسن مقيلة"
+ },
+ {
+  "key": "025025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ويوم تشفق السماق بالغمام والزيل الملائكة تنزيلة"
+ },
+ {
+  "key": "025026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "الملق يوم الحق للرحمن وكان يوم على الكافرين عسيرا"
+ },
+ {
+  "key": "025027",
+  "kind": "transcription",
+  "recall": 0.818,
+  "exp_words": 11,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ويوم يعب الظالم على يدين يقول ما رسول سبيلا"
+ },
+ {
+  "key": "025028",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ويلة ليتني لم أتخد فلاً خليلا"
+ },
+ {
+  "key": "025029",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "لقد أضلني عن الذكر بعد إذ أني وكان الشيطان للإنسان خذوله"
+ },
+ {
+  "key": "025030",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وقال الرسول رب إن قومت تخذوا هذا أن مهجورة"
+ },
+ {
+  "key": "025031",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وكذلك جعلنا لكل نبياً عذو ومن المجرمين وكفام ربك هاد ونصيرا"
+ },
+ {
+  "key": "025032",
+  "kind": "transcription",
+  "recall": 0.933,
+  "exp_words": 15,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "وقال الذين كفرون لو لنصل علي القرآن جملة واحدة كذلك لنوت فعادك ورطناه ترطيلا"
+ },
+ {
+  "key": "025033",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ولا يأتونك بمثل إلا جدناك بالحق وأحسن تفسيرا"
+ },
+ {
+  "key": "025034",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "الذين يفشرون على وجههم إلى جهن إكشر مكان واضل سهلا"
+ },
+ {
+  "key": "025035",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ولقد آتين موسى الكتاب وجعلنا معه أخوه بون وزيره"
+ },
+ {
+  "key": "025036",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ندهبا إلى القوم الذي بأياتنا فذمرناهم تدميرا"
+ },
+ {
+  "key": "025037",
+  "kind": "transcription",
+  "recall": 0.692,
+  "exp_words": 13,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وقوم رسول أغرقناهم وجعلناهم لنا وآتدنا للضعلمين عذاب أليما"
+ },
+ {
+  "key": "025038",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "وعدا وتمودا وأصحاب روسي وكونونا بين ذلك كثيرة"
+ },
+ {
+  "key": "025039",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وكلض ربنا أمثال وكلض تبارنا تتبير"
+ },
+ {
+  "key": "025040",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "ولقد أتوا على القرية التي أمطرت نطر السن فلا يكونوا يرونها بل كانوا لا يوجدون نسورة"
+ },
+ {
+  "key": "025041",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وإذا رأوك تخذونك إلا هزو آذ الذي ابعت الله رسولة"
+ },
+ {
+  "key": "025042",
+  "kind": "transcription",
+  "recall": 0.941,
+  "exp_words": 17,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "إن يغلنا عن آلهاتنا لا أم صبرنا عليها سوف يعلمون حين يرون العذاب من أضل سبيلا"
+ },
+ {
+  "key": "025043",
+  "kind": "transcription",
+  "recall": 0.333,
+  "exp_words": 9,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "أرأيت من التخذ"
+ },
+ {
+  "key": "025044",
+  "kind": "transcription",
+  "recall": 0.867,
+  "exp_words": 15,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "أم تحسب أن أكثرهم يسمعون أو يعقلون إنهم إلا كالأنعام بلهم أضل سفيلة"
+ },
+ {
+  "key": "025045",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "ألم ترى إلى ربك كيف مدى الظل ولا شيء لجعله ساكنا ثم جعلنا الشمس عليه دليلا"
+ },
+ {
+  "key": "025046",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ثم قبضناه إلينا قبض يسيرا"
+ },
+ {
+  "key": "025047",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وهو الذي جعل لكم الليلة لباسا والنوم سباة وجعل نهارا شورا"
+ },
+ {
+  "key": "025048",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "وهو الذي أرسل الرياح نشرى بين يدي رحمته وأنزلنا من السماء ماء طهورة"
+ },
+ {
+  "key": "025049",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "لنحي بي بلدة ميتا ونسكيه مما خلقنا أنعاما وأناسي كثيرا"
+ },
+ {
+  "key": "025050",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ولقد صرفنا بينهم ليذكروا فأباء أكثر الناس إلا كفورا"
+ },
+ {
+  "key": "025051",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ولو شيحنا لبعثنا في كل قرية نذيرا"
+ },
+ {
+  "key": "025052",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فلا تطع الكافرين وجايدهم به جهادا كبيرا"
+ },
+ {
+  "key": "025053",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "وهو الذي مرجى البحرين هذا عب فرات واذا ملح أجاج وجعل بينهما برزخ وحجرا محجورة"
+ },
+ {
+  "key": "025054",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "وهو الذي خلق من الماء بشرا فجعلوا نسبا وصهرا وكان ربك قديرا"
+ },
+ {
+  "key": "025055",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ويعبدون من دون الله ما لا ينفعهم ولا يضرهم وكان الكافر على ربي ضهيرا"
+ },
+ {
+  "key": "025056",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وما أرسلناك إلا مبشرون ونذيرون"
+ },
+ {
+  "key": "025057",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "كل ما أسألكم علي من أجر إلا من شيء أن يدخذ إلى ربي سبيلا"
+ },
+ {
+  "key": "025058",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "وتوكل على الحقي الذي لا يموت وسفح بحمده وكفى به بذنوب عباده خبيرة"
+ },
+ {
+  "key": "025059",
+  "kind": "transcription",
+  "recall": 0.941,
+  "exp_words": 17,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "الذيخ لق السموات والأرض وما بينهما في ستعيام ثم استوال على العرش الرحمن فسأل به خبيرا"
+ },
+ {
+  "key": "025060",
+  "kind": "transcription",
+  "recall": 0.846,
+  "exp_words": 13,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وإذا جدول الرحمن قال ومر رحمن سجد لماذا مرنا وزادهم نفسورا"
+ },
+ {
+  "key": "025061",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "فبارك الذي جعل في السماع بروجا وجعل فيها سراجا وقمر مني"
+ },
+ {
+  "key": "025062",
+  "kind": "transcription",
+  "recall": 0.846,
+  "exp_words": 13,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وهو الذين الليلة هارف لمن أرادة أن يدكرا أو أراد شكورة"
+ },
+ {
+  "key": "025063",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "وعباد رحمان الذين يمشون على الأرض هون وإذا خاطبوا الجهلون قالوا سلاما"
+ },
+ {
+  "key": "025064",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "والذين يبيتون لربهم سجد وقياما"
+ },
+ {
+  "key": "025065",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "والذين يقولون رب نصرف عننا عذاب جهنما إن عذابا كان غراما"
+ },
+ {
+  "key": "025066",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "إن مستقر ومقامة"
+ },
+ {
+  "key": "025067",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "والذين إذا أفقوا لم يسرف ولم يقتروا وكان بين ذلك قواما"
+ },
+ {
+  "key": "025068",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 22,
+  "matched": 22,
+  "muqatta": false,
+  "asr": "والذين لا يدعون مع الله إلى أخر ولا يقطلون نفس التي حظم الله إلا بالحق ولا يسنون ومن يفعل ذلك يلقى أثاما"
+ },
+ {
+  "key": "025069",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "يضع عذاب يوم الثيامة ويخلد فيه مهانا"
+ },
+ {
+  "key": "025070",
+  "kind": "transcription",
+  "recall": 0.938,
+  "exp_words": 16,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "إلا منت آمن وعمل عمل صالحا فأولئك يبدل الله سيئاتٍ حسنات وكان الله غفور الرحيمة"
+ },
+ {
+  "key": "025071",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ومن تاب وعمل صالحا فإنه يتوب إلى تابق"
+ },
+ {
+  "key": "025072",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "والذين لا يشهدون الزورة وإذا مرواب اللغو مرواك راما"
+ },
+ {
+  "key": "025073",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "والذين إذاذوا قروا بآيات ربهم لم يخروا عليها وميانا"
+ },
+ {
+  "key": "025074",
+  "kind": "transcription",
+  "recall": 0.769,
+  "exp_words": 13,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "والذين يقولون ربنا بلنا من أزواجنا آيون وجعلنا للمتكينه ماما"
+ },
+ {
+  "key": "025075",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "يجزون الغوفة بما صبر ويُلقون فيها تحيّة وسلامة"
+ },
+ {
+  "key": "025076",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "خالدين فيها حسنات مستقر ومقاما"
+ },
+ {
+  "key": "025077",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "كل ما يعبقوا بكم ربه لولدواءكم فقد كدبتهم فسوف يكونوا لزاما"
+ }
+]
