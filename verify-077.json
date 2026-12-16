@@ -1,0 +1,461 @@
+[
+ {
+  "key": "077000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "077001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "والمرسلات عرفة"
+ },
+ {
+  "key": "077002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "فلعاصفات عصفة"
+ },
+ {
+  "key": "077003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "والناشرات نشراء"
+ },
+ {
+  "key": "077004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "فالفارقات فرقاء"
+ },
+ {
+  "key": "077005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "القيات ذكرى"
+ },
+ {
+  "key": "077006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "مذرًا أو نذرًا"
+ },
+ {
+  "key": "077007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "إنما تنوعدون لواكع"
+ },
+ {
+  "key": "077008",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "فإذا النجوم"
+ },
+ {
+  "key": "077009",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا السما أفرجت"
+ },
+ {
+  "key": "077010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا الجبال نسفت"
+ },
+ {
+  "key": "077011",
+  "kind": "transcription",
+  "recall": 0.333,
+  "exp_words": 3,
+  "matched": 1,
+  "muqatta": false,
+  "asr": "وإذا"
+ },
+ {
+  "key": "077012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "لأي يوم أدلت"
+ },
+ {
+  "key": "077013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "ليوم الفصط"
+ },
+ {
+  "key": "077014",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وما أدريكما يوم الفصط"
+ },
+ {
+  "key": "077015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ويلو يوم للمكذبين"
+ },
+ {
+  "key": "077016",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "ألنه أولين"
+ },
+ {
+  "key": "077017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ثم نتذعون الآخرين"
+ },
+ {
+  "key": "077018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "كذلك رفع المجرمين"
+ },
+ {
+  "key": "077019",
+  "kind": "transcription",
+  "recall": 0.333,
+  "exp_words": 3,
+  "matched": 1,
+  "muqatta": false,
+  "asr": "ويلوية"
+ },
+ {
+  "key": "077020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ألم نخلقكم من ما إمهين"
+ },
+ {
+  "key": "077021",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فجعلناه في قرار مكيد"
+ },
+ {
+  "key": "077022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "إلى قدر معلوم"
+ },
+ {
+  "key": "077023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فقدرنا فنعم القادرود"
+ },
+ {
+  "key": "077024",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ويلو يوم للمكذبين"
+ },
+ {
+  "key": "077025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "لم نجعل الأرضك فاتا"
+ },
+ {
+  "key": "077026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "أحياء أمواتا"
+ },
+ {
+  "key": "077027",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وجعلنا فيه رواسي وأسقناكم ما أفراتا"
+ },
+ {
+  "key": "077028",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ويلو يوم للمكذبين"
+ },
+ {
+  "key": "077029",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "يوطلقوا إلى ما قلتم بيتكذبون"
+ },
+ {
+  "key": "077030",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "يوطلقوا إلى ظل لنذي ثلاث شعب"
+ },
+ {
+  "key": "077031",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "لا ظلي ولا يغني من الله"
+ },
+ {
+  "key": "077032",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "إنها ترمي بشرر القص"
+ },
+ {
+  "key": "077033",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "كأنه جمالات صف"
+ },
+ {
+  "key": "077034",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ويلو يوم ذبين"
+ },
+ {
+  "key": "077035",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "هذا يوم لا ياطقون"
+ },
+ {
+  "key": "077036",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ولا يؤذن لهم تذيرون"
+ },
+ {
+  "key": "077037",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ويلو يوم ذبين"
+ },
+ {
+  "key": "077038",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "هذا يوم الفصل جمعناكم والأولين"
+ },
+ {
+  "key": "077039",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "فإن كان لكم كيد فكيدون"
+ },
+ {
+  "key": "077040",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ويلو يوم للمكن"
+ },
+ {
+  "key": "077041",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "إن المتقين في ظلال وعيون"
+ },
+ {
+  "key": "077042",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وفواجها ما يشتهون"
+ },
+ {
+  "key": "077043",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 6,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "كلو بما كنت تعملون"
+ },
+ {
+  "key": "077044",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "إن كذلك نجز المحسنين"
+ },
+ {
+  "key": "077045",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ويلو يوم للمكذبين"
+ },
+ {
+  "key": "077046",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "كلو وتمتعوق للا إنك مجرمون"
+ },
+ {
+  "key": "077047",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ويلو يوم للمكذبين"
+ },
+ {
+  "key": "077048",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وإذا قيل له مركاولا يوكعون"
+ },
+ {
+  "key": "077049",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ويلو يوم للمكذبين"
+ },
+ {
+  "key": "077050",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي حديث بعده يؤمنون"
+ }
+]
