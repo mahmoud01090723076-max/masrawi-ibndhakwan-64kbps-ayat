@@ -2,7 +2,7 @@
 # Download missing page mp3s from archive.org direct server, verify size vs metadata, atomic mv.
 set -u
 cd /downloads/work
-[ -s meta.json ] || cp /tmp/meta.json meta.json
+[ -s meta.json ] || curl -sS --max-time 60 -o meta.json https://archive.org/metadata/almasrawi-qiraat-ibndhakwan
 S=$(jq -r .server meta.json); D=$(jq -r .dir meta.json)
 mkdir -p pages
 dl() {

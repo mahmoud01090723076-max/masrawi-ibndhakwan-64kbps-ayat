@@ -69,6 +69,10 @@ def gates(S, files, counts):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     push = "--no-push" not in sys.argv
+    branch = "main"
+    for a in sys.argv[1:]:
+        if a.startswith("--branch="):
+            branch = a.split("=", 1)[1]
     counts = ayah_counts()
     done = []
     for a in args:
@@ -103,7 +107,7 @@ def main():
         git("-c", "user.name=mahmoud", "-c", "user.email=mahmoud@example.com",
             "commit", "-m", f"surah {S:03d}: {len(files)} files")
     if done and push:
-        git("push", "origin", "HEAD:main")
+        git("push", "origin", f"HEAD:{branch}")
     print(json.dumps({"released": done}, ensure_ascii=False))
 
 if __name__ == "__main__":
