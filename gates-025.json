@@ -2,17 +2,17 @@
  "surahs": {
   "25": {
    "gate1_contiguity": {
-    "ok": false,
-    "max_gap_or_overlap_s": 0.05,
+    "ok": true,
+    "max_gap_or_overlap_s": 0.0,
     "span": [
      0.0,
-     1277.8619
+     1277.8119
     ]
    },
    "gate2_duration": {
     "ok": true,
-    "files_total_s": 1277.862,
-    "span_s": 1277.862,
+    "files_total_s": 1277.812,
+    "span_s": 1277.812,
     "diff_s": 0.0
    },
    "gate3_istiaadha": {
@@ -90,7 +90,7 @@
     "min_self": 0.6
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
