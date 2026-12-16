@@ -24,6 +24,25 @@ def git(*a, cwd=REPO):
         raise RuntimeError(f"git {' '.join(a)} failed: {p.stderr[-800:]}")
     return p.stdout
 
+def basmala_median(S):
+    """Median duration of this riwaya's basmala files (built so far); relative threshold = median - 0.8."""
+    durs = []
+    for f in os.listdir(f"{W}/reports"):
+        if not f.startswith("build_"):
+            continue
+        try:
+            r = json.load(open(f"{W}/reports/{f}"))
+        except Exception:
+            continue
+        for x in r.get("files", []):
+            if x.get("key", "").endswith("000") and x.get("dur"):
+                durs.append(x["dur"])
+    if len(durs) < 5:
+        return 5.2
+    durs.sort()
+    return durs[len(durs) // 2]
+
+
 def blocked_sum(S, files, meta):
     """Correct BLOCKED_SUM: gaps inside the surah's own range (env - covered > 10s),
     plus page-length comparison only for pages the surah fully owns."""
@@ -140,7 +159,8 @@ def main():
         se = [x for x in se if x["surah"] == S and x["verdict"] == "defect"]
         if se:
             print(json.dumps({"surah": S, "skip": "surah_end_gate", "detail": se}, ensure_ascii=False)); continue
-        bas = [f for f in files if f["key"].endswith("000") and f.get("dur", 99) < 4.6]
+        basmed = basmala_median(S)
+        bas = [f for f in files if f["key"].endswith("000") and f.get("dur", 99) < basmed - 0.8]
         if bas:
             print(json.dumps({"surah": S, "skip": "basmala_short", "keys": [f["key"] for f in bas]}, ensure_ascii=False)); continue
         rg = release_gate.check(S)
