@@ -48,6 +48,18 @@ def concat_wavs(paths, dst):
     os.remove(lst)
 
 def measure(path):
+    """Integrated loudness + true peak of an mp3, via loudnorm pass1 (robust)."""
+    p = run(["ffmpeg", "-y", "-v", "info", "-i", path,
+             "-af", "loudnorm=I=-19:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"])
+    m = re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", p.stderr, re.S)
+    if m:
+        try:
+            d = json.loads(m.group(0))
+            i = float(d["input_i"]); tp = float(d["input_tp"])
+            if i > -70:
+                return i, tp
+        except Exception:
+            pass
     p = run(["ffmpeg", "-y", "-v", "info", "-i", path, "-af", "ebur128=peak=true", "-f", "null", "-"])
     tail = p.stderr[p.stderr.rfind("Summary"):]
     i = re.search(r"I:\s+(-?[\d.]+) LUFS", tail)
@@ -72,7 +84,7 @@ def loudnorm_encode(src_wav, dst_mp3):
              "-write_xing", "1", "-id3v2_version", "0", dst_mp3])
     enc("")
     lufs, tp = measure(dst_mp3)
-    for _ in range(2):
+    for _ in range(3):
         if lufs is None or abs(lufs - LUFS_I) <= 0.05:
             break
         delta = LUFS_I - lufs
@@ -198,6 +210,9 @@ def build(S, dry=False, budget=1e9):
                     "segs": [[p, round(a, 3), round(b, 3)] for p, a, b in f["segs"]],
                     "asr_text": f["asr_text"]})
         os.remove(src)
+        if len(res) % 20 == 0:
+            json.dump({"surah": S, "blocked": [], "files": res, "pending": ["..."]},
+                      open(rep_path, "w"), ensure_ascii=False, indent=1)
     return {"surah": S, "blocked": [], "files": res, "pending": pending}
 
 if __name__ == "__main__":
