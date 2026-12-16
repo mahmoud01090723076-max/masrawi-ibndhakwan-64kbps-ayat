@@ -1,0 +1,119 @@
+{
+ "surahs": {
+  "43": {
+   "gate1_contiguity": {
+    "ok": true,
+    "max_gap_or_overlap_s": 0.0,
+    "span": [
+     0.0,
+     1302.658
+    ]
+   },
+   "gate2_duration": {
+    "ok": true,
+    "files_total_s": 1302.658,
+    "span_s": 1302.658,
+    "diff_s": 0.0
+   },
+   "gate3_istiaadha": {
+    "ok": null
+   },
+   "gate4_sadaq": {
+    "ok": null
+   },
+   "gate5_text": {
+    "ok": false,
+    "files": 90,
+    "expected_files": 90,
+    "missing": [],
+    "extra": [],
+    "cut_defects": [
+     "043073"
+    ],
+    "asr_artifacts": [
+     "043003",
+     "043004",
+     "043007",
+     "043009",
+     "043010",
+     "043011",
+     "043013",
+     "043016",
+     "043017",
+     "043018",
+     "043019",
+     "043020",
+     "043022",
+     "043024",
+     "043029",
+     "043030",
+     "043033",
+     "043035",
+     "043038",
+     "043039",
+     "043040",
+     "043041",
+     "043045",
+     "043047",
+     "043048",
+     "043049",
+     "043050",
+     "043051",
+     "043053",
+     "043054",
+     "043057",
+     "043058",
+     "043059",
+     "043060",
+     "043061",
+     "043063",
+     "043064",
+     "043066",
+     "043068",
+     "043070",
+     "043071",
+     "043073",
+     "043076",
+     "043078",
+     "043080",
+     "043081",
+     "043085",
+     "043088"
+    ],
+    "iso_confirmed": [],
+    "min_recall": 0.167
+   },
+   "gate6_size": {
+    "ok": true,
+    "zero_byte": []
+   },
+   "spec_level": {
+    "ok": true,
+    "worst_lufs": -19.0,
+    "max_lufs": -18.9,
+    "max_tp": -6.2,
+    "clipped_total": 0
+   },
+   "gate7_gaps": {
+    "ok": true,
+    "gaps": []
+   },
+   "gate8_selfver": {
+    "ok": false,
+    "missing": [],
+    "defects": [
+     {
+      "key": "043073",
+      "self": 0.0,
+      "small": 0.167,
+      "head_ok": false,
+      "head_ok_small": false
+     }
+    ],
+    "min_self": 0.0
+   },
+   "continuous_cuts": [],
+   "all_pass": false
+  }
+ }
+}
