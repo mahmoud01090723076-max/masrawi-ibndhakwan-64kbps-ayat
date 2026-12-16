@@ -96,7 +96,7 @@
   "exp_words": 8,
   "matched": 8,
   "muqatta": false,
-  "asr": "لقد أنزلنا إليكم كتابا فيه ذكركم أفلا تعقلون"
+  "asr": ""
  },
  {
   "key": "021011",
@@ -601,6 +601,15 @@
   "matched": 7,
   "muqatta": false,
   "asr": "قول أفتعبدون من دون الله ما قلوا"
+ },
+ {
+  "key": "021067",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": ""
  },
  {
   "key": "021068",
