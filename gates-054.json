@@ -73,13 +73,13 @@
     "defects": [
      {
       "key": "054027",
-      "self": 0.143,
+      "self": 0.0,
       "small": 0.286,
       "head_ok": false,
       "head_ok_small": false
      }
     ],
-    "min_self": 0.143
+    "min_self": 0.0
    },
    "continuous_cuts": [],
    "all_pass": false
