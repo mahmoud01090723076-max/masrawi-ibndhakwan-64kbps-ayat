@@ -22,14 +22,12 @@
     "ok": null
    },
    "gate5_text": {
-    "ok": false,
+    "ok": true,
     "files": 100,
     "expected_files": 100,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "015032"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "015001",
      "015006",
@@ -59,6 +57,9 @@
      "015086",
      "015088"
     ],
+    "iso_confirmed": [
+     "015032"
+    ],
     "min_recall": 0.625
    },
    "gate6_size": {
@@ -66,14 +67,14 @@
     "zero_byte": []
    },
    "spec_level": {
-    "ok": false,
-    "worst_lufs": -19.6,
+    "ok": true,
+    "worst_lufs": -19.1,
     "max_lufs": -19.0,
     "max_tp": -8.2,
     "clipped_total": 0
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
