@@ -1,0 +1,110 @@
+[
+ {
+  "key": "062000",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "بس الرحمن الرحيم"
+ },
+ {
+  "key": "062001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "يسم الله ما في السماوات وما في الأرض الملك القدوش العزيز الحكيم"
+ },
+ {
+  "key": "062002",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 21,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "والذي بعث في الأمين رسولا منهم يتلوا عليم آياته ويزكين ويعلموا الكتاب والحكمة وإن كانوا من قبل لفضل"
+ },
+ {
+  "key": "062003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "وأخرين منهم لم يلحق بهم وهو العزيز الحكيم."
+ },
+ {
+  "key": "062004",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 10,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ذلك فضل الله يُتيم يشاء. والله فضل العظيم."
+ },
+ {
+  "key": "062005",
+  "kind": "transcription",
+  "recall": 0.87,
+  "exp_words": 23,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "مثل الذين خملوا التعوري تثم للم يحملوا ثل الحمير يحملوا أسفارا القوم الذي بآيات الله والله لا يهد القوم الظالمين"
+ },
+ {
+  "key": "062006",
+  "kind": "transcription",
+  "recall": 0.941,
+  "exp_words": 17,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "كل أيها الذين هادوا إلزعمتم أنكم ليأ الله من دول الناس فتمن الموت إن كنتم صادقين"
+ },
+ {
+  "key": "062007",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ولا يتمن عبداً بما قد والله عليم بالضالمين"
+ },
+ {
+  "key": "062008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 18,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "كل إن الموت الذي تفرون منه فإنه لكيكم ثم تردون إلى عالم الغيب والشهدت فينبهكم بما كنتم تعملون"
+ },
+ {
+  "key": "062009",
+  "kind": "transcription",
+  "recall": 0.952,
+  "exp_words": 21,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "الذين آمنوا إذا نوديا للصلاة من يوم الجمعة فسعوا إلى ذكر الله ودعوا البيع. ذلكم خير لكم إن كنتم تعلمون."
+ },
+ {
+  "key": "062010",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 15,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "فإذا قضيات الصلاة الارض وبتغم فضل الله وذكر الله كثيرا لكم تثلحون."
+ },
+ {
+  "key": "062011",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 21,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "وإذا او تجارة او له ونفضلوا إلىها وتركك قائما والماء الله خير من الله ومن التجارة والله فير"
+ }
+]
