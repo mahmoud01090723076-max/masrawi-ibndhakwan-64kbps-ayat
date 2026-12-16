@@ -128,6 +128,8 @@ def check(S):
         from file_coverage_gate import coverage
         cov = coverage("".join(exp.get(key, [])), got)
         if cov >= ISO_OK:
+            cache[key] = {"key": key, "iso_cov": round(cov, 3), "swallowed": False, "sig": sig}
+            json.dump(cache, open(cachep, "w"), ensure_ascii=False)
             continue
         pg, cut0, _ = r["segs"][0]
         dur = json.load(open(f"{W}/asr/page_{pg:03d}.json"))["duration"]

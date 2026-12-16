@@ -135,7 +135,14 @@ def main():
             print("no build for", S); continue
         r = json.load(open(bf))
         files = [f for f in r["files"] if "key" in f and "dur" in f]
-        import release_gate
+        import release_gate, surah_end_gate
+        se = json.load(open(f"{W}/reports/surah_end.json")) if os.path.exists(f"{W}/reports/surah_end.json") else []
+        se = [x for x in se if x["surah"] == S and x["verdict"] == "defect"]
+        if se:
+            print(json.dumps({"surah": S, "skip": "surah_end_gate", "detail": se}, ensure_ascii=False)); continue
+        bas = [f for f in files if f["key"].endswith("000") and f.get("dur", 99) < 4.6]
+        if bas:
+            print(json.dumps({"surah": S, "skip": "basmala_short", "keys": [f["key"] for f in bas]}, ensure_ascii=False)); continue
         rg = release_gate.check(S)
         json.dump(rg, open(f"{W}/reports/release_gate_{S:03d}.json", "w"), ensure_ascii=False, indent=1)
         if not rg["pass"]:
