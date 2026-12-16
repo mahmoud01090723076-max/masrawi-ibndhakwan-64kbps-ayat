@@ -1,0 +1,110 @@
+[
+ {
+  "key": "063000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "063001",
+  "kind": "transcription",
+  "recall": 0.941,
+  "exp_words": 17,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "إذا جئك المنافكون قالون إنك لرسول الله والله يعلم إنك لرسوله والله يشهد إن المنافقين لكاثبون"
+ },
+ {
+  "key": "063002",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "تخذوا نهم جنة فصلوا عن سبيل الله إنهم سأما كانوا يعملون"
+ },
+ {
+  "key": "063003",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "لألك بأنهم آمنوا ثمك فروا بعلى كلوبهم فهم لا يفقون"
+ },
+ {
+  "key": "063004",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 22,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "وإذا رأيتهم ترجبك أجسابهم وإي يقولوا تسمع لقولهم كأنهم خشبوا مسنده يحسبون كل صيحة عليهم هم العدو فحضرهم قاتله الله"
+ },
+ {
+  "key": "063005",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 14,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "وإذا كيل لنوم تعالوا يستوفر لكم رسول الله أوروا سهم ورأيتهم يصدون"
+ },
+ {
+  "key": "063006",
+  "kind": "transcription",
+  "recall": 0.944,
+  "exp_words": 18,
+  "matched": 17,
+  "muqatta": false,
+  "asr": "عليهم أستغفرت لهم أم لم تستوفر لهم لا يغفر الله لهم إن الله لا يهد القوم الفاسثين"
+ },
+ {
+  "key": "063007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 20,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "هم الذين يقولون لا تنفيق على من عند رسول الله حتى يأفضله وللا خزائن السماوات والأرض ولكن المنافقين لا يفقون"
+ },
+ {
+  "key": "063008",
+  "kind": "transcription",
+  "recall": 0.941,
+  "exp_words": 17,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "يقولون وجهنا إلى المدينة يفرجن عز منها الأذن وللا عزت والرسوله واللمؤمنين ولكن المنافقين لا يعلمون"
+ },
+ {
+  "key": "063009",
+  "kind": "transcription",
+  "recall": 0.882,
+  "exp_words": 17,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "الذين آمنوا لاتلهكم أموالكم ولا لادكم عن ذكر الله ومن يفعل ذلك فأولاك هم الخاصرون"
+ },
+ {
+  "key": "063010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 21,
+  "matched": 21,
+  "muqatta": false,
+  "asr": "وآفقوا من ما رزقناكم من قبل أن يأتي أحدكم الموت يقول رب لا أخرطني إلى أجل قريبا فأصدقوا أكم من الصالحي"
+ },
+ {
+  "key": "063011",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "ولي يؤخير الله نفسًا إذا جلها والله خبرٌ بما تعملون"
+ }
+]
