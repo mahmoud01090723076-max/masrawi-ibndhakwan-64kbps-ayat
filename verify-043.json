@@ -657,6 +657,15 @@
   "asr": "وتلك الجنة التي أورفتم عبما كنت تعملون"
  },
  {
+  "key": "043073",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "لكم"
+ },
+ {
   "key": "043074",
   "kind": "pass",
   "recall": 1.0,
