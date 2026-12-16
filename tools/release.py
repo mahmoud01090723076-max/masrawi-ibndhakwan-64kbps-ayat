@@ -82,6 +82,10 @@ def main():
             print("no build for", S); continue
         r = json.load(open(bf))
         files = [f for f in r["files"] if "key" in f and "dur" in f]
+        exp_n = counts[S] + (0 if S in (1, 9) else 1)
+        if r.get("pending") or len([f for f in r["files"] if f.get("size")]) != exp_n:
+            print(json.dumps({"surah": S, "skip": "incomplete",
+                              "have": len(r["files"]), "need": exp_n})); continue
         if r["blocked"]:
             print(json.dumps({"surah": S, "blocked": [b["key"] for b in r["blocked"]]})); continue
         # copy mp3s

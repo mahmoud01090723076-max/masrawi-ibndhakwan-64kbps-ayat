@@ -111,8 +111,18 @@ def surah_items(S):
                            "asr_text": x["asr_text"]})
     return merged
 
-def build(S, dry=False):
+def build(S, dry=False, budget=1e9):
+    import time
+    TSTART = time.time()
     items = surah_items(S)
+    rep_path = f"{REP}/build_{S:03d}.json"
+    done_prev = {}
+    if os.path.exists(rep_path):
+        try:
+            old = json.load(open(rep_path))
+            done_prev = {f["key"]: f for f in old.get("files", []) if f.get("size")}
+        except Exception:
+            done_prev = {}
     files = []
     blocked = []
     for it in items:
@@ -146,7 +156,15 @@ def build(S, dry=False):
             files[i]["segs"][0] = (p_cur, t_end, cur["segs"][0][2])
             prev["segs"][-1] = (p_last, prev["segs"][-1][1], t_end)
     res = []
+    pending = []
     for f in files:
+        dst = f"{OUT}/{f['key']}.mp3"
+        if f["key"] in done_prev and os.path.exists(dst):
+            res.append(done_prev[f["key"]])
+            continue
+        if time.time() - TSTART > budget:
+            pending.append(f["key"])
+            continue
         seg_paths = []
         for j, (p, t0, t1) in enumerate(f["segs"]):
             if t1 - t0 < 0.03:
@@ -164,7 +182,6 @@ def build(S, dry=False):
             concat_wavs(seg_paths, src)
             for sp in seg_paths:
                 os.remove(sp)
-        dst = f"{OUT}/{f['key']}.mp3"
         if not dry:
             m = loudnorm_encode(src, dst)
         else:
@@ -181,13 +198,18 @@ def build(S, dry=False):
                     "segs": [[p, round(a, 3), round(b, 3)] for p, a, b in f["segs"]],
                     "asr_text": f["asr_text"]})
         os.remove(src)
-    return {"surah": S, "blocked": [], "files": res}
+    return {"surah": S, "blocked": [], "files": res, "pending": pending}
 
 if __name__ == "__main__":
     S = int(sys.argv[1])
     dry = "--dry" in sys.argv
-    r = build(S, dry)
+    budget = 1e9
+    for a in sys.argv[1:]:
+        if a.startswith("--budget="):
+            budget = float(a.split("=", 1)[1])
+    r = build(S, dry, budget)
     json.dump(r, open(f"{REP}/build_{S:03d}.json", "w"), ensure_ascii=False, indent=1)
     print(json.dumps({"surah": S, "blocked": len(r["blocked"]), "files": len(r["files"]),
+                      "pending": len(r.get("pending", [])),
                       "keys": [f["key"] for f in r["files"]][:5],
                       "durs": [f.get("dur") for f in r["files"]][:5]}, ensure_ascii=False))
