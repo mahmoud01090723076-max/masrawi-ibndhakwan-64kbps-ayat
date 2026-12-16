@@ -1,0 +1,713 @@
+[
+ {
+  "key": "055000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "055001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 1,
+  "matched": 1,
+  "muqatta": false,
+  "asr": "ورحمان"
+ },
+ {
+  "key": "055002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "علم القرآن"
+ },
+ {
+  "key": "055003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "خلق الإنسان"
+ },
+ {
+  "key": "055004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "علمه البيان"
+ },
+ {
+  "key": "055005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "الشمس والقمر بحسبان"
+ },
+ {
+  "key": "055006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والنجم والشجر يسجدان"
+ },
+ {
+  "key": "055007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "والسماأ رفعا ووضع الميزان"
+ },
+ {
+  "key": "055008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "لا تطغوا في الميزان"
+ },
+ {
+  "key": "055009",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وأقيم الوزن بالكسط ولا تخسر الميزان"
+ },
+ {
+  "key": "055010",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "والأرض الأنام"
+ },
+ {
+  "key": "055011",
+  "kind": "transcription",
+  "recall": 0.6,
+  "exp_words": 5,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فيها فاكهة الأكمام"
+ },
+ {
+  "key": "055012",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والحبذ العصف والرحان"
+ },
+ {
+  "key": "055013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "خلق الإنسان من صلصالك الفخار"
+ },
+ {
+  "key": "055015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وخلق الجان من مارج من نار"
+ },
+ {
+  "key": "055016",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "فبأي آلاء"
+ },
+ {
+  "key": "055017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "رب المشلقين ورب المغربين"
+ },
+ {
+  "key": "055018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربكمات كذبان"
+ },
+ {
+  "key": "055019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "مرج البحرين يلتقيان"
+ },
+ {
+  "key": "055020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بينهما برزخ لا يبغيان"
+ },
+ {
+  "key": "055021",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "يخرج منهما اللقل والمرجان"
+ },
+ {
+  "key": "055023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055024",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ولو الجوار المنشأات في البحرك الأعلام"
+ },
+ {
+  "key": "055025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "كل من عليها فاد"
+ },
+ {
+  "key": "055027",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وجه ربك ذل جلال والإكريم"
+ },
+ {
+  "key": "055028",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبات"
+ },
+ {
+  "key": "055029",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "يسألوا من في السماوات والأرض كل يوم هو في"
+ },
+ {
+  "key": "055030",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055031",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "سنفرغ لكم أيه استقلال"
+ },
+ {
+  "key": "055032",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055033",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "معشر الجن والإنس إن استطعتم أن تنفذوا من أقطار السماوات والأرض فنفذوا لا تنفذون إلا بسلطان"
+ },
+ {
+  "key": "055034",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "آلاء ربك تكذبان"
+ },
+ {
+  "key": "055035",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "يرسل عليكم شواه من نار ونحاس فلا تنتصران"
+ },
+ {
+  "key": "055036",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055037",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "فإذا السماء فكانت وردة كدهان"
+ },
+ {
+  "key": "055038",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي عالى ربك تكذبان"
+ },
+ {
+  "key": "055039",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "لا يسأل عن ذنبه إنس ولا جان"
+ },
+ {
+  "key": "055040",
+  "kind": "transcription",
+  "recall": 0.0,
+  "exp_words": 4,
+  "matched": 0,
+  "muqatta": false,
+  "asr": ""
+ },
+ {
+  "key": "055041",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "يرف المجرمون بسيماهم فيخذ بالنواس والأقدام"
+ },
+ {
+  "key": "055042",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربكمات كذبان"
+ },
+ {
+  "key": "055043",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "هذه جهن ملتي يكذب المجرمون"
+ },
+ {
+  "key": "055044",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "يطوفون بينها وبين حميم آن"
+ },
+ {
+  "key": "055045",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055046",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ولمن خاف مقام ربي"
+ },
+ {
+  "key": "055047",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055048",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "ذوات أفنان"
+ },
+ {
+  "key": "055049",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055050",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "عينا تجريان"
+ },
+ {
+  "key": "055051",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055052",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "فيهما من كل فاكهة زوجان"
+ },
+ {
+  "key": "055053",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فبأي آلاء تكذبان"
+ },
+ {
+  "key": "055054",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "متكين على فرش بطائنها من استبرق وجن الجنة لدان"
+ },
+ {
+  "key": "055055",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فبأي آلا تكذبان"
+ },
+ {
+  "key": "055056",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "فيه النقاصرات الطرف لم يطمثن إنس قبلهم ولا جان"
+ },
+ {
+  "key": "055057",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء أعربكمات كذبان"
+ },
+ {
+  "key": "055058",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "كأنهنلياكوت والمرجان"
+ },
+ {
+  "key": "055059",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربكمات كذبان"
+ },
+ {
+  "key": "055060",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "هل جزاء الإحساب؟ إلا الاحسان"
+ },
+ {
+  "key": "055061",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055062",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ومن دونه جنتان"
+ },
+ {
+  "key": "055063",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك تكذبان"
+ },
+ {
+  "key": "055064",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 1,
+  "matched": 1,
+  "muqatta": false,
+  "asr": "مدهامتان"
+ },
+ {
+  "key": "055065",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلاء ربك كذبان"
+ },
+ {
+  "key": "055066",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فيهما عينان نضاختان"
+ },
+ {
+  "key": "055067",
+  "kind": "transcription",
+  "recall": 0.0,
+  "exp_words": 4,
+  "matched": 0,
+  "muqatta": false,
+  "asr": ""
+ },
+ {
+  "key": "055068",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فيهما فاكهة ونخلو ورمان"
+ },
+ {
+  "key": "055069",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فبأي ألا كذبان"
+ },
+ {
+  "key": "055070",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فيهن خيرات حسان"
+ },
+ {
+  "key": "055071",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فبأي ألا كذبان"
+ },
+ {
+  "key": "055072",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "في الخياب"
+ },
+ {
+  "key": "055073",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فبأي ألا كذبان"
+ },
+ {
+  "key": "055074",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "لم إنسن قبلهم ولا جان"
+ },
+ {
+  "key": "055075",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي ألا ربكمات كذبان"
+ },
+ {
+  "key": "055076",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 6,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "مدكين على رفض وعبقرين حسان"
+ },
+ {
+  "key": "055077",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فبأي آلا كما تكذبا"
+ },
+ {
+  "key": "055078",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "تبارك السم ربك ذن جلال والإكريم"
+ }
+]
