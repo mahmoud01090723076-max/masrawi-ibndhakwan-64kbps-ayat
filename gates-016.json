@@ -2,17 +2,17 @@
  "surahs": {
   "16": {
    "gate1_contiguity": {
-    "ok": false,
-    "max_gap_or_overlap_s": 33.32,
+    "ok": true,
+    "max_gap_or_overlap_s": 0.0,
     "span": [
      0.0,
-     2758.1928
+     2749.984
     ]
    },
    "gate2_duration": {
     "ok": true,
-    "files_total_s": 2758.193,
-    "span_s": 2758.193,
+    "files_total_s": 2749.984,
+    "span_s": 2749.984,
     "diff_s": 0.0
    },
    "gate3_istiaadha": {
@@ -22,15 +22,12 @@
     "ok": null
    },
    "gate5_text": {
-    "ok": false,
-    "files": 127,
+    "ok": true,
+    "files": 129,
     "expected_files": 129,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "016016",
-     "016055"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "016002",
      "016006",
@@ -39,13 +36,7 @@
      "016010",
      "016011",
      "016014",
-     "016015",
      "016016",
-     "016017",
-     "016020",
-     "016022",
-     "016024",
-     "016025",
      "016026",
      "016028",
      "016029",
@@ -61,13 +52,10 @@
      "016045",
      "016046",
      "016051",
-     "016055",
+     "016052",
      "016056",
      "016058",
      "016059",
-     "016060",
-     "016062",
-     "016063",
      "016064",
      "016065",
      "016066",
@@ -102,7 +90,7 @@
      "016128"
     ],
     "iso_confirmed": [],
-    "min_recall": 0.333
+    "min_recall": 0.5
    },
    "gate6_size": {
     "ok": true,
@@ -120,17 +108,13 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
-    "missing": [
-     "016016",
-     "016100",
-     "016117"
-    ],
+    "ok": true,
+    "missing": [],
     "defects": [],
     "min_self": 0.625
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
