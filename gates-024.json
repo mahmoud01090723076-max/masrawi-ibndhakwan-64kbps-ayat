@@ -1,0 +1,115 @@
+{
+ "surahs": {
+  "24": {
+   "gate1_contiguity": {
+    "ok": true,
+    "max_gap_or_overlap_s": 0.0,
+    "span": [
+     0.0,
+     2198.1508
+    ]
+   },
+   "gate2_duration": {
+    "ok": true,
+    "files_total_s": 2198.151,
+    "span_s": 2198.151,
+    "diff_s": 0.0
+   },
+   "gate3_istiaadha": {
+    "ok": null
+   },
+   "gate4_sadaq": {
+    "ok": null
+   },
+   "gate5_text": {
+    "ok": false,
+    "files": 65,
+    "expected_files": 65,
+    "missing": [],
+    "extra": [],
+    "cut_defects": [
+     "024049"
+    ],
+    "asr_artifacts": [
+     "024001",
+     "024002",
+     "024004",
+     "024006",
+     "024011",
+     "024012",
+     "024013",
+     "024014",
+     "024015",
+     "024017",
+     "024021",
+     "024022",
+     "024023",
+     "024026",
+     "024028",
+     "024029",
+     "024030",
+     "024031",
+     "024032",
+     "024033",
+     "024034",
+     "024035",
+     "024036",
+     "024038",
+     "024039",
+     "024040",
+     "024041",
+     "024043",
+     "024044",
+     "024047",
+     "024049",
+     "024050",
+     "024051",
+     "024052",
+     "024053",
+     "024054",
+     "024055",
+     "024056",
+     "024057",
+     "024058",
+     "024060",
+     "024061",
+     "024062",
+     "024063"
+    ],
+    "iso_confirmed": [],
+    "min_recall": 0.571
+   },
+   "gate6_size": {
+    "ok": true,
+    "zero_byte": []
+   },
+   "spec_level": {
+    "ok": true,
+    "worst_lufs": -19.1,
+    "max_lufs": -18.9,
+    "max_tp": -7.6,
+    "clipped_total": 0
+   },
+   "gate7_gaps": {
+    "ok": true,
+    "gaps": []
+   },
+   "gate8_selfver": {
+    "ok": false,
+    "missing": [],
+    "defects": [
+     {
+      "key": "024049",
+      "self": 0.286,
+      "small": 0.571,
+      "head_ok": false,
+      "head_ok_small": false
+     }
+    ],
+    "min_self": 0.286
+   },
+   "continuous_cuts": [],
+   "all_pass": false
+  }
+ }
+}
