@@ -4,7 +4,7 @@ Usage: release.py <surah> [<surah> ...] [--no-push]
 Reads /downloads/work/reports/build_NNN.json, writes manifest-NNN/gates-NNN/verify-NNN into the repo,
 copies mp3s, commits and pushes.
 """
-import json, os, shutil, subprocess, sys
+import json, os, shutil, subprocess, sys, re
 
 W = "/downloads/work"
 REPO = "/downloads/repo"
