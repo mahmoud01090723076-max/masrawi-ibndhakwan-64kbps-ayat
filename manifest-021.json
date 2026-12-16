@@ -257,6 +257,30 @@
    "expected": null
   },
   {
+   "key": "021010",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 15.7,
+   "lufs": -19.0,
+   "tp": -10.4,
+   "lra": 0.0,
+   "mp3_dur": 15.7,
+   "size": 126431,
+   "cov": [
+    8,
+    8
+   ],
+   "segs": [
+    [
+     999,
+     0.0,
+     15.7
+    ]
+   ],
+   "expected": null
+  },
+  {
    "key": "021011",
    "kind": "ayah",
    "start": null,
@@ -2676,30 +2700,6 @@
      331,
      154.47,
      169.848
-    ]
-   ],
-   "expected": null
-  },
-  {
-   "key": "021010",
-   "kind": "ayah",
-   "start": null,
-   "end": null,
-   "dur": 15.7,
-   "lufs": -19.0,
-   "tp": -10.4,
-   "lra": 0.0,
-   "mp3_dur": 15.7,
-   "size": 126431,
-   "cov": [
-    8,
-    8
-   ],
-   "segs": [
-    [
-     999,
-     0.0,
-     15.7
     ]
    ],
    "expected": null

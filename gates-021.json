@@ -27,9 +27,7 @@
     "expected_files": 113,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "021066"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "021003",
      "021004",
@@ -110,13 +108,10 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
-    "missing": [
-     "021009",
-     "021066"
-    ],
+    "ok": true,
+    "missing": [],
     "defects": [],
-    "min_self": 0.429
+    "min_self": 0.25
    },
    "continuous_cuts": [],
    "all_pass": false
