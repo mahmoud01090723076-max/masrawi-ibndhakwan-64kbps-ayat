@@ -22,15 +22,12 @@
     "ok": null
    },
    "gate5_text": {
-    "ok": false,
+    "ok": true,
     "files": 228,
     "expected_files": 228,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "026013",
-     "026060"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "026003",
      "026004",
@@ -92,28 +89,13 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "026048",
-      "self": 0.667,
-      "small": 0.667,
-      "head_ok": false,
-      "head_ok_small": false
-     },
-     {
-      "key": "026076",
-      "self": 0.333,
-      "small": 0.667,
-      "head_ok": false,
-      "head_ok_small": false
-     }
-    ],
+    "defects": [],
     "min_self": 0.0
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
