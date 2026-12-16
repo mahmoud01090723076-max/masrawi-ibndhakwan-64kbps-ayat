@@ -1,0 +1,506 @@
+[
+ {
+  "key": "054000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "054001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "اكترابت الساعة والشق القمل"
+ },
+ {
+  "key": "054002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وإي روا آيتا يغربوا يقولوا سحر مستمد"
+ },
+ {
+  "key": "054003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ذبوا والتبعوا أهواءهم وكل أمن مستقد"
+ },
+ {
+  "key": "054004",
+  "kind": "transcription",
+  "recall": 0.714,
+  "exp_words": 7,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ونقد جئهم من الأمباء مستجر"
+ },
+ {
+  "key": "054005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "حكمتم بالغة فما تون النظر"
+ },
+ {
+  "key": "054006",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فتوى العنهم يوم يدعوا الدعي شيء نكر"
+ },
+ {
+  "key": "054007",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "خشان أبصارهم يخرجون من الأجداتك أنهم جرادم"
+ },
+ {
+  "key": "054008",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "مهطر إلى الدار يقول كافيرون هذا يوم"
+ },
+ {
+  "key": "054009",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "كذب قبلهم قوموا نوحيا فكذب عبدنا وقالوا جنونوا والزجد"
+ },
+ {
+  "key": "054010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "فدع ربه أنني مغلوب فالتصب"
+ },
+ {
+  "key": "054011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "فتحنا أبواب السماع بما مدنهامر"
+ },
+ {
+  "key": "054012",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وفجر الأرض ريون فالتقلماء على أمر قد"
+ },
+ {
+  "key": "054013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وحملناه على ذات ألواح ودسر"
+ },
+ {
+  "key": "054014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "تجريب أعيون جزاءاً لمن كان كفر"
+ },
+ {
+  "key": "054015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ولقا تركنا آية فهل من مدكب"
+ },
+ {
+  "key": "054016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فكيف كان عذابي ونظر"
+ },
+ {
+  "key": "054017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ولقا السرن القرآن للذكر فهل من مدكب"
+ },
+ {
+  "key": "054018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "كذبت عادوا فكيف كان عذابي ونذوا"
+ },
+ {
+  "key": "054019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "إننا أرسلنا عليهم ريحا صلصر في يوم نحس مستمر"
+ },
+ {
+  "key": "054020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "تنزع الناس كأنهم أعجاز نخلم موقعب."
+ },
+ {
+  "key": "054021",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فكيف كان عذابي ونظر."
+ },
+ {
+  "key": "054022",
+  "kind": "transcription",
+  "recall": 0.714,
+  "exp_words": 7,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ولقد يسرنا القرآن للذكر فالممدكب."
+ },
+ {
+  "key": "054023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "كذبث مودو بنذر"
+ },
+ {
+  "key": "054024",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "فقالوا أبشر مننا وحذن تتبعواه إننا إذا لفي ظلال وصور"
+ },
+ {
+  "key": "054025",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "أقلقي الذكر عليهم من بيننا بل وكذاب"
+ },
+ {
+  "key": "054026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ستعلمون غدم من الكذاب العشد"
+ },
+ {
+  "key": "054027",
+  "kind": "transcription",
+  "recall": 0.286,
+  "exp_words": 7,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "إن نام"
+ },
+ {
+  "key": "054028",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 8,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ونبقوا أن الماء قسمة بينهم كل"
+ },
+ {
+  "key": "054029",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فناده صاحبهم فتعاطفا فعقر"
+ },
+ {
+  "key": "054030",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "فكيف كان عذابي ونظر"
+ },
+ {
+  "key": "054031",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "إننا أرسلنا عليهم صيحة وحدة فكانك هشي المحطظب"
+ },
+ {
+  "key": "054032",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ولقد يسر القرآن لذكر فالمن مدكذ"
+ },
+ {
+  "key": "054033",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "كذبت قوم روط بالنظر"
+ },
+ {
+  "key": "054034",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "إن أرسنا عليهم حاصباً لا أللوط الجينهم بسحر"
+ },
+ {
+  "key": "054035",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "نعمتم من نودينا كذلك نجزي من شكر"
+ },
+ {
+  "key": "054036",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ولقد بطشتنا فتمارون بالنذر"
+ },
+ {
+  "key": "054037",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ولقد ودو فيه فطعمسنا اعيونهم وعذابي ونذر"
+ },
+ {
+  "key": "054038",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ولقاذ صبحهم بكرة عذاب مستقر"
+ },
+ {
+  "key": "054039",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فذوكم عذابي ونذر"
+ },
+ {
+  "key": "054040",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ولقد يسرنا القرآن للذكر فهل من مدكب"
+ },
+ {
+  "key": "054041",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ولقد جئ أعال النظر"
+ },
+ {
+  "key": "054042",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "كذبوا بآياتنا كليها فأخذناهم أخذ عزيز مقتذ"
+ },
+ {
+  "key": "054043",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 9,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "أكفاركم خير من أولئكم أملك براءت في الزبور"
+ },
+ {
+  "key": "054044",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "أم يقولون نحن جميعا"
+ },
+ {
+  "key": "054045",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "سيوزا الجمع ويوالون الدبور"
+ },
+ {
+  "key": "054046",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "بل الساعة مواعدهم والساعة أدها وأمرون"
+ },
+ {
+  "key": "054047",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "إن المجرمين في ظلال وصور"
+ },
+ {
+  "key": "054048",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "يوم يسحبون في النار على وجههم السسقر"
+ },
+ {
+  "key": "054049",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "تننا كل شيء خلقناه بقضر"
+ },
+ {
+  "key": "054050",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وما أمرنا إلا واحدة كلم بالبصر"
+ },
+ {
+  "key": "054051",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ولقد أهلكنا أشياعكم فهل من مدكر"
+ },
+ {
+  "key": "054052",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وكل شيء فعلوه في الزبر"
+ },
+ {
+  "key": "054053",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وكل صغير وكبير مستطر"
+ },
+ {
+  "key": "054054",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "إن المتقين في جنات ونهر"
+ },
+ {
+  "key": "054055",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "في مقعد صدق عند مليك مقتدر"
+ }
+]
