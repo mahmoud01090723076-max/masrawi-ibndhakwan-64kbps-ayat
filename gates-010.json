@@ -3,16 +3,16 @@
   "10": {
    "gate1_contiguity": {
     "ok": false,
-    "max_gap_or_overlap_s": 22.35,
+    "max_gap_or_overlap_s": 0.2,
     "span": [
      0.0,
-     2760.4021
+     2737.8521
     ]
    },
    "gate2_duration": {
     "ok": true,
-    "files_total_s": 2760.402,
-    "span_s": 2760.402,
+    "files_total_s": 2737.852,
+    "span_s": 2737.852,
     "diff_s": 0.0
    },
    "gate3_istiaadha": {
