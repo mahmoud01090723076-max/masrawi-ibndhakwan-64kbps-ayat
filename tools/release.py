@@ -155,9 +155,8 @@ def main():
         r = json.load(open(bf))
         files = [f for f in r["files"] if "key" in f and "dur" in f]
         import release_gate, surah_end_gate
-        se = json.load(open(f"{W}/reports/surah_end.json")) if os.path.exists(f"{W}/reports/surah_end.json") else []
-        se = [x for x in se if x["surah"] == S and x["verdict"] == "defect"]
-        if se:
+        se = surah_end_gate.check(S)
+        if not se.get("ok"):
             print(json.dumps({"surah": S, "skip": "surah_end_gate", "detail": se}, ensure_ascii=False)); continue
         basmed = basmala_median(S)
         bas = [f for f in files if f["key"].endswith("000") and f.get("dur", 99) < basmed - 0.8]
