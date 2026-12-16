@@ -9,6 +9,15 @@
   "asr": "بسم الله الرحمن الرحيم"
  },
  {
+  "key": "052001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 1,
+  "matched": 1,
+  "muqatta": false,
+  "asr": "وضور"
+ },
+ {
   "key": "052002",
   "kind": "pass",
   "recall": 1.0,
