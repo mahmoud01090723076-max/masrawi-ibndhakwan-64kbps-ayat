@@ -102,38 +102,9 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "018006",
-      "self": 0.727,
-      "small": null,
-      "head_ok": false,
-      "head_ok_small": null
-     },
-     {
-      "key": "018062",
-      "self": 0.667,
-      "small": null,
-      "head_ok": false,
-      "head_ok_small": null
-     },
-     {
-      "key": "018083",
-      "self": 0.556,
-      "small": 0.667,
-      "head_ok": false,
-      "head_ok_small": false
-     },
-     {
-      "key": "018098",
-      "self": 0.733,
-      "small": null,
-      "head_ok": false,
-      "head_ok_small": null
-     }
-    ],
+    "defects": [],
     "min_self": 0.389
    },
    "continuous_cuts": [],
