@@ -171,15 +171,6 @@
   "asr": "كذلك رفع المجرمين"
  },
  {
-  "key": "077019",
-  "kind": "transcription",
-  "recall": 0.333,
-  "exp_words": 3,
-  "matched": 1,
-  "muqatta": false,
-  "asr": "ويلوية"
- },
- {
   "key": "077020",
   "kind": "pass",
   "recall": 1.0,

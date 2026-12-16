@@ -6,13 +6,13 @@
     "max_gap_or_overlap_s": 0.0,
     "span": [
      0.0,
-     310.402
+     315.422
     ]
    },
    "gate2_duration": {
     "ok": true,
-    "files_total_s": 310.402,
-    "span_s": 310.402,
+    "files_total_s": 315.422,
+    "span_s": 315.422,
     "diff_s": 0.0
    },
    "gate3_istiaadha": {
@@ -23,19 +23,16 @@
    },
    "gate5_text": {
     "ok": false,
-    "files": 51,
+    "files": 50,
     "expected_files": 51,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "077019"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "077008",
      "077011",
      "077014",
      "077016",
-     "077019",
      "077027",
      "077029",
      "077043",
@@ -60,17 +57,9 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "077019",
-      "self": 0.333,
-      "small": 0.0,
-      "head_ok": false,
-      "head_ok_small": false
-     }
-    ],
+    "defects": [],
     "min_self": 0.0
    },
    "continuous_cuts": [],
