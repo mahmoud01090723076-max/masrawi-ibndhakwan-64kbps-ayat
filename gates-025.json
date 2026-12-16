@@ -95,7 +95,7 @@
       "self": 0.0,
       "small": 0.333,
       "head_ok": false,
-      "head_ok_small": false
+      "head_ok_small": true
      }
     ],
     "min_self": 0.0
