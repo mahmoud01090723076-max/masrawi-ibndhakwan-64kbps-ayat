@@ -2,17 +2,17 @@
  "surahs": {
   "54": {
    "gate1_contiguity": {
-    "ok": true,
-    "max_gap_or_overlap_s": 0.0,
+    "ok": false,
+    "max_gap_or_overlap_s": 4.4,
     "span": [
      0.0,
-     508.4794
+     510.6824
     ]
    },
    "gate2_duration": {
     "ok": true,
-    "files_total_s": 508.479,
-    "span_s": 508.479,
+    "files_total_s": 510.682,
+    "span_s": 510.682,
     "diff_s": 0.0
    },
    "gate3_istiaadha": {
@@ -22,14 +22,12 @@
     "ok": null
    },
    "gate5_text": {
-    "ok": false,
+    "ok": true,
     "files": 56,
     "expected_files": 56,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "054027"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "054004",
      "054006",
@@ -64,22 +62,20 @@
     "clipped_total": 0
    },
    "gate7_gaps": {
-    "ok": true,
-    "gaps": []
+    "ok": false,
+    "gaps": [
+     {
+      "prev": "054026",
+      "next": "054027",
+      "gap_s": 4.4
+     }
+    ]
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "054027",
-      "self": 0.0,
-      "small": 0.286,
-      "head_ok": false,
-      "head_ok_small": false
-     }
-    ],
-    "min_self": 0.0
+    "defects": [],
+    "min_self": 0.5
    },
    "continuous_cuts": [],
    "all_pass": false
