@@ -19,6 +19,18 @@ def expected():
                 d.setdefault(it["key"], []).extend([w["norm"] for w in it["words"]])
     return d
 
+def chunk_coverage(want, got, n=4):
+    """Coverage per quarter of the expected text (long ayahs dilute whole-text coverage)."""
+    if not want:
+        return [1.0]
+    size = max(1, len(want) // n)
+    out = []
+    for k in range(0, len(want), size):
+        part = want[k:k + size]
+        out.append(coverage(part, got))
+    return out
+
+
 def coverage(want, got):
     if not want:
         return 1.0
@@ -41,7 +53,9 @@ def evaluate(S, files, exp, asr_cache):
     for f in files:
         want = "".join(exp.get(f["key"], []))
         got = file_letters(f, asr_cache)
+        chunks = chunk_coverage(want, got)
         rows.append({"key": f["key"], "cov": round(coverage(want, got), 3),
+                     "min_chunk": round(min(chunks), 3), "chunks": [round(c, 2) for c in chunks],
                      "want_n": len(want), "got_n": len(got), "segs": f["segs"]})
     return rows
 
@@ -69,9 +83,16 @@ def main():
         for r in rows:
             r["page_med"] = round(med[r["segs"][0][0]], 3)
             r["drop"] = round(r["page_med"] - r["cov"], 3)
-        low = [r for r in rows if r["cov"] < thresh and r["drop"] > 0.08]
+        medc = {}
+        for r in rows:
+            medc.setdefault(r["segs"][0][0], []).append(r["min_chunk"])
+        medc = {p: statistics.median(v) for p, v in medc.items()}
+        for r in rows:
+            r["chunk_drop"] = round(medc[r["segs"][0][0]] - r["min_chunk"], 3)
+        low = [r for r in rows if (r["cov"] < thresh and r["drop"] > 0.08)
+               or r["chunk_drop"] > 0.08]
         print(json.dumps({"surah": S, "files": len(rows), "below": len(low),
-                          "worst": sorted(rows, key=lambda x: -x["drop"])[:6]}, ensure_ascii=False))
+                          "worst": sorted(rows, key=lambda x: -x["chunk_drop"])[:4]}, ensure_ascii=False))
         if control:
             import copy
             # +3s shift on one boundary: move file i's start later (previous file keeps the word)
