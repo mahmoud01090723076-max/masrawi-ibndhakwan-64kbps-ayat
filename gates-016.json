@@ -126,28 +126,12 @@
    },
    "gate8_selfver": {
     "ok": false,
-    "missing": [
-     "016121",
-     "016122",
-     "016123",
-     "016124",
-     "016125",
-     "016126",
-     "016127",
-     "016128"
-    ],
+    "missing": [],
     "defects": [
      {
       "key": "016016",
       "self": 0.5,
       "small": 0.25,
-      "head_ok": false,
-      "head_ok_small": false
-     },
-     {
-      "key": "016022",
-      "self": 0.636,
-      "small": 0.727,
       "head_ok": false,
       "head_ok_small": false
      }
