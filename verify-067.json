@@ -235,12 +235,12 @@
  },
  {
   "key": "067026",
-  "kind": "pass",
-  "recall": 1.0,
+  "kind": "transcription",
+  "recall": 0.889,
   "exp_words": 9,
   "matched": 9,
   "muqatta": false,
-  "asr": ""
+  "asr": "1- قل إنما العلم عند الله وإنما أنا نذير مو"
  },
  {
   "key": "067027",
