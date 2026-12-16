@@ -100,6 +100,13 @@ def check(S):
     for r in rows:
         medc.setdefault(r["segs"][0][0], []).append(r["min_chunk"])
     medc = {k: statistics.median(v) for k, v in medc.items()}
+    muq = set()
+    for f in sorted(os.listdir(f"{W}/exp")):
+        if f.startswith("page_"):
+            for it in json.load(open(f"{W}/exp/{f}"))["items"]:
+                if it.get("muqatta"):
+                    muq.add(it["key"])
+    rows = [r for r in rows if r["key"] not in muq]
     flagged = [r for r in rows
                if (r["cov"] < COV_MIN and med[r["segs"][0][0]] - r["cov"] > DROP)
                or medc[r["segs"][0][0]] - r["min_chunk"] > DROP]
