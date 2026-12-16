@@ -1,0 +1,209 @@
+[
+ {
+  "key": "085000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "085001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والسماع ذات البرود"
+ },
+ {
+  "key": "085002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "واليوم الموعود"
+ },
+ {
+  "key": "085003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "وشاهد ومشرود"
+ },
+ {
+  "key": "085004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "قتل أصحاب الأخدود"
+ },
+ {
+  "key": "085005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "نار ذات الوكود"
+ },
+ {
+  "key": "085006",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "اذهم عليها كرود"
+ },
+ {
+  "key": "085007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "وهم على ما يفعلون بالمؤمنين شود"
+ },
+ {
+  "key": "085008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ومن قمو منهم الا ان يؤمنوا بالله العزيز نحميد"
+ },
+ {
+  "key": "085009",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "الذين لهم القسماوات والأرض والله على كل شيء شهيد"
+ },
+ {
+  "key": "085010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "إن الذين فتنوا المؤمنين والمؤمنات ثم لم يتوبوا فلهم عذاب جهنما ولهم عذاب الحريق"
+ },
+ {
+  "key": "085011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "إن الذين آمنوا وعملوا الصالحات لهم جناتون تجري من تحتها الانهار ذلك الفوز الكبير"
+ },
+ {
+  "key": "085012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "إن بطش ربك لشديد"
+ },
+ {
+  "key": "085013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "إنه هو يبديه يريد"
+ },
+ {
+  "key": "085014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وهو الغفور الودود"
+ },
+ {
+  "key": "085015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ذر العرش المجيد"
+ },
+ {
+  "key": "085016",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "فعاللما يريد"
+ },
+ {
+  "key": "085017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "هل أتاك حديث الجنود"
+ },
+ {
+  "key": "085018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "العون وثمود"
+ },
+ {
+  "key": "085019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "بل الذين كفروا في تكذيب"
+ },
+ {
+  "key": "085020",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "من وراءهم محيطة"
+ },
+ {
+  "key": "085021",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بل هو قرآن مجيد"
+ },
+ {
+  "key": "085022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "في لوحين محفوم"
+ }
+]
