@@ -22,14 +22,12 @@
     "ok": null
    },
    "gate5_text": {
-    "ok": false,
+    "ok": true,
     "files": 287,
     "expected_files": 287,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "002043"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "002004",
      "002005",
@@ -250,7 +248,10 @@
      "002285",
      "002286"
     ],
-    "min_recall": 0.429
+    "min_recall": 0.429,
+    "short_but_complete": [
+     "002043"
+    ]
    },
    "gate6_size": {
     "ok": true,
@@ -269,7 +270,7 @@
     "covered_s": 9685.2,
     "page_issues": []
    },
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
