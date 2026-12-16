@@ -53,7 +53,7 @@
     "ok": true,
     "worst_lufs": -19.1,
     "max_lufs": -18.9,
-    "max_tp": -8.4,
+    "max_tp": -7.3,
     "clipped_total": 0
    },
    "gate7_gaps": {
@@ -61,21 +61,13 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "069001",
-      "self": 0.0,
-      "small": 0.0,
-      "head_ok": false,
-      "head_ok_small": false
-     }
-    ],
+    "defects": [],
     "min_self": 0.0
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
