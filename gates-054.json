@@ -60,7 +60,7 @@
     "ok": true,
     "worst_lufs": -19.0,
     "max_lufs": -18.9,
-    "max_tp": -7.7,
+    "max_tp": -4.4,
     "clipped_total": 0
    },
    "gate7_gaps": {
