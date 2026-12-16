@@ -1,0 +1,38 @@
+[
+ {
+  "key": "110000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بس الله الرحمن الرحيم"
+ },
+ {
+  "key": "110001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "إذا جي صر الله والفت"
+ },
+ {
+  "key": "110002",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ورأيتنا خلون في ذين الله أفواجا"
+ },
+ {
+  "key": "110003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فسنفح بحمد ربك وستغفر إنه كانت وابا"
+ }
+]
