@@ -65,15 +65,13 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
-    "missing": [
-     "054027"
-    ],
+    "ok": true,
+    "missing": [],
     "defects": [],
     "min_self": 0.5
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
