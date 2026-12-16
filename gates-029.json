@@ -53,7 +53,6 @@
      "029040",
      "029041",
      "029043",
-     "029045",
      "029046",
      "029047",
      "029048",
@@ -88,21 +87,13 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "029045",
-      "self": 0.857,
-      "small": null,
-      "head_ok": false,
-      "head_ok_small": null
-     }
-    ],
+    "defects": [],
     "min_self": 0.0
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
