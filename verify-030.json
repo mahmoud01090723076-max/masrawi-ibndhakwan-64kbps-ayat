@@ -1,0 +1,551 @@
+[
+ {
+  "key": "030000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "030001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 1,
+  "matched": 1,
+  "muqatta": true,
+  "asr": "ألفلام"
+ },
+ {
+  "key": "030002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "غلبة روب"
+ },
+ {
+  "key": "030003",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "في أدن الأرض من بعض غلبهم سيغلبون"
+ },
+ {
+  "key": "030004",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "في بالغسنين لله الأمر من قبل ومن بعد ويوم يفرح المؤمنون"
+ },
+ {
+  "key": "030005",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 8,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "الصر الله ياصر مايشاء وهو العزيز رحيم"
+ },
+ {
+  "key": "030006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وعد الله لا يُخلف الله وعدم ولكن أكثر الناس لا يعلمون"
+ },
+ {
+  "key": "030007",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "يعلمون ظاهر من الحياة الدنيا وهو الآخرة هم رافلون"
+ },
+ {
+  "key": "030008",
+  "kind": "transcription",
+  "recall": 0.955,
+  "exp_words": 22,
+  "matched": 21,
+  "muqatta": false,
+  "asr": "لم يتفك روفي ما خلق الله السماوات والأرض وما بينهما إلا بالحفق وأجل مسمى وإن كثير من الناس بلقاء ربهم كثيرون"
+ },
+ {
+  "key": "030009",
+  "kind": "transcription",
+  "recall": 0.906,
+  "exp_words": 32,
+  "matched": 29,
+  "muqatta": false,
+  "asr": "أولم يسير في الأرض كيف كان عقبة الذين من قبلهم كانوا أشد منهم كوة وأثار الأرض عمروها أكثر ما عمروها أتهم بالبينات فما كان الله ولكن كانوا عنفسهم يضلمون"
+ },
+ {
+  "key": "030010",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "ثم كان عاطبة الذين أساق السؤاءا كذب بأيات الله وكانوا بها يستهزئون"
+ },
+ {
+  "key": "030011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "الله يبدأ الخلقة ثم يريده ثم الى ترجعون"
+ },
+ {
+  "key": "030012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ويوم تقوم الساعة يبلس المجريمون"
+ },
+ {
+  "key": "030013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ولم يكن لهم من شركائم شفاء وكانوا بشركائم كافرين"
+ },
+ {
+  "key": "030014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "ويوم تقوم الساعة يوم يتفروا"
+ },
+ {
+  "key": "030015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "فأم الذين آمنوا وعملوا الصالحات فهم في روضة يحبرون"
+ },
+ {
+  "key": "030016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "وأن الذين كفروا وكذبوا بأياتنا ولقاء الاخر تفؤولاءك في العذاب محضرون"
+ },
+ {
+  "key": "030017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "فسبحى الله حينة سون وحينة سبخون"
+ },
+ {
+  "key": "030018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ولول حمد في السماءات والأرض عشي ينوحينة ظهرون"
+ },
+ {
+  "key": "030019",
+  "kind": "transcription",
+  "recall": 0.929,
+  "exp_words": 14,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "يخرج الحياة الميت ويخرج الميت من الحياة ويحيل الأرض بعد موتها وكذلك تخرجون."
+ },
+ {
+  "key": "030020",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "ومن آياته انخلقكم من تراب ثم اذا ااتم بشرون تنتشرون."
+ },
+ {
+  "key": "030021",
+  "kind": "transcription",
+  "recall": 0.95,
+  "exp_words": 20,
+  "matched": 19,
+  "muqatta": false,
+  "asr": "ومن آياته انخلق لكم من أفوسكم أزواجا لتسكنوا يها وجعنا بينكم موددت ومعرحمة إن في ذلك آيات لقومي يتفكرون"
+ },
+ {
+  "key": "030022",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "ومن آياتيخ القسماوات والأرض واختلاف ألسنةكم وانكم إن في ذلك آيات للعالمين"
+ },
+ {
+  "key": "030023",
+  "kind": "transcription",
+  "recall": 0.786,
+  "exp_words": 14,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "ومن آيات بالليل ومنها فضله إن في ذلك آيات لقومي يسمعون"
+ },
+ {
+  "key": "030024",
+  "kind": "transcription",
+  "recall": 0.619,
+  "exp_words": 21,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "ومن آياته يريك ملبرق خوفو وطمع وينزل من السماع ما الأرض بعد موتها"
+ },
+ {
+  "key": "030025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "ومن آياته أن تقوم السماء والأرض بأمره ثم إذا دعاكم دعوة من الأرض إذا أنتم تخرجون"
+ },
+ {
+  "key": "030026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ولو ما في السماوات والأرض كل له قانتون"
+ },
+ {
+  "key": "030027",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 18,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "وهو الذي يبدأ الخلق ثم يريده وهو أهو عليه وله المثل الأعلى في السماوات والأرض وهو العزيز الحكيم"
+ },
+ {
+  "key": "030028",
+  "kind": "transcription",
+  "recall": 0.926,
+  "exp_words": 27,
+  "matched": 25,
+  "muqatta": false,
+  "asr": "ضرب لكم مثلا من أنفسكم هلكم من ما ملكت أيمنكم من شركاء فيما رزقناكم فأنتم فيه سواع تخافونهم كخيفتكم أنفسكم كذلك نفصل الآيات القومي عقلون"
+ },
+ {
+  "key": "030029",
+  "kind": "transcription",
+  "recall": 0.938,
+  "exp_words": 16,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "بل اتبع الذين ظلموا اهوا بغير علم فمن يهدي من اضل الله وما لهم من"
+ },
+ {
+  "key": "030030",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 22,
+  "matched": 22,
+  "muqatta": false,
+  "asr": "فأكم وجاك للدين حنيفا فطرة الله التي فطر الناس عليها لا تبديل لخلق الله ذلك الدين القيم ولكن أكثر الناس لا يعلمون"
+ },
+ {
+  "key": "030031",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "منيبين إليه واتكونوا وأقيموا الصلاة ولا تكونوا من المشركين"
+ },
+ {
+  "key": "030032",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "من الذين فرقوا دينهم وكانوا شيعا كل حزب بما لديهم فرحون"
+ },
+ {
+  "key": "030033",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 18,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "دعوا ربهم منيبين إليه ثم إذا أذاقهم منه رحمة إذا فريكم منه بربهم يشركون"
+ },
+ {
+  "key": "030034",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ليكفر بما أتينهم فتمدتوا فسوف تعلمون"
+ },
+ {
+  "key": "030035",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "أم أزلنا عليهم سلطانا فهو يتكلم بما كانوا به يشركون"
+ },
+ {
+  "key": "030036",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "وإذا أذقنا الناس رحمة فريحوا بها وإنت صبهم سيئة بما قد مدأيديهم إذا هم يقنطون"
+ },
+ {
+  "key": "030037",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "أولم يرى أن الله يبسط الرزق المين يشاء ويقدر إن في ذلك لا القومي يؤمنون"
+ },
+ {
+  "key": "030038",
+  "kind": "transcription",
+  "recall": 0.812,
+  "exp_words": 16,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "فأتذ القرباحقا ولمسكين وابن السبيل ذلك خير للذين يريدون وجه الله وقولاك مفلحون"
+ },
+ {
+  "key": "030039",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 22,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "وما أعتيتم من الربل يربوا في أموال الناس فلا يربوا عند الله وما أعتيت من زكات تريدون واجه الله المضعفون"
+ },
+ {
+  "key": "030040",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 22,
+  "matched": 22,
+  "muqatta": false,
+  "asr": "الله الذي خلقكم ثم رزقكم ثم يميتكم ثم يحيكم هل من شركاءكم مي يفعل من ذلك من شيء سبحانه وتعالى ما يشلكون"
+ },
+ {
+  "key": "030041",
+  "kind": "transcription",
+  "recall": 0.933,
+  "exp_words": 15,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ظهر الفساد في البرد والبحر بما كسبت أيدنا سيوذيقون بعض الذين عملون علىهم يرجعون"
+ },
+ {
+  "key": "030042",
+  "kind": "transcription",
+  "recall": 0.714,
+  "exp_words": 14,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "فى كيف كان عقبة الذين من قبل كان أكثر ونشرقين"
+ },
+ {
+  "key": "030043",
+  "kind": "transcription",
+  "recall": 0.812,
+  "exp_words": 16,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "فأقم وجاك للدين القيم من قبل أي اي يوم للمنه الله يوم يصدعون"
+ },
+ {
+  "key": "030044",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "منك فره ومن عامل صالحاف لأنف يمهدون"
+ },
+ {
+  "key": "030045",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 11,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "ليجزي الذين آمنوا الصالحات من فضله إنه لا يحب الكافرين"
+ },
+ {
+  "key": "030046",
+  "kind": "transcription",
+  "recall": 0.882,
+  "exp_words": 17,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "ومن آياته يرسل اليهام بشراته وليليق رحمته ولتجريا نفلق بأمره ولتبتغو من فضله علىكم تشكرون"
+ },
+ {
+  "key": "030047",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 18,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "ولقد أرسنا من قبل كرسل إلى قوم البينات من الذين أجرمه وكان حقاً علينا نصول مؤمنين"
+ },
+ {
+  "key": "030048",
+  "kind": "transcription",
+  "recall": 0.929,
+  "exp_words": 28,
+  "matched": 26,
+  "muqatta": false,
+  "asr": "الله الذي يرسل فتثير سحاباً فيبسطه في السماع كيف يشاء ويجعله كسفا فترق الواضق يخرج من خلال فإذا أصعب به منها من عباده إذا وم يستبشرون"
+ },
+ {
+  "key": "030049",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وإن كانوا من قبل أن يُلزل عليهم من قبله لمبلسين"
+ },
+ {
+  "key": "030050",
+  "kind": "transcription",
+  "recall": 0.947,
+  "exp_words": 19,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "فاضر إلى آثار رحمة الله كيف يحي الارض بعد موتها إن ذلك لمحين موتا وهو على كل شيء"
+ },
+ {
+  "key": "030051",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ولكن أرسلنا رحا فرأوه مصفر ظلوا من بعده يكفرون"
+ },
+ {
+  "key": "030052",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "فإنك لا تسمع الموتوى لا تسمع الصوم الدعاء إذا والعوم دبريين"
+ },
+ {
+  "key": "030053",
+  "kind": "transcription",
+  "recall": 0.929,
+  "exp_words": 14,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "وما أنت بهذا العمي عاضلتهم أن تسمع إلا ما يؤمنوا بأياتنا فهم سلمون"
+ },
+ {
+  "key": "030054",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 24,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "الله الذي خلقكم من ضرف من بعد ضرف كوة من بعد كوة ضرف وشيبه يخلق ما يشاء وهو العليم القديد"
+ },
+ {
+  "key": "030055",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 12,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ويوم تقوم الساعة القسم المجرمونما غير ساعة كذلك كانوا"
+ },
+ {
+  "key": "030056",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 20,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "وقال الذين أوت العلم والإيمان لقد فيك الله إلى يوم البعث فهذا يقول البعث ولكنكم كنتم لا تعلمون"
+ },
+ {
+  "key": "030057",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "فيوم لا تنفع الذين عدرتهم ولاهم يستعتبون"
+ },
+ {
+  "key": "030058",
+  "kind": "transcription",
+  "recall": 0.842,
+  "exp_words": 19,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "ولقد ربنا للناس في هذا القرآن من كل ماثل يقول الذين كفارون إن أنتم إدلام بطلون"
+ },
+ {
+  "key": "030059",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "كذلك يطبع الله على كلوب الذين لا يعلمون."
+ },
+ {
+  "key": "030060",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "فصب إن وعد الله حقو ولا يستخفف الذين لا"
+ }
+]
