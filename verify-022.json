@@ -1,0 +1,713 @@
+[
+ {
+  "key": "022000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "022001",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 9,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "أيها الناس بكم إنزل الساعة شيء"
+ },
+ {
+  "key": "022002",
+  "kind": "transcription",
+  "recall": 0.818,
+  "exp_words": 22,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "يوم ترونها تدال كله رضعت عماء رضعت وتضغ alludatحمل حملها وترى الناس سكارة بسكارة ولكن عذاب الله شديد"
+ },
+ {
+  "key": "022003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "ومن الناس من يجادل في الله بغير غلم يتبع كل شيء مريد"
+ },
+ {
+  "key": "022004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "كتب عليه أنه من توالله فأنه يغلوه ويهده إلى عذاب السعيد"
+ },
+ {
+  "key": "022005",
+  "kind": "transcription",
+  "recall": 0.768,
+  "exp_words": 69,
+  "matched": 53,
+  "muqatta": false,
+  "asr": "نكم من من ثم من ثم من ثم من مبرة مخلقت وغير مخلقات لنبين لكم ونقر في الارحام ما نشاء حلاجل مسمن ثم نغرجكم طفلا ثم لتبلغه أشدكه ومنكم من يتفا ومنكم من يرد إلى أرضال العمور كيلة يعلم من بعدع وترى الأرضها مدة فإذا أزلنا عليها الماء اهتزت وربت وأنبت من كل"
+ },
+ {
+  "key": "022006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "ذلك بأن الله هو الحق وأنه يحي الموت وأنه على كد شيء قدير"
+ },
+ {
+  "key": "022007",
+  "kind": "transcription",
+  "recall": 0.833,
+  "exp_words": 12,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وأن الساعة آتي ريبة فيها وأن الله يبعث منف نقبور"
+ },
+ {
+  "key": "022008",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "ومن الناس من يجادل في الله بغير ولا هدو ولا كتاب منيين"
+ },
+ {
+  "key": "022009",
+  "kind": "transcription",
+  "recall": 0.933,
+  "exp_words": 15,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ثانية ليضل عن سبيل الله لو في الدنيا خزيو ونذيك يوم القيامة عذاب الحريق"
+ },
+ {
+  "key": "022010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ذلك بما قد يدك وأن الله ليس بضلام للعبيض"
+ },
+ {
+  "key": "022011",
+  "kind": "transcription",
+  "recall": 0.92,
+  "exp_words": 25,
+  "matched": 23,
+  "muqatta": false,
+  "asr": "ومن الناس ما يعبد الله على حرض فإن أصابا خير نطمان وإن أصابت تنة ننقلب على وجهي خسر الدنيا والآخر ذلك والخصران المبين"
+ },
+ {
+  "key": "022012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "يدعوا من دول الله ما لا يظروه وما لا يافعه ذلك هو الظلاء البعيد."
+ },
+ {
+  "key": "022013",
+  "kind": "transcription",
+  "recall": 0.7,
+  "exp_words": 10,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "يدعون أكرب من نفعه. بس المولا العشير."
+ },
+ {
+  "key": "022014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 17,
+  "matched": 17,
+  "muqatta": false,
+  "asr": "إن الله يدخل الذين آمنوا وعملوا الصالحات جنات تجري من تحتها الانهار إن الله يفعل ما يريد"
+ },
+ {
+  "key": "022015",
+  "kind": "transcription",
+  "recall": 0.864,
+  "exp_words": 22,
+  "matched": 19,
+  "muqatta": false,
+  "asr": "من كان يظن أن لا يصر الله في الدنيا والآخر يمدد بسبب الى السماء ثم ليقطع يظر هالي يدهبا"
+ },
+ {
+  "key": "022016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وكذلك أنزلناو آيات بيناتهم وأن الله يهدين من يريد"
+ },
+ {
+  "key": "022017",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 22,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "إن الذين آمنوا والذين هادوا والصابئين والمجوس والذين أشركوا إن الله بينهم يوم القيامة إن الله على كل شيء شهيد."
+ },
+ {
+  "key": "022018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 37,
+  "matched": 37,
+  "muqatta": false,
+  "asr": "لم ترى أن الله يسجد لهم ما في السماوات وما في الأرض والشمس والقمر نجوم والجبال والشجر والدغاب وكثير من الناس وكثير حقا علي العذاب ومن يمين الله فما له من مكرم إن الله يفعل ما يشاى"
+ },
+ {
+  "key": "022019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 17,
+  "matched": 17,
+  "muqatta": false,
+  "asr": "هذا نخصمان اخطصموا في ربهم فالذين كفروا كتعت لهم ثيابون من النار يصف من فوق رؤوسهم الحميم"
+ },
+ {
+  "key": "022020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "يصار به ما في بطونهم والجلود"
+ },
+ {
+  "key": "022021",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "ولاهم حديد"
+ },
+ {
+  "key": "022022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "كلما أرادوا أن يخرجوا منها من غم أريد فيها وذوك عذاب الحريق"
+ },
+ {
+  "key": "022023",
+  "kind": "transcription",
+  "recall": 0.955,
+  "exp_words": 22,
+  "matched": 21,
+  "muqatta": false,
+  "asr": "إن الله يدخل الذين آمنوا عمل الصالحات جنات تجري من تحتها الأنهار يحلون فيها من أساور من ذاب واللوح والباسم فيها"
+ },
+ {
+  "key": "022024",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وهدوه إلى الطيب من القول وهدوه إلى صراط الحميد"
+ },
+ {
+  "key": "022025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 25,
+  "matched": 25,
+  "muqatta": false,
+  "asr": "إن الذين كفروا ويشدون عن سبير الله والمسجد الحرام الذي جعلناه للناس سواءون العكف فيه والباد وما يُرد فيه بإلحاد بظل نذقه من عذاب أليم"
+ },
+ {
+  "key": "022026",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 16,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "وإذب وأنال كان البيت ألا تشرك بشيئ وطهل البيت للطائفين والقائمين سجود"
+ },
+ {
+  "key": "022027",
+  "kind": "transcription",
+  "recall": 0.714,
+  "exp_words": 14,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وأذن في الناس بالحجيات كرجاله وعلاك لضامرية نمنك لفجن عميقه"
+ },
+ {
+  "key": "022028",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 20,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "ليشهد مناف علىهم ويبكر السم الله في أيام معلومات على مرزقهم من بهيمة الأنعام فكلومنا من الباق سنفقيه"
+ },
+ {
+  "key": "022029",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ثم ليقضوا تفتهم وليوا دورهم وليططوا بالبيت العتيق"
+ },
+ {
+  "key": "022030",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 24,
+  "matched": 22,
+  "muqatta": false,
+  "asr": "ذلك ومي عظم فرمات الله فهو خير الله عند ربه وأحلت لكم الأن إلا ما يتلاع عليكم فجتنبوا الأوثان وجتنبوا قول الزور"
+ },
+ {
+  "key": "022031",
+  "kind": "transcription",
+  "recall": 0.952,
+  "exp_words": 21,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "هنا الله غير مشركين به ومن يشرك بالله فكأن خروا من السماع فتخطه طيب أو تهوبي بالرح في مكان سحيق"
+ },
+ {
+  "key": "022032",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ذلك ومن يُعظم شائر الله فإنها من تقوى نقلوب"
+ },
+ {
+  "key": "022033",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "لكم فيها منافع الى اجل مسمم ثم حلوها الى البيت العتيق"
+ },
+ {
+  "key": "022034",
+  "kind": "transcription",
+  "recall": 0.85,
+  "exp_words": 20,
+  "matched": 17,
+  "muqatta": false,
+  "asr": "وليقل يومة جعلنا مضله على ما رزقهم من بهيمة الانعام فإلهكم إلهو واحد فره أسلموا وبشر المخبطين"
+ },
+ {
+  "key": "022035",
+  "kind": "transcription",
+  "recall": 0.933,
+  "exp_words": 15,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "الذين إذا ذكر الله وجل كلوبهم والصابرين على ما أصعبهم والمبيم الصلاة ما رزقنا"
+ },
+ {
+  "key": "022036",
+  "kind": "transcription",
+  "recall": 0.963,
+  "exp_words": 27,
+  "matched": 26,
+  "muqatta": false,
+  "asr": "والبودن جعلناها لكم من شاعاير الله لكم فيها خير. فذكر السما الله عليها صواف. فإذا وجبت جنوبها فكلومنا وأطعي القانعة والمعترض كذلك سخقنا لكم لعلكم تشكون"
+ },
+ {
+  "key": "022037",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 20,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "لا ينال الله لحومها ولا دماءها ولكن يناله التقوى منكم كذلك سخخرها لكم لتكبر الله على ما هداكم وبشر المحسنين."
+ },
+ {
+  "key": "022038",
+  "kind": "transcription",
+  "recall": 0.769,
+  "exp_words": 13,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "إن الله يدافع عن الذين آمنون. إن يحبه لخوانك فور"
+ },
+ {
+  "key": "022039",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "الذين يقاطلون نهم ظلم وإن الله على نصريهم لقدير"
+ },
+ {
+  "key": "022040",
+  "kind": "transcription",
+  "recall": 0.886,
+  "exp_words": 35,
+  "matched": 31,
+  "muqatta": false,
+  "asr": "الذين أخرجوا من ديارهم بغير حق إلا أن يقولوا ربنا الله ولولاد الله الناس بعضهم ببعض الصوامع وبيهم وصنواتهم يُذكر في أسن الله كثيرا الله من يعصره إن الله لقوي ينعزيز"
+ },
+ {
+  "key": "022041",
+  "kind": "transcription",
+  "recall": 0.882,
+  "exp_words": 17,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "الذين في الأرض أقام الصلاة وأاتوا السكات وأمروا بالمعروف وناءوا عن المنكر والللا يعيقبة الأمور"
+ },
+ {
+  "key": "022042",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وإيك الدبوك فقدك الذبد قبلهم قوه نوحي عاد وثموه"
+ },
+ {
+  "key": "022043",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وقوم إبراهيم وقولوط"
+ },
+ {
+  "key": "022044",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "واصحاب مديد وكذب موسى فأم الكافرين ثم أخطتهم فكيف كان نكير"
+ },
+ {
+  "key": "022045",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "فكا من قرية أهلكنا وهي ظالمتون فهي خاوية على حروشها وبقرم عطلت وقصر مشيد"
+ },
+ {
+  "key": "022046",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 23,
+  "matched": 23,
+  "muqatta": false,
+  "asr": "أفلم يسير في الأرض فتكون لهم كلوب يعقلون بها أو أذان يسمعون بها فإنها لا تعملها بصار ولكن تعمل كلوب التي في الصدور"
+ },
+ {
+  "key": "022047",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "يستعجلونك بالعذاب ولا يخلف الله وعده وإن يوم عند ربك ألف سنة ما تعدون"
+ },
+ {
+  "key": "022048",
+  "kind": "transcription",
+  "recall": 0.818,
+  "exp_words": 11,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وكأي من قرية وهي ظالمة ثم أخدتها وإلي المصير"
+ },
+ {
+  "key": "022049",
+  "kind": "transcription",
+  "recall": 0.625,
+  "exp_words": 8,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "كل سؤنما أنا ذير مبين"
+ },
+ {
+  "key": "022050",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "فلذين آمنوا عمل الصالحات لهم مغفرة ورزك كريم"
+ },
+ {
+  "key": "022051",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "والذين سعو في آياتنا معجزين أولاء أصحاب الجحيم"
+ },
+ {
+  "key": "022052",
+  "kind": "transcription",
+  "recall": 0.852,
+  "exp_words": 27,
+  "matched": 23,
+  "muqatta": false,
+  "asr": "وما أرسلنا من قبل الرسول ولا نبيل إلا إذا تمنا القشيطان فيهم فينسخ الله ما يلقش شيء يحكيم الله آياته والله عليم حكيم"
+ },
+ {
+  "key": "022053",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 16,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ليجعل ما يُنق الشيطان للذين في كلوبهم والقاسية كلوبهم وإن الظالمين لفي شقاف بايد"
+ },
+ {
+  "key": "022054",
+  "kind": "transcription",
+  "recall": 0.952,
+  "exp_words": 21,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "وليعلم الذين تلعلم أنه الحق من ربك فيؤمنوا به فتخبت له بهم وإن الله لهذا الذين آمنوا إلى صراط مستقيم"
+ },
+ {
+  "key": "022055",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 16,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "ولا يزال الذين كفروا في مر منه حتى تأتيه مساعة بغطة أو يأتيه معذاب يوم نعقيم"
+ },
+ {
+  "key": "022056",
+  "kind": "transcription",
+  "recall": 0.917,
+  "exp_words": 12,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "الملق يوم لله يحب فالذين آمن وعمل الصالحات في جنات النعيم"
+ },
+ {
+  "key": "022057",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "والذين كفروا كذبوا بأياتنا فأولا إكالهم عذابوا يين"
+ },
+ {
+  "key": "022058",
+  "kind": "transcription",
+  "recall": 0.889,
+  "exp_words": 18,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "والذين عجروا في سبيل الله ثم تلو أوما الله رزفا حسنى وإن الله له وخير مرازقين"
+ },
+ {
+  "key": "022059",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "يدخل يرضونه وإن الله العليم حليم"
+ },
+ {
+  "key": "022060",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 16,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ذلك ومنع بمثل ما وقب به ثم بغي على الله إن الله العقون الغفور"
+ },
+ {
+  "key": "022061",
+  "kind": "transcription",
+  "recall": 0.133,
+  "exp_words": 15,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "ذلك بأن"
+ },
+ {
+  "key": "022062",
+  "kind": "transcription",
+  "recall": 0.706,
+  "exp_words": 17,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "الله والحق وأن ما تدعون من دونه والباطل وأن الله والعلي كبير"
+ },
+ {
+  "key": "022063",
+  "kind": "transcription",
+  "recall": 0.933,
+  "exp_words": 15,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "لم ترى أن الله أزل من السماعما فتشبح الأرض مخضر إن الله لطيف خبير"
+ },
+ {
+  "key": "022064",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 12,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "لهم ما في السماء وما في الأرض وإن الله له والغني الحميد"
+ },
+ {
+  "key": "022065",
+  "kind": "transcription",
+  "recall": 0.963,
+  "exp_words": 27,
+  "matched": 26,
+  "muqatta": false,
+  "asr": "لم ترى أن الله سقر كما في الأرض والفلكة جري في البحر بأمره ويمسك السماع أن تقع على الأرض إلا بإذن إن الله بالناس لرأوف رحيم"
+ },
+ {
+  "key": "022066",
+  "kind": "transcription",
+  "recall": 0.9,
+  "exp_words": 10,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "وهو الذي أخيكم ثم يميتكم ثم يحيكم إن إن"
+ },
+ {
+  "key": "022067",
+  "kind": "transcription",
+  "recall": 0.824,
+  "exp_words": 17,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "لك جعلنا ناسقه فلا ينازعنا كفي الأرض ودع إلى ربك إنك على هدم ستكيم"
+ },
+ {
+  "key": "022068",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 7,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "وإن جادلك فقول الله أعلم بما تعملون."
+ },
+ {
+  "key": "022069",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "الله يحكم بينكم يوم القيامة فيما كنتم فيه تختلفون."
+ },
+ {
+  "key": "022070",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 18,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "لم تعلم أن الله يعلم ما في السماء والأرض إن ذلك في كتاب إن ذلك على الله يسير"
+ },
+ {
+  "key": "022071",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 18,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ويعب من دون الله ما لم ينزل القانا وما ليس لهم وما من نصير"
+ },
+ {
+  "key": "022072",
+  "kind": "transcription",
+  "recall": 0.897,
+  "exp_words": 29,
+  "matched": 26,
+  "muqatta": false,
+  "asr": "وإذا تتلاع عليهم آياتنا بينات تعرف في وجوه الذين كفر المنكر ويكادون يسطون بالذين يتلون عليهم آياتنا كل بشر من ذلك الله اللذين كفروا بس المصير"
+ },
+ {
+  "key": "022073",
+  "kind": "transcription",
+  "recall": 0.893,
+  "exp_words": 28,
+  "matched": 25,
+  "muqatta": false,
+  "asr": "أننا بمثلوا فستمعوا له إن الذين تدعون مدون الله لا يخلقوا دوبابا ولا وجتمعوا له وإي يسلبهم الدباب شيئة لا يستنقذه منه بعوف الطالب والمطلوب"
+ },
+ {
+  "key": "022074",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "ما قدروا الله حق قدره إن الله لقوي ينعزيز"
+ },
+ {
+  "key": "022075",
+  "kind": "transcription",
+  "recall": 0.727,
+  "exp_words": 11,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "الله يشطفين ومن الناس إن الله سمي بصير"
+ },
+ {
+  "key": "022076",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "يعلم ما بين أيذين وما خلفهم وإلى الله ترجع القور"
+ },
+ {
+  "key": "022077",
+  "kind": "transcription",
+  "recall": 0.818,
+  "exp_words": 11,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "والذين آمن ركا وسجدوا وعبدوا ربكم وفعل الخير فلحون"
+ },
+ {
+  "key": "022078",
+  "kind": "transcription",
+  "recall": 0.909,
+  "exp_words": 44,
+  "matched": 40,
+  "muqatta": false,
+  "asr": "وجاندوا في الله حق جهده هو جتباكم وما جعل عليكم في الدين من حرج لتأبيكم حبراهم هو سملك المسلمين من قبل وفي هذا ليكون رسول شيداً علىيكم وتكونوا شهداء على الناس فأكيم الصلاة وآتزكات الله ومولاكم فنعم المولا ونعم النصير"
+ }
+]
