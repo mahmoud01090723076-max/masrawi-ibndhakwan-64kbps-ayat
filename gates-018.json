@@ -27,9 +27,7 @@
     "expected_files": 111,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "018032"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "018002",
      "018005",
