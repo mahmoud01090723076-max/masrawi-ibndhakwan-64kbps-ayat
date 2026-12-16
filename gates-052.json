@@ -63,9 +63,9 @@
    },
    "spec_level": {
     "ok": true,
-    "worst_lufs": -19.1,
+    "worst_lufs": -19.0,
     "max_lufs": -19.0,
-    "max_tp": -7.6,
+    "max_tp": -7.2,
     "clipped_total": 0
    },
    "gate7_gaps": {
@@ -77,16 +77,9 @@
     "missing": [],
     "defects": [
      {
-      "key": "052001",
+      "key": "052049",
       "self": 0.0,
       "small": 0.0,
-      "head_ok": false,
-      "head_ok_small": false
-     },
-     {
-      "key": "052049",
-      "self": 0.2,
-      "small": 0.4,
       "head_ok": false,
       "head_ok_small": false
      }
