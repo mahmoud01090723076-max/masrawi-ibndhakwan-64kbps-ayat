@@ -100,11 +100,17 @@
    },
    "gate8_selfver": {
     "ok": false,
-    "missing": [
-     "018075"
+    "missing": [],
+    "defects": [
+     {
+      "key": "018075",
+      "self": 0.333,
+      "small": 0.333,
+      "head_ok": false,
+      "head_ok_small": false
+     }
     ],
-    "defects": [],
-    "min_self": 0.389
+    "min_self": 0.333
    },
    "continuous_cuts": [],
    "all_pass": false
