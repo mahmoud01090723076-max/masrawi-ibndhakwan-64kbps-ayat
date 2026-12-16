@@ -1,0 +1,182 @@
+[
+ {
+  "key": "087000",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "بس الرحمن الرحيم"
+ },
+ {
+  "key": "087001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "سبح اسم ربك الأعلى"
+ },
+ {
+  "key": "087002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "الذي خالق فسوى"
+ },
+ {
+  "key": "087003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والذي قدر فهذا"
+ },
+ {
+  "key": "087004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والذي أخرج المعرعه"
+ },
+ {
+  "key": "087005",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "فجعله أحوى"
+ },
+ {
+  "key": "087006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "سنقرمك فلا تنسخ"
+ },
+ {
+  "key": "087007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "إلا ما شيء الله إنه يعلم الجهرة وما يخفى"
+ },
+ {
+  "key": "087008",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 2,
+  "matched": 1,
+  "muqatta": false,
+  "asr": "يصرى"
+ },
+ {
+  "key": "087009",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "فذك فكرة"
+ },
+ {
+  "key": "087010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "ساستكر من يخشى"
+ },
+ {
+  "key": "087011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "ويتجن الأشقار"
+ },
+ {
+  "key": "087012",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "الذي يصلنا"
+ },
+ {
+  "key": "087013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ثم لا يعموت فيها ولا يحيا"
+ },
+ {
+  "key": "087014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "قد أفلح من تزكك"
+ },
+ {
+  "key": "087015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وذكر رسم ربي فصلا"
+ },
+ {
+  "key": "087016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بل تؤثرون الحياة الدنيا"
+ },
+ {
+  "key": "087017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والآخرة خير وأبقى"
+ },
+ {
+  "key": "087018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "إن هذا لفص صحف الأولى"
+ },
+ {
+  "key": "087019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "صحف إبراهيم وموسى"
+ }
+]
