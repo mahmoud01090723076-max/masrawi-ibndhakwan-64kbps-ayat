@@ -1,0 +1,182 @@
+[
+ {
+  "key": "082000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "082001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "إذا السماع فطرت"
+ },
+ {
+  "key": "082002",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "وإذا الكوكب"
+ },
+ {
+  "key": "082003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا البحار فجرد"
+ },
+ {
+  "key": "082004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا الكبور بوثرد"
+ },
+ {
+  "key": "082005",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "عليما تنفسما قدامت وأخفرد"
+ },
+ {
+  "key": "082006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "أيضا إنسان ما غرق بربك الكريم"
+ },
+ {
+  "key": "082007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "الذي خلقك فسوك فعد"
+ },
+ {
+  "key": "082008",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 6,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "في أي صورة ركبك"
+ },
+ {
+  "key": "082009",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "الذبون بالذيذ"
+ },
+ {
+  "key": "082010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإن عليكم لحافظين"
+ },
+ {
+  "key": "082011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "كراما كاتبيد"
+ },
+ {
+  "key": "082012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "لمن ما تفعلون"
+ },
+ {
+  "key": "082013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "إن الأبرار لفين عين"
+ },
+ {
+  "key": "082014",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 4,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإن الفجار فيجحين"
+ },
+ {
+  "key": "082015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "يصلونها يوم الدين"
+ },
+ {
+  "key": "082016",
+  "kind": "transcription",
+  "recall": 0.5,
+  "exp_words": 4,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "وما بغاقبين"
+ },
+ {
+  "key": "082017",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 5,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "وما أدريكما يوم الدين"
+ },
+ {
+  "key": "082018",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 6,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ثمما أدريكما يوم الدين"
+ },
+ {
+  "key": "082019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 9,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "يوم لا تم لقونفس لنفس شيئا والأمر يوم للله"
+ }
+]
