@@ -1,0 +1,298 @@
+{
+ "pages": [
+  600
+ ],
+ "surahs": [
+  101
+ ],
+ "files": [
+  {
+   "key": "101000",
+   "kind": "basmala",
+   "start": null,
+   "end": null,
+   "dur": 5.3,
+   "lufs": -19.0,
+   "tp": -9.6,
+   "lra": 0.0,
+   "mp3_dur": 5.3,
+   "size": 43048,
+   "cov": [
+    4,
+    4
+   ],
+   "segs": [
+    [
+     600,
+     11.75,
+     17.05
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101001",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 2.08,
+   "lufs": -19.0,
+   "tp": -9.5,
+   "lra": 0.0,
+   "mp3_dur": 2.08,
+   "size": 17344,
+   "cov": [
+    1,
+    1
+   ],
+   "segs": [
+    [
+     600,
+     17.05,
+     19.13
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101002",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 1.74,
+   "lufs": -19.0,
+   "tp": -10.0,
+   "lra": 0.0,
+   "mp3_dur": 1.74,
+   "size": 14627,
+   "cov": [
+    1,
+    2
+   ],
+   "segs": [
+    [
+     600,
+     19.13,
+     20.87
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101003",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 4.7,
+   "lufs": -19.0,
+   "tp": -8.6,
+   "lra": 0.0,
+   "mp3_dur": 4.7,
+   "size": 38242,
+   "cov": [
+    4,
+    4
+   ],
+   "segs": [
+    [
+     600,
+     20.87,
+     25.57
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101004",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 7.88,
+   "lufs": -19.0,
+   "tp": -9.2,
+   "lra": 0.0,
+   "mp3_dur": 7.88,
+   "size": 63737,
+   "cov": [
+    5,
+    5
+   ],
+   "segs": [
+    [
+     600,
+     25.57,
+     33.45
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101005",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 7.14,
+   "lufs": -19.0,
+   "tp": -9.1,
+   "lra": 0.0,
+   "mp3_dur": 7.14,
+   "size": 57886,
+   "cov": [
+    4,
+    4
+   ],
+   "segs": [
+    [
+     600,
+     33.45,
+     40.59
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101006",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 4.34,
+   "lufs": -19.0,
+   "tp": -10.2,
+   "lra": 0.0,
+   "mp3_dur": 4.34,
+   "size": 35525,
+   "cov": [
+    4,
+    4
+   ],
+   "segs": [
+    [
+     600,
+     40.59,
+     44.93
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101007",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 5.77,
+   "lufs": -19.0,
+   "tp": -8.8,
+   "lra": 0.0,
+   "mp3_dur": 5.77,
+   "size": 46810,
+   "cov": [
+    4,
+    4
+   ],
+   "segs": [
+    [
+     600,
+     44.93,
+     50.7
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101008",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 2.63,
+   "lufs": -19.0,
+   "tp": -9.6,
+   "lra": 0.0,
+   "mp3_dur": 2.63,
+   "size": 21732,
+   "cov": [
+    3,
+    4
+   ],
+   "segs": [
+    [
+     600,
+     50.7,
+     53.33
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101009",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 3.52,
+   "lufs": -19.0,
+   "tp": -10.8,
+   "lra": 0.0,
+   "mp3_dur": 3.52,
+   "size": 28838,
+   "cov": [
+    2,
+    2
+   ],
+   "segs": [
+    [
+     600,
+     53.33,
+     56.85
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101010",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 4.06,
+   "lufs": -19.0,
+   "tp": -9.3,
+   "lra": 0.0,
+   "mp3_dur": 4.06,
+   "size": 33226,
+   "cov": [
+    4,
+    4
+   ],
+   "segs": [
+    [
+     600,
+     56.85,
+     60.91
+    ]
+   ],
+   "expected": null
+  },
+  {
+   "key": "101011",
+   "kind": "ayah",
+   "start": null,
+   "end": null,
+   "dur": 3.18,
+   "lufs": -19.0,
+   "tp": -9.3,
+   "lra": 0.0,
+   "mp3_dur": 3.18,
+   "size": 26121,
+   "cov": [
+    2,
+    2
+   ],
+   "segs": [
+    [
+     600,
+     60.91,
+     64.09
+    ]
+   ],
+   "expected": null
+  }
+ ]
+}
