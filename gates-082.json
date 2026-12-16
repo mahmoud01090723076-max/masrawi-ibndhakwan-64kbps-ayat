@@ -2,17 +2,17 @@
  "surahs": {
   "82": {
    "gate1_contiguity": {
-    "ok": true,
-    "max_gap_or_overlap_s": 0.0,
+    "ok": false,
+    "max_gap_or_overlap_s": 154.75,
     "span": [
      0.0,
-     129.71
+     284.46
     ]
    },
    "gate2_duration": {
     "ok": true,
-    "files_total_s": 129.71,
-    "span_s": 129.71,
+    "files_total_s": 284.46,
+    "span_s": 284.46,
     "diff_s": 0.0
    },
    "gate3_istiaadha": {
@@ -23,13 +23,11 @@
    },
    "gate5_text": {
     "ok": false,
-    "files": 20,
+    "files": 19,
     "expected_files": 20,
     "missing": [],
     "extra": [],
-    "cut_defects": [
-     "082009"
-    ],
+    "cut_defects": [],
     "asr_artifacts": [
      "082002",
      "082005",
@@ -51,7 +49,7 @@
     "ok": true,
     "worst_lufs": -19.0,
     "max_lufs": -18.9,
-    "max_tp": -8.5,
+    "max_tp": -8.8,
     "clipped_total": 0
    },
    "gate7_gaps": {
@@ -59,25 +57,10 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "082004",
-      "self": 0.667,
-      "small": null,
-      "head_ok": false,
-      "head_ok_small": null
-     },
-     {
-      "key": "082009",
-      "self": 0.0,
-      "small": 0.5,
-      "head_ok": false,
-      "head_ok_small": false
-     }
-    ],
-    "min_self": 0.0
+    "defects": [],
+    "min_self": 0.5
    },
    "continuous_cuts": [],
    "all_pass": false

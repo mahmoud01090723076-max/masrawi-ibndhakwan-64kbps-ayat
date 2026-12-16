@@ -36,15 +36,6 @@
   "asr": "وإذا البحار فجرد"
  },
  {
-  "key": "082004",
-  "kind": "pass",
-  "recall": 1.0,
-  "exp_words": 3,
-  "matched": 3,
-  "muqatta": false,
-  "asr": "وإذا الكبور بوثرد"
- },
- {
   "key": "082005",
   "kind": "transcription",
   "recall": 0.8,
