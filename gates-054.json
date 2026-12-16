@@ -2,8 +2,8 @@
  "surahs": {
   "54": {
    "gate1_contiguity": {
-    "ok": false,
-    "max_gap_or_overlap_s": 4.4,
+    "ok": true,
+    "max_gap_or_overlap_s": 0.0,
     "span": [
      0.0,
      510.6824
@@ -62,14 +62,8 @@
     "clipped_total": 0
    },
    "gate7_gaps": {
-    "ok": false,
-    "gaps": [
-     {
-      "prev": "054026",
-      "next": "054027",
-      "gap_s": 4.4
-     }
-    ]
+    "ok": true,
+    "gaps": []
    },
    "gate8_selfver": {
     "ok": true,
@@ -78,7 +72,7 @@
     "min_self": 0.5
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
