@@ -93,13 +93,6 @@
     "missing": [],
     "defects": [
      {
-      "key": "041044",
-      "self": 0.833,
-      "small": null,
-      "head_ok": false,
-      "head_ok_small": null
-     },
-     {
       "key": "041054",
       "self": 0.0,
       "small": 0.083,
