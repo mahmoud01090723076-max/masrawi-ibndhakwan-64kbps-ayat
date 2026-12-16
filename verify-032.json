@@ -1,0 +1,281 @@
+[
+ {
+  "key": "032000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "032001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 1,
+  "matched": 1,
+  "muqatta": true,
+  "asr": "ألف لا ميم"
+ },
+ {
+  "key": "032002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "تنزيل الكتاب لا ريب فيه من رب العالمين"
+ },
+ {
+  "key": "032003",
+  "kind": "transcription",
+  "recall": 0.944,
+  "exp_words": 18,
+  "matched": 17,
+  "muqatta": false,
+  "asr": "هم يقولون افتراه بل هو الحكم ربك لتنذر قوما ما أتاهم من نذير من قبلك لعلهم يهتدون"
+ },
+ {
+  "key": "032004",
+  "kind": "transcription",
+  "recall": 0.958,
+  "exp_words": 24,
+  "matched": 23,
+  "muqatta": false,
+  "asr": "الله الذي خلق السماوات والأرض وما بينهما في ستة أيام ثم استوى على العرش ما لكم من دونه من ولي ولا شفيع تتذكرون؟"
+ },
+ {
+  "key": "032005",
+  "kind": "transcription",
+  "recall": 0.941,
+  "exp_words": 17,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "يدبر الأمر من السماء إلى الأرض ثم يعرج إلي في يوم كان مقدار الفسنة مما تعدون"
+ },
+ {
+  "key": "032006",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ذلك عالم الغيب والشهادة العزيز الرحيم"
+ },
+ {
+  "key": "032007",
+  "kind": "transcription",
+  "recall": 0.8,
+  "exp_words": 10,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "الذي أحسن كل شيء خلقه وبدأ خلق الإنسان"
+ },
+ {
+  "key": "032008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "ثم جعل نسلو من سلالة من ماء مهين"
+ },
+ {
+  "key": "032009",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ثم سوا ونفخ فيه من روحه وجعل لكم السمع والأبصار والأفئذة قليلا ما تشكرون"
+ },
+ {
+  "key": "032010",
+  "kind": "transcription",
+  "recall": 0.929,
+  "exp_words": 14,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "وقالوا إذا ضللنا في الأرض أإننا لفي خلق جديد بل لقاء ربهم كافرون"
+ },
+ {
+  "key": "032011",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "قل يتوفاكم ملك الموت الذي يُكِّل بكم ثم إلى ربكم ترجعون"
+ },
+ {
+  "key": "032012",
+  "kind": "transcription",
+  "recall": 0.938,
+  "exp_words": 16,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "ولو ترى إذ المجرمون أوسهم عند ربهم ربنا أبصرنا وسمعنا فرجعنا نعمل صارحا إن نموطنون"
+ },
+ {
+  "key": "032013",
+  "kind": "transcription",
+  "recall": 0.875,
+  "exp_words": 16,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ولو شدنا رأتين كل نفسه ولكن حق القول منه لأن من الجنة والناس عجمعين"
+ },
+ {
+  "key": "032014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "فذوكم بما نسيتم لقاء يومكم هذا إننا نسيناكم وذوكم عذاب الخلد بما كنتم تعملون"
+ },
+ {
+  "key": "032015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 15,
+  "matched": 15,
+  "muqatta": false,
+  "asr": "إنما يؤمنوا بآياتنا الذين إذا دكروا بها خروا سجدون وسبحوا بحمد ربهم وهم لا برون"
+ },
+ {
+  "key": "032016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "تجافاج نوبهم عن المضاجر يدعون ربهم خوفا وطمعا ومنما رزقناهم يوفقون"
+ },
+ {
+  "key": "032017",
+  "kind": "transcription",
+  "recall": 0.923,
+  "exp_words": 13,
+  "matched": 12,
+  "muqatta": false,
+  "asr": "فلا تعلمون سما أخفيا لهم من كرة أعيون جزاء بما كانوا يعملون"
+ },
+ {
+  "key": "032018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "أفمن كان مؤمنا كما كان فاسقا لا يستوون"
+ },
+ {
+  "key": "032019",
+  "kind": "transcription",
+  "recall": 0.75,
+  "exp_words": 12,
+  "matched": 9,
+  "muqatta": false,
+  "asr": "أما الذين آمنوا وعملوا الصالحات فلا بما كانوا يعملون"
+ },
+ {
+  "key": "032020",
+  "kind": "transcription",
+  "recall": 0.952,
+  "exp_words": 21,
+  "matched": 20,
+  "muqatta": false,
+  "asr": "وأن الذين فسفوا نار كلما أراضوا أن يخرجوا منها أعيدوا فيها وقيل لهم ذوق عذاب النار الذي كنتم بي تكذبون"
+ },
+ {
+  "key": "032021",
+  "kind": "transcription",
+  "recall": 0.778,
+  "exp_words": 9,
+  "matched": 7,
+  "muqatta": false,
+  "asr": "ولنذيقنهم من العذاب العذاب الأكبر لعلهم يرجعون"
+ },
+ {
+  "key": "032022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 13,
+  "matched": 13,
+  "muqatta": false,
+  "asr": "ومن أظلم من ذكر بآيات ربي ثم أعرض عنها إننا من المجرمين تقمون"
+ },
+ {
+  "key": "032023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 14,
+  "matched": 14,
+  "muqatta": false,
+  "asr": "ولقد آتينا موسى الكتاب فلا تكن في مرية من لقائه وجعلنا هودا لبني إسرائيل"
+ },
+ {
+  "key": "032024",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 10,
+  "matched": 10,
+  "muqatta": false,
+  "asr": "وجعلنا منهم أئمة يهدون بأمرنا لما صبروا وكانوا بآياتنا ينقلون"
+ },
+ {
+  "key": "032025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "إن ربك هو يفصل بينهم يوم القيامة فيما كانوا فيه يختلفون"
+ },
+ {
+  "key": "032026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 18,
+  "matched": 18,
+  "muqatta": false,
+  "asr": "أولم يهد لهم كم أهلكنا من قبلهم من القرون يمشون في مساكنهم إن في ذلك لآيات أفلا يسمعون"
+ },
+ {
+  "key": "032027",
+  "kind": "transcription",
+  "recall": 0.941,
+  "exp_words": 17,
+  "matched": 16,
+  "muqatta": false,
+  "asr": "أولم يروا أن نفوق الماء إلى الأرض الجرز فنخرج بي زرعا تأكل منوا وأنفسهم أفلا يبصرون"
+ },
+ {
+  "key": "032028",
+  "kind": "transcription",
+  "recall": 0.857,
+  "exp_words": 7,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ويقولون متاذ الفتح إن كنتم صادقين"
+ },
+ {
+  "key": "032029",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 11,
+  "matched": 11,
+  "muqatta": false,
+  "asr": "كل يوم الفتح لا ينفع الذين كفروا إيمانهم ولا هم ينظرون"
+ },
+ {
+  "key": "032030",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "فأعرض عنهم وانتظر إنهم وانتظرون"
+ }
+]
