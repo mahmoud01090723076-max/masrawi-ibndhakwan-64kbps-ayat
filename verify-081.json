@@ -1,0 +1,272 @@
+[
+ {
+  "key": "081000",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "بسم الله الرحمن الرحيم"
+ },
+ {
+  "key": "081001",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "إذا الشمس فورد"
+ },
+ {
+  "key": "081002",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا النجوم كدرت"
+ },
+ {
+  "key": "081003",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا الجبال سيرد"
+ },
+ {
+  "key": "081004",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا العشار اطلت"
+ },
+ {
+  "key": "081005",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا الوحوش حشرت"
+ },
+ {
+  "key": "081006",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "البحار سجرت"
+ },
+ {
+  "key": "081007",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا النفوس زوجت"
+ },
+ {
+  "key": "081008",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا المؤودة سؤلت"
+ },
+ {
+  "key": "081009",
+  "kind": "transcription",
+  "recall": 0.333,
+  "exp_words": 3,
+  "matched": 1,
+  "muqatta": false,
+  "asr": "بأيذا"
+ },
+ {
+  "key": "081010",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا الصحف نشرت"
+ },
+ {
+  "key": "081011",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "وإذا السماء"
+ },
+ {
+  "key": "081012",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا الجحيم سعرت"
+ },
+ {
+  "key": "081013",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وإذا الجنة أزلفت"
+ },
+ {
+  "key": "081014",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "علمت نفس ما أحضرت"
+ },
+ {
+  "key": "081015",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "فلا أقسم بالخنص"
+ },
+ {
+  "key": "081016",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "الجوار القنس"
+ },
+ {
+  "key": "081017",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والليل إذا عصعص"
+ },
+ {
+  "key": "081018",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "والصبح إذا تنفص"
+ },
+ {
+  "key": "081019",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "إنه لقول رسول كريم"
+ },
+ {
+  "key": "081020",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 6,
+  "matched": 6,
+  "muqatta": false,
+  "asr": "ذي قوة عند ذي العرش مكين"
+ },
+ {
+  "key": "081021",
+  "kind": "transcription",
+  "recall": 0.667,
+  "exp_words": 3,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "سم أمين"
+ },
+ {
+  "key": "081022",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 3,
+  "matched": 3,
+  "muqatta": false,
+  "asr": "وما صاحبكم بمجنود"
+ },
+ {
+  "key": "081023",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 4,
+  "matched": 4,
+  "muqatta": false,
+  "asr": "ولقد رئيه بالأفق المبين"
+ },
+ {
+  "key": "081024",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وما هو على الغيب بضنين"
+ },
+ {
+  "key": "081025",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "وما هو بقول شيطان الرجيم"
+ },
+ {
+  "key": "081026",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 2,
+  "matched": 2,
+  "muqatta": false,
+  "asr": "فأين تذهبون"
+ },
+ {
+  "key": "081027",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "إن هو إلا ذكر للعالمين"
+ },
+ {
+  "key": "081028",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 5,
+  "matched": 5,
+  "muqatta": false,
+  "asr": "لمن شئ منكم أن يستكيم"
+ },
+ {
+  "key": "081029",
+  "kind": "pass",
+  "recall": 1.0,
+  "exp_words": 8,
+  "matched": 8,
+  "muqatta": false,
+  "asr": "واما تشاءون إلا أن يشاء الله رب العالمين"
+ }
+]
