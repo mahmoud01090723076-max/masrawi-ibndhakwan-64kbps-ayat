@@ -6,13 +6,13 @@
     "max_gap_or_overlap_s": 0.0,
     "span": [
      0.0,
-     456.2559
+     460.4059
     ]
    },
    "gate2_duration": {
     "ok": true,
-    "files_total_s": 456.256,
-    "span_s": 456.256,
+    "files_total_s": 460.406,
+    "span_s": 460.406,
     "diff_s": 0.0
    },
    "gate3_istiaadha": {
@@ -70,21 +70,13 @@
     "gaps": []
    },
    "gate8_selfver": {
-    "ok": false,
+    "ok": true,
     "missing": [],
-    "defects": [
-     {
-      "key": "052049",
-      "self": 0.4,
-      "small": 0.4,
-      "head_ok": false,
-      "head_ok_small": false
-     }
-    ],
+    "defects": [],
     "min_self": 0.0
    },
    "continuous_cuts": [],
-   "all_pass": false
+   "all_pass": true
   }
  }
 }
