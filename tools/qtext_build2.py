@@ -22,6 +22,8 @@ def main():
             for w in v.get("words", []):
                 if w.get("char_type_name") == "end":
                     continue
+                if not norm(w["text_uthmani"]):
+                    continue  # waqf mark / pure diacritics: not a word
                 words.append((int(w["page_number"]), int(sk), int(ak), w["text_uthmani"],
                               int(w.get("line_number") or 0)))
     pages = {}
@@ -32,7 +34,7 @@ def main():
         items = []
         cur = None
         for s, a, raw, line in pages[pg]:
-            if a == 1 and s not in (1, 9) and (cur is None or cur[0] != (s, a)):
+            if a == 1 and s not in (1, 9) and (cur != (s, a)):
                 # basmala right before the first word of this surah on this page
                 if items and items[-1]["key"] == f"{s:03d}000":
                     pass

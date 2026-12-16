@@ -48,6 +48,18 @@ def concat_wavs(paths, dst):
     os.remove(lst)
 
 def measure(path):
+    """Integrated loudness + true peak of an mp3, via loudnorm pass1 (robust)."""
+    p = run(["ffmpeg", "-y", "-v", "info", "-i", path,
+             "-af", "loudnorm=I=-19:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"])
+    m = re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", p.stderr, re.S)
+    if m:
+        try:
+            d = json.loads(m.group(0))
+            i = float(d["input_i"]); tp = float(d["input_tp"])
+            if i > -70:
+                return i, tp
+        except Exception:
+            pass
     p = run(["ffmpeg", "-y", "-v", "info", "-i", path, "-af", "ebur128=peak=true", "-f", "null", "-"])
     tail = p.stderr[p.stderr.rfind("Summary"):]
     i = re.search(r"I:\s+(-?[\d.]+) LUFS", tail)
@@ -72,7 +84,7 @@ def loudnorm_encode(src_wav, dst_mp3):
              "-write_xing", "1", "-id3v2_version", "0", dst_mp3])
     enc("")
     lufs, tp = measure(dst_mp3)
-    for _ in range(2):
+    for _ in range(3):
         if lufs is None or abs(lufs - LUFS_I) <= 0.05:
             break
         delta = LUFS_I - lufs
@@ -111,12 +123,11 @@ def surah_items(S):
                            "asr_text": x["asr_text"]})
     return merged
 
-def build(S, dry=False):
+def resolve_files(S):
     items = surah_items(S)
     files = []
     blocked = []
     for it in items:
-        # resolve segment times; missing bound => BLOCKED_SKIP
         segs = []
         bad = False
         for (p, t0, t1, rec, mt, wn) in it["segs"]:
@@ -127,16 +138,9 @@ def build(S, dry=False):
         if bad:
             blocked.append({"key": it["key"], "reason": "BLOCKED_SKIP", "segs": it["segs"]})
             continue
-        # normalise: consecutive page segments
-        for i in range(len(segs) - 1):
-            if segs[i][0] + 1 == segs[i + 1][0] and abs(segs[i][2] - segs[i + 1][1]) < 0.05:
-                segs[i + 1] = (segs[i + 1][0], segs[i][1] if False else segs[i + 1][1], segs[i + 1][2])
         files.append({"key": it["key"], "kind": it["kind"], "muqatta": it["muqatta"], "segs": segs,
                       "recall": it["segs"][0][3], "matched": sum(x[4] for x in it["segs"]),
                       "words_n": sum(x[5] for x in it["segs"]), "asr_text": it["asr_text"]})
-    if blocked:
-        return {"surah": S, "blocked": blocked, "files": []}
-    # make contiguous: each file starts where the previous ended
     for i in range(1, len(files)):
         prev = files[i - 1]
         cur = files[i]
@@ -145,8 +149,33 @@ def build(S, dry=False):
         if p_last == p_cur:
             files[i]["segs"][0] = (p_cur, t_end, cur["segs"][0][2])
             prev["segs"][-1] = (p_last, prev["segs"][-1][1], t_end)
+    return files, blocked
+
+
+def build(S, dry=False, budget=1e9):
+    import time
+    TSTART = time.time()
+    files, blocked = resolve_files(S)
+    rep_path = f"{REP}/build_{S:03d}.json"
+    done_prev = {}
+    if os.path.exists(rep_path):
+        try:
+            old = json.load(open(rep_path))
+            done_prev = {f["key"]: f for f in old.get("files", []) if f.get("size")}
+        except Exception:
+            done_prev = {}
+    if blocked:
+        return {"surah": S, "blocked": blocked, "files": [], "pending": []}
     res = []
+    pending = []
     for f in files:
+        dst = f"{OUT}/{f['key']}.mp3"
+        if f["key"] in done_prev and os.path.exists(dst):
+            res.append(done_prev[f["key"]])
+            continue
+        if time.time() - TSTART > budget:
+            pending.append(f["key"])
+            continue
         seg_paths = []
         for j, (p, t0, t1) in enumerate(f["segs"]):
             if t1 - t0 < 0.03:
@@ -164,7 +193,6 @@ def build(S, dry=False):
             concat_wavs(seg_paths, src)
             for sp in seg_paths:
                 os.remove(sp)
-        dst = f"{OUT}/{f['key']}.mp3"
         if not dry:
             m = loudnorm_encode(src, dst)
         else:
@@ -181,13 +209,21 @@ def build(S, dry=False):
                     "segs": [[p, round(a, 3), round(b, 3)] for p, a, b in f["segs"]],
                     "asr_text": f["asr_text"]})
         os.remove(src)
-    return {"surah": S, "blocked": [], "files": res}
+        if len(res) % 20 == 0:
+            json.dump({"surah": S, "blocked": [], "files": res, "pending": ["..."]},
+                      open(rep_path, "w"), ensure_ascii=False, indent=1)
+    return {"surah": S, "blocked": [], "files": res, "pending": pending}
 
 if __name__ == "__main__":
     S = int(sys.argv[1])
     dry = "--dry" in sys.argv
-    r = build(S, dry)
+    budget = 1e9
+    for a in sys.argv[1:]:
+        if a.startswith("--budget="):
+            budget = float(a.split("=", 1)[1])
+    r = build(S, dry, budget)
     json.dump(r, open(f"{REP}/build_{S:03d}.json", "w"), ensure_ascii=False, indent=1)
     print(json.dumps({"surah": S, "blocked": len(r["blocked"]), "files": len(r["files"]),
+                      "pending": len(r.get("pending", [])),
                       "keys": [f["key"] for f in r["files"]][:5],
                       "durs": [f.get("dur") for f in r["files"]][:5]}, ensure_ascii=False))

@@ -15,14 +15,14 @@ DIAC = re.compile("[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640\u06df-\u
 
 def norm(s: str) -> str:
     s = DIAC.sub("", s)
+    # rasm (Uthmani) spellings -> modern, before ة->ه mapping
+    if s.endswith("وة"):
+        s = s[:-2] + "اة"
+    s = s.replace("ربوا", "ربا")
     s = (s.replace("\u0671", "ا").replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
           .replace("ى", "ي").replace("ئ", "ي").replace("ؤ", "و").replace("ة", "ه")
           .replace("ء", ""))
     s = re.sub(r"[^\u0621-\u064a]", "", s)
-    # rasm (Uthmani) spellings -> modern
-    if s.endswith("وة"):
-        s = s[:-2] + "اة"
-    s = s.replace("ربوا", "ربا")
     return s
 
 def load_page(n):

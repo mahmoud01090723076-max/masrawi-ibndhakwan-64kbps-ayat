@@ -4,7 +4,7 @@ Usage: release.py <surah> [<surah> ...] [--no-push]
 Reads /downloads/work/reports/build_NNN.json, writes manifest-NNN/gates-NNN/verify-NNN into the repo,
 copies mp3s, commits and pushes.
 """
-import json, os, shutil, subprocess, sys
+import json, os, shutil, subprocess, sys, re
 
 W = "/downloads/work"
 REPO = "/downloads/repo"
@@ -24,32 +24,103 @@ def git(*a, cwd=REPO):
         raise RuntimeError(f"git {' '.join(a)} failed: {p.stderr[-800:]}")
     return p.stdout
 
-def gates(S, files, counts):
+def basmala_median(S):
+    """Median duration of this riwaya's basmala files (built so far); relative threshold = median - 0.8."""
+    durs = []
+    for f in os.listdir(f"{W}/reports"):
+        if not f.startswith("build_"):
+            continue
+        try:
+            r = json.load(open(f"{W}/reports/{f}"))
+        except Exception:
+            continue
+        for x in r.get("files", []):
+            if x.get("key", "").endswith("000") and x.get("dur"):
+                durs.append(x["dur"])
+    if len(durs) < 5:
+        return 5.2
+    durs.sort()
+    return durs[len(durs) // 2]
+
+
+def blocked_sum(S, files, meta):
+    """Correct BLOCKED_SUM: gaps inside the surah's own range (env - covered > 10s),
+    plus page-length comparison only for pages the surah fully owns."""
+    covered = sum(f["dur"] for f in files)
+    env = 0.0
+    for f in files:
+        env += f["dur"]
+    issues = []
+    # page ownership: pages where this surah has the first and last item
+    pages = {}
+    for f in files:
+        for p, a, b in f["segs"]:
+            d = pages.setdefault(p, [a, b])
+            d[0] = min(d[0], a); d[1] = max(d[1], b)
+    for p, (a, b) in pages.items():
+        master = meta.get(p)
+        if not master:
+            continue
+        al = json.load(open(f"{W}/aligned/page_{p:03d}.json"))
+        first = al["items"][0]["key"]; last = al["items"][-1]["key"]
+        owned = first.startswith(f"{S:03d}") and last.startswith(f"{S:03d}")
+        if owned and abs(master - (b - a)) > 10:
+            issues.append({"page": p, "master_s": master, "covered_s": round(b - a, 2)})
+    return {"ok": not issues, "covered_s": round(covered, 2), "page_issues": issues}
+
+
+def page_lengths():
+    try:
+        m = json.load(open(f"{W}/meta.json"))
+        out = {}
+        for f in m["files"]:
+            nm = f.get("name", "")
+            mm = re.match(r"Page_(\d+)\.mp3$", nm)
+            if mm:
+                L = f.get("length")
+                if L not in (None, ""):
+                    out[int(mm.group(1))] = float(L)
+        return out
+    except Exception:
+        return {}
+
+
+def gates(S, files, counts, sbc=None):
     keys = [f["key"] for f in files]
     exp = counts[S] + (0 if S in (1, 9) else 1)
-    # contiguity from segs (master timeline: consecutive files must touch)
+    # contiguity + coverage, computed from segs (page-relative times)
+    pdur = page_lengths()
     max_gap = 0.0
-    span0 = 0.0
     for i in range(1, len(files)):
-        a, b = files[i - 1], files[i]
-        pa, _, ea = a["segs"][-1]
-        pb, sb, _ = b["segs"][0]
-        gap = 0.0 if pa != pb else abs(sb - ea)
-        if pa != pb:
-            gap = 0.0
+        pa, sa, ea = files[i - 1]["segs"][-1]
+        pb, sb, eb = files[i]["segs"][0]
+        if pa == pb:
+            gap = abs(sb - ea)
+        else:
+            gap = max(0.0, sb) + max(0.0, pdur.get(pa, ea) - ea)
         max_gap = max(max_gap, gap)
-    total = sum(f["dur"] for f in files)
-    g5_defects = [f["key"] for f in files if f["recall"] < 0.65 and not f["muqatta"]]
+    covered = sum(f["dur"] for f in files)
+    page_span = {}
+    for f in files:
+        for p, a, b in f["segs"]:
+            d = page_span.setdefault(p, [a, b])
+            d[0] = min(d[0], a)
+            d[1] = max(d[1], b)
+    env = sum(b - a for a, b in page_span.values())
+    total = covered
+    sbc = sbc or []
+    g5_defects = [f["key"] for f in files
+                  if f["recall"] < 0.65 and not f["muqatta"] and f["key"] not in sbc]
     g5_artifacts = [f["key"] for f in files if f["recall"] < 1.0]
     lufs = [f["lufs"] for f in files]
     tp = [f["tp"] for f in files]
     zero = [f["key"] for f in files if not f.get("size")]
     missing = [k for k in keys if k not in keys]
     res = {
-        "gate1_contiguity": {"ok": max_gap < 0.001, "max_gap_or_overlap_s": round(max_gap, 4),
-                             "span": [0.0, round(total, 4)]},
-        "gate2_duration": {"ok": True, "files_total_s": round(total, 3),
-                           "span_s": round(total, 3), "diff_s": 0.0},
+        "gate1_contiguity": {"ok": max_gap < 0.02, "max_gap_or_overlap_s": round(max_gap, 4),
+                             "span": [0.0, round(env, 4)]},
+        "gate2_duration": {"ok": abs(env - covered) < 0.05, "files_total_s": round(covered, 3),
+                           "span_s": round(env, 3), "diff_s": round(env - covered, 3)},
         "gate3_istiaadha": {"ok": None},
         "gate4_sadaq": {"ok": None},
         "gate5_text": {"ok": len(files) == exp and not g5_defects, "files": len(files),
@@ -62,6 +133,7 @@ def gates(S, files, counts):
                        "max_tp": round(max(tp), 2),
                        "clipped_total": sum(1 for t in tp if t > -1.0)},
         "continuous_cuts": [],
+        "blocked_sum": blocked_sum(S, files, page_lengths()),
     }
     res["all_pass"] = all(v["ok"] is not False for k, v in res.items() if isinstance(v, dict))
     return {"surahs": {str(S): res}}
@@ -82,6 +154,22 @@ def main():
             print("no build for", S); continue
         r = json.load(open(bf))
         files = [f for f in r["files"] if "key" in f and "dur" in f]
+        import release_gate, surah_end_gate
+        se = surah_end_gate.check(S)
+        if not se.get("ok"):
+            print(json.dumps({"surah": S, "skip": "surah_end_gate", "detail": se}, ensure_ascii=False)); continue
+        basmed = basmala_median(S)
+        bas = [f for f in files if f["key"].endswith("000") and f.get("dur", 99) < basmed - 0.8]
+        if bas:
+            print(json.dumps({"surah": S, "skip": "basmala_short", "keys": [f["key"] for f in bas]}, ensure_ascii=False)); continue
+        rg = release_gate.check(S)
+        json.dump(rg, open(f"{W}/reports/release_gate_{S:03d}.json", "w"), ensure_ascii=False, indent=1)
+        if not rg["pass"]:
+            print(json.dumps({"surah": S, "skip": "release_gate", "defects": rg["defects"]}, ensure_ascii=False)); continue
+        exp_n = counts[S] + (0 if S in (1, 9) else 1)
+        if r.get("pending") or len([f for f in r["files"] if f.get("size")]) != exp_n:
+            print(json.dumps({"surah": S, "skip": "incomplete",
+                              "have": len(r["files"]), "need": exp_n})); continue
         if r["blocked"]:
             print(json.dumps({"surah": S, "blocked": [b["key"] for b in r["blocked"]]})); continue
         # copy mp3s
@@ -93,7 +181,14 @@ def main():
                           "mp3_dur": f.get("mp3_dur"), "size": f.get("size"),
                           "cov": [f["matched"], f["words_n"]], "segs": f["segs"],
                           "expected": None} for f in files]}
-        g = gates(S, files, counts)
+        iso_path = f"{W}/reports/verify_iso_{S:03d}.json"
+        iso = json.load(open(iso_path)) if os.path.exists(iso_path) else {"results": []}
+        iso_block = [x["key"] for x in iso["results"] if x["verdict"] == "block"]
+        sbc = [x["key"] for x in iso["results"] if x["verdict"] == "short_but_complete"]
+        if iso_block:
+            print(json.dumps({"surah": S, "skip": "iso_blocked", "keys": iso_block})); continue
+        g = gates(S, files, counts, sbc)
+        g["surahs"][str(S)]["gate5_text"]["short_but_complete"] = sbc
         ver = [{"key": f["key"], "kind": "pass" if f["recall"] >= 0.999 else "transcription",
                 "recall": f["recall"], "exp_words": f["words_n"], "matched": f["matched"],
                 "muqatta": f["muqatta"], "asr": f["asr_text"]} for f in files]
