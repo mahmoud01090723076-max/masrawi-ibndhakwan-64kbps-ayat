@@ -663,21 +663,21 @@
    "kind": "ayah",
    "start": null,
    "end": null,
-   "dur": 10.8,
+   "dur": 8.4501,
    "lufs": -19.0,
-   "tp": -9.1,
+   "tp": -7.1,
    "lra": 0.0,
-   "mp3_dur": 10.8,
-   "size": 87143,
+   "mp3_dur": 8.4501,
+   "size": 68335,
    "cov": [
-    2,
+    7,
     7
    ],
    "segs": [
     [
      999,
      0.0,
-     10.8
+     8.4501
     ]
    ],
    "expected": null
