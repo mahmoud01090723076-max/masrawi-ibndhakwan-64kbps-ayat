@@ -6,13 +6,13 @@
     "max_gap_or_overlap_s": 0.0,
     "span": [
      0.0,
-     390.275
+     392.78
     ]
    },
    "gate2_duration": {
     "ok": true,
-    "files_total_s": 390.275,
-    "span_s": 390.275,
+    "files_total_s": 392.78,
+    "span_s": 392.78,
     "diff_s": 0.0
    },
    "gate3_istiaadha": {
@@ -50,9 +50,9 @@
     "zero_byte": []
    },
    "spec_level": {
-    "ok": true,
-    "worst_lufs": -19.1,
-    "max_lufs": -18.9,
+    "ok": false,
+    "worst_lufs": -19.8,
+    "max_lufs": -17.8,
     "max_tp": -7.3,
     "clipped_total": 0
    },
@@ -67,7 +67,7 @@
     "min_self": 0.0
    },
    "continuous_cuts": [],
-   "all_pass": true
+   "all_pass": false
   }
  }
 }
